@@ -1,4 +1,4 @@
-# PLATEAU i-UR ADE Attribute Analysis
+# PLATEAU i-UR ADE Attribute Analysis - Sapporo
 
 - Input folder: `/fastssd/students3d/kschoonderwoer/sapporo_bldg/bldg`
 - bldgFileCount: 604
