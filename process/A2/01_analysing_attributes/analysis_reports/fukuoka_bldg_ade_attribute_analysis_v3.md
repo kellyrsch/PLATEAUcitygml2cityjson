@@ -1,4 +1,4 @@
-# PLATEAU i-UR ADE Attribute Analysis
+# PLATEAU i-UR ADE Attribute Analysis - Fukuoka
 
 - Input folder: `/fastssd/students3d/kschoonderwoer/fukuoka_bldg/bldg`
 - bldgFileCount: 383
