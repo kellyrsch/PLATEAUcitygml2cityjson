@@ -1,4 +1,4 @@
-# PLATEAU i-UR ADE Attribute Analysis
+# PLATEAU i-UR ADE Attribute Analysis - Matsuyama
 
 - Input folder: `/fastssd/students3d/kschoonderwoer/matsuyama_bldg/bldg`
 - bldgFileCount: 302
