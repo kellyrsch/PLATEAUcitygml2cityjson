@@ -1,5 +1,34 @@
 # PLATEAU GitHub Use Cases — Building UOM ADE (`uro:`) Attribute Analysis (v3)
 
+Prompt (OpenCode DeepSeek V4.1 Flash 1017): 
+> For a new PLATEAU use case GitHub repository analysis, I want you to search for all building Urban Object Module ADE attributes (according to the documentation on https://www.mlit.go.jp/plateaudocument/toc4/toc4_02/toc4_02_03/toc4_02_03_02/) in the following 15 GitHub repositories: 
+> 1.	Urban-structure-analysis: https://github.com/Project-PLATEAU/Urban-structure-analysis 
+> 2.	landscape-design-tool: https://github.com/Project-PLATEAU/landscape-design-tool 
+> 3.	Fire-Spread-Simulator: https://github.com/Project-PLATEAU/Fire-Spread-Simulator 
+> 4.	Fluid-dynamics-simulator: https://github.com/Project-PLATEAU/Fluid-dynamics-simulator 
+> 5.	PLATEAU-VIEW-5.0: https://github.com/Project-PLATEAU/PLATEAU-VIEW-5.0 
+> 6.	Earthquake-simulation-tools: https://github.com/Project-PLATEAU/Earthquake-simulation-tools 
+> 7.	snow-removal-prioritization-system: https://github.com/Project-PLATEAU/snow-removal-prioritization-system 
+> 8.	snow-removal-prioritization-system-data: https://github.com/Project-PLATEAU/snow-removal-prioritization-system-data 
+> 9.	SAR-Hazard-Estimator: https://github.com/Project-PLATEAU/SAR-Hazard-Estimator 
+> 10.	SolarPotential: https://github.com/Project-PLATEAU/SolarPotential 
+> 11.	Disaster-Prevention-Planner: https://github.com/Project-PLATEAU/Disaster-Prevention-Planner 
+> 12.	Building-collapse-detector: https://github.com/Project-PLATEAU/Building-collapse-detector 
+> 13.	RealEstateID-matching-system: https://github.com/Project-PLATEAU/RealEstateID-matching-system 
+> 14.	Disaster-damage-simulator: https://github.com/Project-PLATEAU/Disaster-damage-simulator
+> 15.	QGIS-DisasterWastePlugin: https://github.com/Project-PLATEAU/QGIS-DisasterWastePlugin 
+> 
+> Write the results to a markdown file called “plateau_github_use_case_analysis_v3.md” and store it in the folder /home/kellyrsch/mscthesis/. Make the output file relatively simple with the following things included: 
+> -	Overview table with analysed repositories (name with link, use case as stated in README with English translation, short description of the use case, commit analysed)
+> -	Also include indirect/pre-processed usage 
+> -	Cross-repository summary, with the repositories, a complete list of which (uro) attributes are used/referenced/dead/etc. including their “parent” attribute (e.g. ‘uro:SurveyYear’ can be both ‘uro:BuildingDetailAttribute’ and ‘uro:LargeCustomerFacilityAttribute’) in > the form “attribute [parent attribute]”, the most important attributes for this use case, and the overall verdict 
+> -	Cross-repository attribute matrix, indicating the attributes (again with parent attribute) and how and in which repositories they are used 
+> -	Chapter with short per-repository analyses
+> -	Any other chapters that you deem necessary (e.g. for reproducibility) 
+> 
+> Do not make the report too long or extensive though, it should still be easy to read through. 
+
+
 **Prepared:** 2026-11-24  
 **Scope:** 15 Project PLATEAU repositories. This report searches for **building Urban Object Module (UOM) ADE attributes** only, as defined in MLIT's 3D City Model Standard Product Specification, §4.2.3.2 “bldg:Buildingの拡張属性” ([source](https://www.mlit.go.jp/plateaudocument/toc4/toc4_02/toc4_02_03/toc4_02_03_02/)).  
 **Method:** static search for `uro:` attributes, XPath/JSON keys, `uro_`/prefix-stripped fields, and preprocessed column names; each hit traced to read/write/join/validation/flatten/display usage; cross-checked against the documented building UOM types. Direct, indirect/preprocessed, and dead/unused usage are distinguished.
