@@ -2,6 +2,12 @@
 
 Japanese-to-English translations of PLATEAU/i-UR codelists used by building-model attributes, with the attribute and parent attribute for each list.
 
+Prompt: 
+> Hi, can you translate some codelists for me and write it to a markdown file in /home/kellyrsch/mscthesis/ with the filename "PLATEAU_codelist_translations.md"? I want tables with values and descriptions and which attribute (and parent attribute) they belong to/are used with. These are the codelists that should be included at the least: [~66 lines]. 
+> If you find which codelists are used for these attributes, please also include translations of those: uro:buildingStructureOrgType, uro:majorUsage, uro:majorUsage2, uro:groundFloorUsage, uro:secondFloorUsage, uro:thirdFloorUsage, uro:basementUsage, uro:basementFirstUsage, uro:basementSecondUsage. You should be able to find all codelists in the folder "C:\Users\Kelly\Documents\Geomatics\MSc_Thesis\PLATEAU_data_zips\hachioji\codelists"  or online (maybe through the API?)
+
+> in general a remark, can you add a note when codelists are city specific (instead of general use/city independent use)? Then to answer your questions. 1, can you give a small example table with the data and about 20 rows so that i can see how the codelist is structured? 2, also use codelists that you found in other cities data. 3, i did not mean one specific key, if these codelists are unique every time include only one as example, if they are used nationwide please include all of them. 
+
 ## About this file
 
 - Codes are strings. Leading zeros are significant: `000`, `001`, `010`, `99`, `999`.
