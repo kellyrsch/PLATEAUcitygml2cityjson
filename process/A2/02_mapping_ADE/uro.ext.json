@@ -1,0 +1,126 @@
+{
+  "type": "CityJSONExtension",
+  "name": "uro",
+  "uri": "https://github.com/kellyrsch/PLATEAUcitygml2cityjson/tree/main/process/A2/02_mapping_ADE/uro.ext.json",
+  "version": "1.0",
+  "versionCityJSON": "2.0",
+  "description": "Extension for the Urban Object Module of the PLATEAU Urban Planning ADE (i-UR ADE)",
+  "extraRootProperties": {},
+  "extraAttributes": {
+    "Building": {
+      "+uro-buildingIDAttribute": {
+        "type": "object",
+        "properties": {
+          "uro-buildingID": {
+            "type": "string"
+          },
+          "uro-partID": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "uro-buildingID",
+          "uro-partID"
+        ],
+        "additionalProperties": false
+      },
+      "+uro-buildingDetailAttribute": {
+        "type": "object",
+        "properties": {
+          "uro-serialNumberOfBuildingCertification": {
+            "type": "string"
+          },
+          "uro-implementingBody": {
+            "type": "string"
+          },
+          "uro-reference": {
+            "type": "string"
+          },
+          "uro-note": {
+            "type": "string"
+          },
+          "uro-buildingCoverageRate": {
+            "type": "number"
+          },
+          "uro-floorAreaRate": {
+            "type": "number"
+          },
+          "uro-specifiedBuildingCoverageRate": {
+            "type": "number"
+          },
+          "uro-specifiedFloorAreaRate": {
+            "type": "number"
+          },
+          "uro-standardFloorAreaRate": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "uro-serialNumberOfBuildingCertification",
+          "uro-implementingBody",
+          "uro-reference",
+          "uro-note",
+          "uro-buildingCoverageRate",
+          "uro-floorAreaRate",
+          "uro-specifiedBuildingCoverageRate",
+          "uro-specifiedFloorAreaRate",
+          "uro-standardFloorAreaRate"
+        ],
+        "additionalProperties": false
+      },
+      "+uro-disasterRiskAttribute": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "+uro-largeCustomerFacilityAttribute": {
+        "type": "object",
+        "properties": {
+          "uro-availability": {
+            "type": "boolean"
+          },
+          "uro-name": {
+            "type": "string"
+          },
+          "uro-owner": {
+            "type": "string"
+          },
+          "uro-keyTenants": {
+            "type": "string"
+          },
+          "uro-reference": {
+            "type": "string"
+          },
+          "uro-note": {
+            "type": "string"
+          },
+          "uro-capacity": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "uro-availability",
+          "uro-name",
+          "uro-owner",
+          "uro-keyTenants",
+          "uro-reference",
+          "uro-note",
+          "uro-capacity"
+        ],
+        "additionalProperties": false
+      },
+      "+uro-keyValuePairAttribute": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "+uro-dataQualityAttribute": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    }
+  },
+  "extraSemanticSurfaces": {},
+  "extraCityObjects": {}
+}
