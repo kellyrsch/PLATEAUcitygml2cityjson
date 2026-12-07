@@ -5,7 +5,40 @@
   "version": "1.0",
   "versionCityJSON": "2.0",
   "description": "Extension for the Urban Object Module of the PLATEAU Urban Planning ADE (i-UR ADE)",
+
+  "definitions": {
+    "measure": {
+      "type": "object",
+      "properties": {
+        "value": { "type": "number" },
+        "uom": { "type": "string" }
+      },
+      "required": [ "value", "uom" ],
+      "additionalProperties": false
+    },
+
+    "codeList": {
+      "type": "object",
+      "properties": {
+        "value": { "type": "integer" }
+      },
+      "required": [ "value" ],
+      "additionalProperties": false
+    },
+
+    "percentage": {
+      "type": "object",
+      "properties": {
+        "value": { "type": "number" },
+        "uom": { "type": "string" }
+      },
+      "required": [ "value", "uom" ],
+      "additionalProperties": false
+    }
+  },
+
   "extraRootProperties": {},
+
   "extraAttributes": {
     "Building": {
       "+uro-buildingIDAttribute": {
@@ -24,9 +57,31 @@
         ],
         "additionalProperties": false
       },
+
       "+uro-buildingDetailAttribute": {
         "type": "object",
         "properties": {
+          "uro-siteArea": {
+            "$ref": "#/definitions/measure"
+          },
+          "uro-totalFloorArea": {
+            "$ref": "#/definitions/measure"
+          },
+          "uro-buildingFootprintArea": {
+            "$ref": "#/definitions/measure"
+          },
+          "uro-buildingRoofEdgeArea": {
+            "$ref": "#/definitions/measure"
+          },
+          "uro-developmentArea": {
+            "$ref": "#/definitions/measure"
+          },
+          "uro-buildingHeight": {
+            "$ref": "#/definitions/measure"
+          },
+          "uro-eaveHeight": {
+            "$ref": "#/definitions/measure"
+          },
           "uro-serialNumberOfBuildingCertification": {
             "type": "string"
           },
@@ -40,19 +95,19 @@
             "type": "string"
           },
           "uro-buildingCoverageRate": {
-            "type": "number"
+            "$ref": "#/definitions/percentage"
           },
           "uro-floorAreaRate": {
-            "type": "number"
+            "$ref": "#/definitions/percentage"
           },
           "uro-specifiedBuildingCoverageRate": {
-            "type": "number"
+            "$ref": "#/definitions/percentage"
           },
           "uro-specifiedFloorAreaRate": {
-            "type": "number"
+            "$ref": "#/definitions/percentage"
           },
           "uro-standardFloorAreaRate": {
-            "type": "number"
+            "$ref": "#/definitions/percentage"
           }
         },
         "required": [
@@ -68,11 +123,13 @@
         ],
         "additionalProperties": false
       },
+
       "+uro-disasterRiskAttribute": {
         "type": "object",
         "properties": {},
         "additionalProperties": false
       },
+
       "+uro-largeCustomerFacilityAttribute": {
         "type": "object",
         "properties": {
@@ -96,6 +153,12 @@
           },
           "uro-capacity": {
             "type": "integer"
+          },
+          "uro-totalFloorArea": {
+            "$ref": "#/definitions/measure"
+          },
+          "uro-totalStoreFloorArea": {
+            "$ref": "#/definitions/measure"
           }
         },
         "required": [
@@ -109,11 +172,13 @@
         ],
         "additionalProperties": false
       },
+
       "+uro-keyValuePairAttribute": {
         "type": "object",
         "properties": {},
         "additionalProperties": false
       },
+
       "+uro-dataQualityAttribute": {
         "type": "object",
         "properties": {},
@@ -121,6 +186,8 @@
       }
     }
   },
+
   "extraSemanticSurfaces": {},
+
   "extraCityObjects": {}
 }
