@@ -34,6 +34,17 @@
       },
       "required": [ "value", "uom" ],
       "additionalProperties": false
+    },
+
+    "cl_common_urbanPlanType": {
+      "type": "object",
+      "properties": {
+        "urbanPlanType": {
+          "enum": ["21", "26", "27"]
+        }
+      },
+      "required": [ "urbanPlanType" ],
+      "additionalProperties": false
     }
   },
 
@@ -61,6 +72,9 @@
       "+uro-buildingDetailAttribute": {
         "type": "object",
         "properties": {
+          "uro-urbanPlanType": {
+            "$ref": "#/definitions/cl_common_urbanPlanType"
+          },
           "uro-siteArea": {
             "$ref": "#/definitions/measure"
           },
@@ -133,6 +147,9 @@
       "+uro-largeCustomerFacilityAttribute": {
         "type": "object",
         "properties": {
+          "uro-urbanPlanType": {
+            "$ref": "#/definitions/cl_common_urbanPlanType"
+          },
           "uro-availability": {
             "type": "boolean"
           },
