@@ -1,0 +1,243 @@
+{
+  "type": "CityJSONExtension",
+  "name": "uro",
+  "url": "https://raw.githubusercontent.com/kellyrsch/PLATEAUcitygml2cityjson/main/process/A2/02_mapping_ADE/uro_opencode.ext.json",
+  "version": "0.2.0",
+  "versionCityJSON": "2.0",
+  "description": "Extension for selected attributes of the Urban Object Module (i-UR) of the PLATEAU Urban Planning ADE, mapped from CityGML 2.0 to CityJSON 2.0",
+
+  "definitions": {
+    "measure": {
+      "type": "object",
+      "properties": {
+        "value": { "type": "number" },
+        "uom": { "type": "string" }
+      },
+      "required": [ "value", "uom" ],
+      "additionalProperties": false
+    },
+
+    "percentage": {
+      "type": "object",
+      "properties": {
+        "value": { "type": "number" },
+        "uom": { "enum": [ "%" ] }
+      },
+      "required": [ "value", "uom" ],
+      "additionalProperties": false
+    },
+
+    "code": {
+      "type": "object",
+      "properties": {
+        "value": { "type": "string" },
+        "codeSpace": { "type": "string" }
+      },
+      "required": [ "value" ],
+      "additionalProperties": false
+    },
+
+    "urbanPlanType": {
+      "type": "object",
+      "properties": {
+        "value": { "enum": [ "21", "26", "27" ] },
+        "codeSpace": { "type": "string" }
+      },
+      "required": [ "value" ],
+      "additionalProperties": false
+    },
+
+    "riskAttribute": {
+      "type": "object",
+      "properties": {
+        "description": { "$ref": "#/definitions/code" },
+        "rank": { "$ref": "#/definitions/code" },
+        "rankOrg": { "$ref": "#/definitions/code" },
+        "adminType": { "$ref": "#/definitions/code" },
+        "scale": { "$ref": "#/definitions/code" },
+        "areaType": { "$ref": "#/definitions/code" },
+        "depth": { "$ref": "#/definitions/measure" },
+        "duration": { "$ref": "#/definitions/measure" }
+      },
+      "additionalProperties": false
+    },
+
+    "keyValuePair": {
+      "type": "object",
+      "properties": {
+        "key": { "$ref": "#/definitions/code" },
+        "codeValue": { "$ref": "#/definitions/code" }
+      },
+      "additionalProperties": false
+    },
+
+    "publicSurveyDataQuality": {
+      "type": "object",
+      "properties": {
+        "publicSurveySrcDescLod0": { "$ref": "#/definitions/code" },
+        "publicSurveySrcDescLod1": { "$ref": "#/definitions/code" },
+        "publicSurveySrcDescLod2": { "$ref": "#/definitions/code" },
+        "publicSurveySrcDescLod3": { "$ref": "#/definitions/code" },
+        "srcScaleLod0": { "$ref": "#/definitions/code" },
+        "srcScaleLod1": { "$ref": "#/definitions/code" },
+        "srcScaleLod2": { "$ref": "#/definitions/code" },
+        "srcScaleLod3": { "$ref": "#/definitions/code" }
+      },
+      "additionalProperties": false
+    },
+
+    "buildingIDAttribute": {
+      "type": "object",
+      "properties": {
+        "uro-buildingID": { "type": "string" },
+        "uro-city": { "$ref": "#/definitions/code" },
+        "uro-prefecture": { "$ref": "#/definitions/code" },
+        "uro-partID": { "type": "integer" }
+      },
+      "additionalProperties": false
+    },
+
+    "buildingDetailAttribute": {
+      "type": "object",
+      "properties": {
+        "uro-urbanPlanType": { "$ref": "#/definitions/urbanPlanType" },
+        "uro-siteArea": { "$ref": "#/definitions/measure" },
+        "uro-totalFloorArea": { "$ref": "#/definitions/measure" },
+        "uro-buildingFootprintArea": { "$ref": "#/definitions/measure" },
+        "uro-buildingRoofEdgeArea": { "$ref": "#/definitions/measure" },
+        "uro-developmentArea": { "$ref": "#/definitions/measure" },
+        "uro-buildingHeight": { "$ref": "#/definitions/measure" },
+        "uro-eaveHeight": { "$ref": "#/definitions/measure" },
+        "uro-buildingStructureType": { "$ref": "#/definitions/code" },
+        "uro-buildingStructureOrgType": { "$ref": "#/definitions/code" },
+        "uro-fireproofStructureType": { "$ref": "#/definitions/code" },
+        "uro-areaClassificationType": { "$ref": "#/definitions/code" },
+        "uro-landUseType": { "$ref": "#/definitions/code" },
+        "uro-majorUsage": { "$ref": "#/definitions/code" },
+        "uro-majorUsage2": { "$ref": "#/definitions/code" },
+        "uro-orgUsage": { "$ref": "#/definitions/code" },
+        "uro-orgUsage2": { "$ref": "#/definitions/code" },
+        "uro-detailedUsage": { "$ref": "#/definitions/code" },
+        "uro-detailedUsage2": { "$ref": "#/definitions/code" },
+        "uro-detailedUsage3": { "$ref": "#/definitions/code" },
+        "uro-groundFloorUsage": { "$ref": "#/definitions/code" },
+        "uro-secondFloorUsage": { "$ref": "#/definitions/code" },
+        "uro-thirdFloorUsage": { "$ref": "#/definitions/code" },
+        "uro-basementUsage": { "$ref": "#/definitions/code" },
+        "uro-basementFirstUsage": { "$ref": "#/definitions/code" },
+        "uro-basementSecondUsage": { "$ref": "#/definitions/code" },
+        "uro-vacancy": { "$ref": "#/definitions/code" },
+        "uro-districtsAndZonesType": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/code" }
+        },
+        "uro-buildingCoverageRate": { "$ref": "#/definitions/percentage" },
+        "uro-floorAreaRate": { "$ref": "#/definitions/percentage" },
+        "uro-specifiedBuildingCoverageRate": { "$ref": "#/definitions/percentage" },
+        "uro-specifiedFloorAreaRate": { "$ref": "#/definitions/percentage" },
+        "uro-standardFloorAreaRate": { "$ref": "#/definitions/percentage" },
+        "uro-serialNumberOfBuildingCertification": { "type": "string" },
+        "uro-implementingBody": { "type": "string" },
+        "uro-reference": { "type": "string" },
+        "uro-note": { "type": "string" },
+        "uro-surveyYear": { "type": "integer" }
+      },
+      "additionalProperties": false
+    },
+
+    "largeCustomerFacilityAttribute": {
+      "type": "object",
+      "properties": {
+        "uro-urbanPlanType": { "$ref": "#/definitions/urbanPlanType" },
+        "uro-availability": { "type": "boolean" },
+        "uro-class": { "$ref": "#/definitions/code" },
+        "uro-areaClassificationType": { "$ref": "#/definitions/code" },
+        "uro-landUseType": { "$ref": "#/definitions/code" },
+        "uro-districtsAndZonesType": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/code" }
+        },
+        "uro-name": { "type": "string" },
+        "uro-owner": { "type": "string" },
+        "uro-keyTenants": { "type": "string" },
+        "uro-reference": { "type": "string" },
+        "uro-note": { "type": "string" },
+        "uro-capacity": { "type": "integer" },
+        "uro-totalFloorArea": { "$ref": "#/definitions/measure" },
+        "uro-totalStoreFloorArea": { "$ref": "#/definitions/measure" },
+        "uro-surveyYear": { "type": "integer" },
+        "uro-yearOpened": { "type": "integer" },
+        "uro-yearClosed": { "type": "integer" },
+        "uro-inauguralDate": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+
+    "bldgDisasterRiskAttribute": {
+      "type": "object",
+      "properties": {
+        "RiverFloodingRiskAttribute": { "$ref": "#/definitions/riskAttribute" },
+        "TsunamiRiskAttribute": { "$ref": "#/definitions/riskAttribute" },
+        "LandSlideRiskAttribute": { "$ref": "#/definitions/riskAttribute" },
+        "HighTideRiskAttribute": { "$ref": "#/definitions/riskAttribute" },
+        "InlandFloodingRiskAttribute": { "$ref": "#/definitions/riskAttribute" },
+        "ReservoirFloodingRiskAttribute": { "$ref": "#/definitions/riskAttribute" }
+      },
+      "additionalProperties": false
+    },
+
+    "bldgKeyValuePairAttribute": {
+      "type": "array",
+      "items": { "$ref": "#/definitions/keyValuePair" }
+    },
+
+    "bldgDataQualityAttribute": {
+      "type": "object",
+      "properties": {
+        "geometrySrcDescLod0": { "$ref": "#/definitions/code" },
+        "geometrySrcDescLod1": { "$ref": "#/definitions/code" },
+        "geometrySrcDescLod2": { "$ref": "#/definitions/code" },
+        "geometrySrcDescLod3": { "$ref": "#/definitions/code" },
+        "appearanceSrcDescLod0": { "$ref": "#/definitions/code" },
+        "appearanceSrcDescLod1": { "$ref": "#/definitions/code" },
+        "appearanceSrcDescLod2": { "$ref": "#/definitions/code" },
+        "appearanceSrcDescLod3": { "$ref": "#/definitions/code" },
+        "thematicSrcDesc": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/code" }
+        },
+        "lodType": { "$ref": "#/definitions/code" },
+        "lod1HeightType": { "$ref": "#/definitions/code" },
+        "publicSurveyDataQualityAttribute": {
+          "$ref": "#/definitions/publicSurveyDataQuality"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+
+  "extraRootProperties": {},
+
+  "extraAttributes": {
+    "Building": {
+      "+uro-buildingIDAttribute": { "$ref": "#/definitions/buildingIDAttribute" },
+      "+uro-buildingDetailAttribute": { "$ref": "#/definitions/buildingDetailAttribute" },
+      "+uro-largeCustomerFacilityAttribute": { "$ref": "#/definitions/largeCustomerFacilityAttribute" },
+      "+uro-bldgDisasterRiskAttribute": { "$ref": "#/definitions/bldgDisasterRiskAttribute" },
+      "+uro-bldgKeyValuePairAttribute": { "$ref": "#/definitions/bldgKeyValuePairAttribute" },
+      "+uro-bldgDataQualityAttribute": { "$ref": "#/definitions/bldgDataQualityAttribute" }
+    },
+    "BuildingPart": {
+      "+uro-buildingIDAttribute": { "$ref": "#/definitions/buildingIDAttribute" },
+      "+uro-buildingDetailAttribute": { "$ref": "#/definitions/buildingDetailAttribute" },
+      "+uro-largeCustomerFacilityAttribute": { "$ref": "#/definitions/largeCustomerFacilityAttribute" },
+      "+uro-bldgDisasterRiskAttribute": { "$ref": "#/definitions/bldgDisasterRiskAttribute" },
+      "+uro-bldgKeyValuePairAttribute": { "$ref": "#/definitions/bldgKeyValuePairAttribute" },
+      "+uro-bldgDataQualityAttribute": { "$ref": "#/definitions/bldgDataQualityAttribute" }
+    }
+  },
+
+  "extraSemanticSurfaces": {},
+
+  "extraCityObjects": {}
+}

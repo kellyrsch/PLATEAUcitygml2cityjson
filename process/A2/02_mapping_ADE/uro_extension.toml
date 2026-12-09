@@ -1,0 +1,9 @@
+[extension]
+name = "uro"
+version = "0.2.0"
+versionCityJSON = "2.0"
+description = "Extension for selected attributes of the Urban Object Module (i-UR) of the PLATEAU Urban Planning ADE, mapped from CityGML 2.0 to CityJSON 2.0"
+authors = ["Kelly"]
+repository = "https://github.com/kellyrsch/PLATEAUcitygml2cityjson"
+keywords = ["i-ur", "uro", "plateau", "urban-planning", "ade", "citygml"]
+license = "MIT"
