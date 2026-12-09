@@ -2,7 +2,7 @@
   "type": "CityJSONExtension",
   "name": "uro",
   "url": "https://raw.githubusercontent.com/kellyrsch/PLATEAUcitygml2cityjson/main/process/A2/02_mapping_ADE/uro_opencode.ext.json",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "versionCityJSON": "2.0",
   "description": "Extension for selected attributes of the Urban Object Module (i-UR) of the PLATEAU Urban Planning ADE, mapped from CityGML 2.0 to CityJSON 2.0",
 
@@ -47,18 +47,86 @@
       "additionalProperties": false
     },
 
-    "riskAttribute": {
+    "cl_DataQualityAttribute_appearanceSrcDesc": {
+      "type": "object",
+      "properties": {
+        "value": { "enum": [ "1", "2", "3", "4", "5", "88", "99" ] },
+        "codeSpace": { "type": "string" }
+      },
+      "required": [ "value" ],
+      "additionalProperties": false
+    },
+
+    "RiverFloodingRiskAttribute": {
       "type": "object",
       "properties": {
         "description": { "$ref": "#/definitions/code" },
         "rank": { "$ref": "#/definitions/code" },
         "rankOrg": { "$ref": "#/definitions/code" },
+        "depth": { "$ref": "#/definitions/measure" },
         "adminType": { "$ref": "#/definitions/code" },
         "scale": { "$ref": "#/definitions/code" },
-        "areaType": { "$ref": "#/definitions/code" },
-        "depth": { "$ref": "#/definitions/measure" },
         "duration": { "$ref": "#/definitions/measure" }
       },
+      "required": [ "description", "adminType", "scale" ],
+      "additionalProperties": false
+    },
+
+    "TsunamiRiskAttribute": {
+      "type": "object",
+      "properties": {
+        "description": { "$ref": "#/definitions/code" },
+        "rank": { "$ref": "#/definitions/code" },
+        "rankOrg": { "$ref": "#/definitions/code" },
+        "depth": { "$ref": "#/definitions/measure" }
+      },
+      "required": [ "description" ],
+      "additionalProperties": false
+    },
+
+    "HighTideRiskAttribute": {
+      "type": "object",
+      "properties": {
+        "description": { "$ref": "#/definitions/code" },
+        "rank": { "$ref": "#/definitions/code" },
+        "rankOrg": { "$ref": "#/definitions/code" },
+        "depth": { "$ref": "#/definitions/measure" }
+      },
+      "required": [ "description" ],
+      "additionalProperties": false
+    },
+
+    "InlandFloodingRiskAttribute": {
+      "type": "object",
+      "properties": {
+        "description": { "$ref": "#/definitions/code" },
+        "rank": { "$ref": "#/definitions/code" },
+        "rankOrg": { "$ref": "#/definitions/code" },
+        "depth": { "$ref": "#/definitions/measure" }
+      },
+      "required": [ "description" ],
+      "additionalProperties": false
+    },
+
+    "ReservoirFloodingRiskAttribute": {
+      "type": "object",
+      "properties": {
+        "description": { "$ref": "#/definitions/code" },
+        "rank": { "$ref": "#/definitions/code" },
+        "rankOrg": { "$ref": "#/definitions/code" },
+        "depth": { "$ref": "#/definitions/measure" }
+      },
+      "required": [ "description" ],
+      "additionalProperties": false
+    },
+
+    "LandSlideRiskAttribute": {
+      "type": "object",
+      "properties": {
+        "description": { "$ref": "#/definitions/code" },
+        "areaType": { "$ref": "#/definitions/code" }
+      },
+      "required": [ "description", "areaType" ],
       "additionalProperties": false
     },
 
@@ -68,16 +136,29 @@
         "key": { "$ref": "#/definitions/code" },
         "codeValue": { "$ref": "#/definitions/code" }
       },
+      "required": [ "key", "codeValue" ],
       "additionalProperties": false
     },
 
     "publicSurveyDataQuality": {
       "type": "object",
       "properties": {
-        "publicSurveySrcDescLod0": { "$ref": "#/definitions/code" },
-        "publicSurveySrcDescLod1": { "$ref": "#/definitions/code" },
-        "publicSurveySrcDescLod2": { "$ref": "#/definitions/code" },
-        "publicSurveySrcDescLod3": { "$ref": "#/definitions/code" },
+        "publicSurveySrcDescLod0": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/code" }
+        },
+        "publicSurveySrcDescLod1": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/code" }
+        },
+        "publicSurveySrcDescLod2": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/code" }
+        },
+        "publicSurveySrcDescLod3": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/code" }
+        },
         "srcScaleLod0": { "$ref": "#/definitions/code" },
         "srcScaleLod1": { "$ref": "#/definitions/code" },
         "srcScaleLod2": { "$ref": "#/definitions/code" },
@@ -94,6 +175,7 @@
         "uro-prefecture": { "$ref": "#/definitions/code" },
         "uro-partID": { "type": "integer" }
       },
+      "required": [ "uro-buildingID", "uro-city" ],
       "additionalProperties": false
     },
 
@@ -142,6 +224,7 @@
         "uro-note": { "type": "string" },
         "uro-surveyYear": { "type": "integer" }
       },
+      "required": [ "uro-surveyYear" ],
       "additionalProperties": false
     },
 
@@ -170,18 +253,19 @@
         "uro-yearClosed": { "type": "integer" },
         "uro-inauguralDate": { "type": "string" }
       },
+      "required": [ "uro-surveyYear" ],
       "additionalProperties": false
     },
 
     "bldgDisasterRiskAttribute": {
       "type": "object",
       "properties": {
-        "RiverFloodingRiskAttribute": { "$ref": "#/definitions/riskAttribute" },
-        "TsunamiRiskAttribute": { "$ref": "#/definitions/riskAttribute" },
-        "LandSlideRiskAttribute": { "$ref": "#/definitions/riskAttribute" },
-        "HighTideRiskAttribute": { "$ref": "#/definitions/riskAttribute" },
-        "InlandFloodingRiskAttribute": { "$ref": "#/definitions/riskAttribute" },
-        "ReservoirFloodingRiskAttribute": { "$ref": "#/definitions/riskAttribute" }
+        "RiverFloodingRiskAttribute": { "$ref": "#/definitions/RiverFloodingRiskAttribute" },
+        "TsunamiRiskAttribute": { "$ref": "#/definitions/TsunamiRiskAttribute" },
+        "LandSlideRiskAttribute": { "$ref": "#/definitions/LandSlideRiskAttribute" },
+        "HighTideRiskAttribute": { "$ref": "#/definitions/HighTideRiskAttribute" },
+        "InlandFloodingRiskAttribute": { "$ref": "#/definitions/InlandFloodingRiskAttribute" },
+        "ReservoirFloodingRiskAttribute": { "$ref": "#/definitions/ReservoirFloodingRiskAttribute" }
       },
       "additionalProperties": false
     },
@@ -194,24 +278,53 @@
     "bldgDataQualityAttribute": {
       "type": "object",
       "properties": {
-        "geometrySrcDescLod0": { "$ref": "#/definitions/code" },
-        "geometrySrcDescLod1": { "$ref": "#/definitions/code" },
-        "geometrySrcDescLod2": { "$ref": "#/definitions/code" },
-        "geometrySrcDescLod3": { "$ref": "#/definitions/code" },
-        "appearanceSrcDescLod0": { "$ref": "#/definitions/code" },
-        "appearanceSrcDescLod1": { "$ref": "#/definitions/code" },
-        "appearanceSrcDescLod2": { "$ref": "#/definitions/code" },
-        "appearanceSrcDescLod3": { "$ref": "#/definitions/code" },
+        "geometrySrcDescLod0": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/code" }
+        },
+        "geometrySrcDescLod1": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/definitions/code" }
+        },
+        "geometrySrcDescLod2": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/code" }
+        },
+        "geometrySrcDescLod3": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/code" }
+        },
+        "appearanceSrcDescLod0": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/cl_DataQualityAttribute_appearanceSrcDesc" }
+        },
+        "appearanceSrcDescLod1": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/cl_DataQualityAttribute_appearanceSrcDesc" }
+        },
+        "appearanceSrcDescLod2": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/cl_DataQualityAttribute_appearanceSrcDesc" }
+        },
+        "appearanceSrcDescLod3": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/cl_DataQualityAttribute_appearanceSrcDesc" }
+        },
         "thematicSrcDesc": {
           "type": "array",
           "items": { "$ref": "#/definitions/code" }
         },
-        "lodType": { "$ref": "#/definitions/code" },
+        "lodType": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/code" }
+        },
         "lod1HeightType": { "$ref": "#/definitions/code" },
         "publicSurveyDataQualityAttribute": {
           "$ref": "#/definitions/publicSurveyDataQuality"
         }
       },
+      "required": [ "geometrySrcDescLod1" ],
       "additionalProperties": false
     }
   },

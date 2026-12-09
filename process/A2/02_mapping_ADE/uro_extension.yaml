@@ -1,6 +1,6 @@
 extension:
   name: uro
-  version: 0.2.0
+  version: 0.3.0
   versionCityJSON: '2.0'
   description: Extension for selected attributes of the Urban Object Module (i-UR) of the PLATEAU Urban Planning ADE, mapped from CityGML 2.0 to CityJSON 2.0
   authors:
@@ -18,7 +18,7 @@ schema:
   type: CityJSONExtension
   name: uro
   url: https://raw.githubusercontent.com/kellyrsch/PLATEAUcitygml2cityjson/main/process/A2/02_mapping_ADE/uro_opencode.ext.json
-  version: 0.2.0
+  version: 0.3.0
   versionCityJSON: '2.0'
   description: Extension for selected attributes of the Urban Object Module (i-UR) of the PLATEAU Urban Planning ADE, mapped from CityGML 2.0 to CityJSON 2.0
   definitions:
@@ -68,7 +68,24 @@ schema:
       required:
       - value
       additionalProperties: false
-    riskAttribute:
+    cl_DataQualityAttribute_appearanceSrcDesc:
+      type: object
+      properties:
+        value:
+          enum:
+          - '1'
+          - '2'
+          - '3'
+          - '4'
+          - '5'
+          - '88'
+          - '99'
+        codeSpace:
+          type: string
+      required:
+      - value
+      additionalProperties: false
+    RiverFloodingRiskAttribute:
       type: object
       properties:
         description:
@@ -77,16 +94,85 @@ schema:
           $ref: '#/definitions/code'
         rankOrg:
           $ref: '#/definitions/code'
+        depth:
+          $ref: '#/definitions/measure'
         adminType:
           $ref: '#/definitions/code'
         scale:
           $ref: '#/definitions/code'
-        areaType:
+        duration:
+          $ref: '#/definitions/measure'
+      required:
+      - description
+      - adminType
+      - scale
+      additionalProperties: false
+    TsunamiRiskAttribute:
+      type: object
+      properties:
+        description:
+          $ref: '#/definitions/code'
+        rank:
+          $ref: '#/definitions/code'
+        rankOrg:
           $ref: '#/definitions/code'
         depth:
           $ref: '#/definitions/measure'
-        duration:
+      required:
+      - description
+      additionalProperties: false
+    HighTideRiskAttribute:
+      type: object
+      properties:
+        description:
+          $ref: '#/definitions/code'
+        rank:
+          $ref: '#/definitions/code'
+        rankOrg:
+          $ref: '#/definitions/code'
+        depth:
           $ref: '#/definitions/measure'
+      required:
+      - description
+      additionalProperties: false
+    InlandFloodingRiskAttribute:
+      type: object
+      properties:
+        description:
+          $ref: '#/definitions/code'
+        rank:
+          $ref: '#/definitions/code'
+        rankOrg:
+          $ref: '#/definitions/code'
+        depth:
+          $ref: '#/definitions/measure'
+      required:
+      - description
+      additionalProperties: false
+    ReservoirFloodingRiskAttribute:
+      type: object
+      properties:
+        description:
+          $ref: '#/definitions/code'
+        rank:
+          $ref: '#/definitions/code'
+        rankOrg:
+          $ref: '#/definitions/code'
+        depth:
+          $ref: '#/definitions/measure'
+      required:
+      - description
+      additionalProperties: false
+    LandSlideRiskAttribute:
+      type: object
+      properties:
+        description:
+          $ref: '#/definitions/code'
+        areaType:
+          $ref: '#/definitions/code'
+      required:
+      - description
+      - areaType
       additionalProperties: false
     keyValuePair:
       type: object
@@ -95,18 +181,29 @@ schema:
           $ref: '#/definitions/code'
         codeValue:
           $ref: '#/definitions/code'
+      required:
+      - key
+      - codeValue
       additionalProperties: false
     publicSurveyDataQuality:
       type: object
       properties:
         publicSurveySrcDescLod0:
-          $ref: '#/definitions/code'
+          type: array
+          items:
+            $ref: '#/definitions/code'
         publicSurveySrcDescLod1:
-          $ref: '#/definitions/code'
+          type: array
+          items:
+            $ref: '#/definitions/code'
         publicSurveySrcDescLod2:
-          $ref: '#/definitions/code'
+          type: array
+          items:
+            $ref: '#/definitions/code'
         publicSurveySrcDescLod3:
-          $ref: '#/definitions/code'
+          type: array
+          items:
+            $ref: '#/definitions/code'
         srcScaleLod0:
           $ref: '#/definitions/code'
         srcScaleLod1:
@@ -127,6 +224,9 @@ schema:
           $ref: '#/definitions/code'
         uro-partID:
           type: integer
+      required:
+      - uro-buildingID
+      - uro-city
       additionalProperties: false
     buildingDetailAttribute:
       type: object
@@ -209,6 +309,8 @@ schema:
           type: string
         uro-surveyYear:
           type: integer
+      required:
+      - uro-surveyYear
       additionalProperties: false
     largeCustomerFacilityAttribute:
       type: object
@@ -251,22 +353,24 @@ schema:
           type: integer
         uro-inauguralDate:
           type: string
+      required:
+      - uro-surveyYear
       additionalProperties: false
     bldgDisasterRiskAttribute:
       type: object
       properties:
         RiverFloodingRiskAttribute:
-          $ref: '#/definitions/riskAttribute'
+          $ref: '#/definitions/RiverFloodingRiskAttribute'
         TsunamiRiskAttribute:
-          $ref: '#/definitions/riskAttribute'
+          $ref: '#/definitions/TsunamiRiskAttribute'
         LandSlideRiskAttribute:
-          $ref: '#/definitions/riskAttribute'
+          $ref: '#/definitions/LandSlideRiskAttribute'
         HighTideRiskAttribute:
-          $ref: '#/definitions/riskAttribute'
+          $ref: '#/definitions/HighTideRiskAttribute'
         InlandFloodingRiskAttribute:
-          $ref: '#/definitions/riskAttribute'
+          $ref: '#/definitions/InlandFloodingRiskAttribute'
         ReservoirFloodingRiskAttribute:
-          $ref: '#/definitions/riskAttribute'
+          $ref: '#/definitions/ReservoirFloodingRiskAttribute'
       additionalProperties: false
     bldgKeyValuePairAttribute:
       type: array
@@ -276,31 +380,52 @@ schema:
       type: object
       properties:
         geometrySrcDescLod0:
-          $ref: '#/definitions/code'
+          type: array
+          items:
+            $ref: '#/definitions/code'
         geometrySrcDescLod1:
-          $ref: '#/definitions/code'
+          type: array
+          minItems: 1
+          items:
+            $ref: '#/definitions/code'
         geometrySrcDescLod2:
-          $ref: '#/definitions/code'
+          type: array
+          items:
+            $ref: '#/definitions/code'
         geometrySrcDescLod3:
-          $ref: '#/definitions/code'
+          type: array
+          items:
+            $ref: '#/definitions/code'
         appearanceSrcDescLod0:
-          $ref: '#/definitions/code'
+          type: array
+          items:
+            $ref: '#/definitions/cl_DataQualityAttribute_appearanceSrcDesc'
         appearanceSrcDescLod1:
-          $ref: '#/definitions/code'
+          type: array
+          items:
+            $ref: '#/definitions/cl_DataQualityAttribute_appearanceSrcDesc'
         appearanceSrcDescLod2:
-          $ref: '#/definitions/code'
+          type: array
+          items:
+            $ref: '#/definitions/cl_DataQualityAttribute_appearanceSrcDesc'
         appearanceSrcDescLod3:
-          $ref: '#/definitions/code'
+          type: array
+          items:
+            $ref: '#/definitions/cl_DataQualityAttribute_appearanceSrcDesc'
         thematicSrcDesc:
           type: array
           items:
             $ref: '#/definitions/code'
         lodType:
-          $ref: '#/definitions/code'
+          type: array
+          items:
+            $ref: '#/definitions/code'
         lod1HeightType:
           $ref: '#/definitions/code'
         publicSurveyDataQualityAttribute:
           $ref: '#/definitions/publicSurveyDataQuality'
+      required:
+      - geometrySrcDescLod1
       additionalProperties: false
   extraRootProperties: {}
   extraAttributes:

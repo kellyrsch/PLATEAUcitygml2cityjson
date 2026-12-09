@@ -1,9 +1,633 @@
 [extension]
 name = "uro"
-version = "0.2.0"
+version = "0.3.0"
 versionCityJSON = "2.0"
 description = "Extension for selected attributes of the Urban Object Module (i-UR) of the PLATEAU Urban Planning ADE, mapped from CityGML 2.0 to CityJSON 2.0"
-authors = ["Kelly"]
+authors = [
+    "Kelly",
+]
 repository = "https://github.com/kellyrsch/PLATEAUcitygml2cityjson"
-keywords = ["i-ur", "uro", "plateau", "urban-planning", "ade", "citygml"]
+keywords = [
+    "i-ur",
+    "uro",
+    "plateau",
+    "urban-planning",
+    "ade",
+    "citygml",
+]
 license = "MIT"
+
+[schema]
+type = "CityJSONExtension"
+name = "uro"
+url = "https://raw.githubusercontent.com/kellyrsch/PLATEAUcitygml2cityjson/main/process/A2/02_mapping_ADE/uro_opencode.ext.json"
+version = "0.3.0"
+versionCityJSON = "2.0"
+description = "Extension for selected attributes of the Urban Object Module (i-UR) of the PLATEAU Urban Planning ADE, mapped from CityGML 2.0 to CityJSON 2.0"
+
+[schema.definitions.measure]
+type = "object"
+required = [
+    "value",
+    "uom",
+]
+additionalProperties = false
+
+[schema.definitions.measure.properties.value]
+type = "number"
+
+[schema.definitions.measure.properties.uom]
+type = "string"
+
+[schema.definitions.percentage]
+type = "object"
+required = [
+    "value",
+    "uom",
+]
+additionalProperties = false
+
+[schema.definitions.percentage.properties.value]
+type = "number"
+
+[schema.definitions.percentage.properties.uom]
+enum = [
+    "%",
+]
+
+[schema.definitions.code]
+type = "object"
+required = [
+    "value",
+]
+additionalProperties = false
+
+[schema.definitions.code.properties.value]
+type = "string"
+
+[schema.definitions.code.properties.codeSpace]
+type = "string"
+
+[schema.definitions.urbanPlanType]
+type = "object"
+required = [
+    "value",
+]
+additionalProperties = false
+
+[schema.definitions.urbanPlanType.properties.value]
+enum = [
+    "21",
+    "26",
+    "27",
+]
+
+[schema.definitions.urbanPlanType.properties.codeSpace]
+type = "string"
+
+[schema.definitions.cl_DataQualityAttribute_appearanceSrcDesc]
+type = "object"
+required = [
+    "value",
+]
+additionalProperties = false
+
+[schema.definitions.cl_DataQualityAttribute_appearanceSrcDesc.properties.value]
+enum = [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "88",
+    "99",
+]
+
+[schema.definitions.cl_DataQualityAttribute_appearanceSrcDesc.properties.codeSpace]
+type = "string"
+
+[schema.definitions.RiverFloodingRiskAttribute]
+type = "object"
+required = [
+    "description",
+    "adminType",
+    "scale",
+]
+additionalProperties = false
+
+[schema.definitions.RiverFloodingRiskAttribute.properties.description]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.RiverFloodingRiskAttribute.properties.rank]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.RiverFloodingRiskAttribute.properties.rankOrg]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.RiverFloodingRiskAttribute.properties.depth]
+"$ref" = "#/definitions/measure"
+
+[schema.definitions.RiverFloodingRiskAttribute.properties.adminType]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.RiverFloodingRiskAttribute.properties.scale]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.RiverFloodingRiskAttribute.properties.duration]
+"$ref" = "#/definitions/measure"
+
+[schema.definitions.TsunamiRiskAttribute]
+type = "object"
+required = [
+    "description",
+]
+additionalProperties = false
+
+[schema.definitions.TsunamiRiskAttribute.properties.description]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.TsunamiRiskAttribute.properties.rank]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.TsunamiRiskAttribute.properties.rankOrg]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.TsunamiRiskAttribute.properties.depth]
+"$ref" = "#/definitions/measure"
+
+[schema.definitions.HighTideRiskAttribute]
+type = "object"
+required = [
+    "description",
+]
+additionalProperties = false
+
+[schema.definitions.HighTideRiskAttribute.properties.description]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.HighTideRiskAttribute.properties.rank]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.HighTideRiskAttribute.properties.rankOrg]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.HighTideRiskAttribute.properties.depth]
+"$ref" = "#/definitions/measure"
+
+[schema.definitions.InlandFloodingRiskAttribute]
+type = "object"
+required = [
+    "description",
+]
+additionalProperties = false
+
+[schema.definitions.InlandFloodingRiskAttribute.properties.description]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.InlandFloodingRiskAttribute.properties.rank]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.InlandFloodingRiskAttribute.properties.rankOrg]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.InlandFloodingRiskAttribute.properties.depth]
+"$ref" = "#/definitions/measure"
+
+[schema.definitions.ReservoirFloodingRiskAttribute]
+type = "object"
+required = [
+    "description",
+]
+additionalProperties = false
+
+[schema.definitions.ReservoirFloodingRiskAttribute.properties.description]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.ReservoirFloodingRiskAttribute.properties.rank]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.ReservoirFloodingRiskAttribute.properties.rankOrg]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.ReservoirFloodingRiskAttribute.properties.depth]
+"$ref" = "#/definitions/measure"
+
+[schema.definitions.LandSlideRiskAttribute]
+type = "object"
+required = [
+    "description",
+    "areaType",
+]
+additionalProperties = false
+
+[schema.definitions.LandSlideRiskAttribute.properties.description]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.LandSlideRiskAttribute.properties.areaType]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.keyValuePair]
+type = "object"
+required = [
+    "key",
+    "codeValue",
+]
+additionalProperties = false
+
+[schema.definitions.keyValuePair.properties.key]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.keyValuePair.properties.codeValue]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.publicSurveyDataQuality]
+type = "object"
+additionalProperties = false
+
+[schema.definitions.publicSurveyDataQuality.properties.publicSurveySrcDescLod0]
+type = "array"
+
+[schema.definitions.publicSurveyDataQuality.properties.publicSurveySrcDescLod0.items]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.publicSurveyDataQuality.properties.publicSurveySrcDescLod1]
+type = "array"
+
+[schema.definitions.publicSurveyDataQuality.properties.publicSurveySrcDescLod1.items]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.publicSurveyDataQuality.properties.publicSurveySrcDescLod2]
+type = "array"
+
+[schema.definitions.publicSurveyDataQuality.properties.publicSurveySrcDescLod2.items]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.publicSurveyDataQuality.properties.publicSurveySrcDescLod3]
+type = "array"
+
+[schema.definitions.publicSurveyDataQuality.properties.publicSurveySrcDescLod3.items]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.publicSurveyDataQuality.properties.srcScaleLod0]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.publicSurveyDataQuality.properties.srcScaleLod1]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.publicSurveyDataQuality.properties.srcScaleLod2]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.publicSurveyDataQuality.properties.srcScaleLod3]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.buildingIDAttribute]
+type = "object"
+required = [
+    "uro-buildingID",
+    "uro-city",
+]
+additionalProperties = false
+
+[schema.definitions.buildingIDAttribute.properties.uro-buildingID]
+type = "string"
+
+[schema.definitions.buildingIDAttribute.properties.uro-city]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.buildingIDAttribute.properties.uro-prefecture]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.buildingIDAttribute.properties.uro-partID]
+type = "integer"
+
+[schema.definitions.buildingDetailAttribute]
+type = "object"
+required = [
+    "uro-surveyYear",
+]
+additionalProperties = false
+
+[schema.definitions.buildingDetailAttribute.properties.uro-urbanPlanType]
+"$ref" = "#/definitions/urbanPlanType"
+
+[schema.definitions.buildingDetailAttribute.properties.uro-siteArea]
+"$ref" = "#/definitions/measure"
+
+[schema.definitions.buildingDetailAttribute.properties.uro-totalFloorArea]
+"$ref" = "#/definitions/measure"
+
+[schema.definitions.buildingDetailAttribute.properties.uro-buildingFootprintArea]
+"$ref" = "#/definitions/measure"
+
+[schema.definitions.buildingDetailAttribute.properties.uro-buildingRoofEdgeArea]
+"$ref" = "#/definitions/measure"
+
+[schema.definitions.buildingDetailAttribute.properties.uro-developmentArea]
+"$ref" = "#/definitions/measure"
+
+[schema.definitions.buildingDetailAttribute.properties.uro-buildingHeight]
+"$ref" = "#/definitions/measure"
+
+[schema.definitions.buildingDetailAttribute.properties.uro-eaveHeight]
+"$ref" = "#/definitions/measure"
+
+[schema.definitions.buildingDetailAttribute.properties.uro-buildingStructureType]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.buildingDetailAttribute.properties.uro-buildingStructureOrgType]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.buildingDetailAttribute.properties.uro-fireproofStructureType]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.buildingDetailAttribute.properties.uro-areaClassificationType]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.buildingDetailAttribute.properties.uro-landUseType]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.buildingDetailAttribute.properties.uro-majorUsage]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.buildingDetailAttribute.properties.uro-majorUsage2]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.buildingDetailAttribute.properties.uro-orgUsage]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.buildingDetailAttribute.properties.uro-orgUsage2]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.buildingDetailAttribute.properties.uro-detailedUsage]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.buildingDetailAttribute.properties.uro-detailedUsage2]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.buildingDetailAttribute.properties.uro-detailedUsage3]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.buildingDetailAttribute.properties.uro-groundFloorUsage]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.buildingDetailAttribute.properties.uro-secondFloorUsage]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.buildingDetailAttribute.properties.uro-thirdFloorUsage]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.buildingDetailAttribute.properties.uro-basementUsage]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.buildingDetailAttribute.properties.uro-basementFirstUsage]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.buildingDetailAttribute.properties.uro-basementSecondUsage]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.buildingDetailAttribute.properties.uro-vacancy]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.buildingDetailAttribute.properties.uro-districtsAndZonesType]
+type = "array"
+
+[schema.definitions.buildingDetailAttribute.properties.uro-districtsAndZonesType.items]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.buildingDetailAttribute.properties.uro-buildingCoverageRate]
+"$ref" = "#/definitions/percentage"
+
+[schema.definitions.buildingDetailAttribute.properties.uro-floorAreaRate]
+"$ref" = "#/definitions/percentage"
+
+[schema.definitions.buildingDetailAttribute.properties.uro-specifiedBuildingCoverageRate]
+"$ref" = "#/definitions/percentage"
+
+[schema.definitions.buildingDetailAttribute.properties.uro-specifiedFloorAreaRate]
+"$ref" = "#/definitions/percentage"
+
+[schema.definitions.buildingDetailAttribute.properties.uro-standardFloorAreaRate]
+"$ref" = "#/definitions/percentage"
+
+[schema.definitions.buildingDetailAttribute.properties.uro-serialNumberOfBuildingCertification]
+type = "string"
+
+[schema.definitions.buildingDetailAttribute.properties.uro-implementingBody]
+type = "string"
+
+[schema.definitions.buildingDetailAttribute.properties.uro-reference]
+type = "string"
+
+[schema.definitions.buildingDetailAttribute.properties.uro-note]
+type = "string"
+
+[schema.definitions.buildingDetailAttribute.properties.uro-surveyYear]
+type = "integer"
+
+[schema.definitions.largeCustomerFacilityAttribute]
+type = "object"
+required = [
+    "uro-surveyYear",
+]
+additionalProperties = false
+
+[schema.definitions.largeCustomerFacilityAttribute.properties.uro-urbanPlanType]
+"$ref" = "#/definitions/urbanPlanType"
+
+[schema.definitions.largeCustomerFacilityAttribute.properties.uro-availability]
+type = "boolean"
+
+[schema.definitions.largeCustomerFacilityAttribute.properties.uro-class]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.largeCustomerFacilityAttribute.properties.uro-areaClassificationType]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.largeCustomerFacilityAttribute.properties.uro-landUseType]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.largeCustomerFacilityAttribute.properties.uro-districtsAndZonesType]
+type = "array"
+
+[schema.definitions.largeCustomerFacilityAttribute.properties.uro-districtsAndZonesType.items]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.largeCustomerFacilityAttribute.properties.uro-name]
+type = "string"
+
+[schema.definitions.largeCustomerFacilityAttribute.properties.uro-owner]
+type = "string"
+
+[schema.definitions.largeCustomerFacilityAttribute.properties.uro-keyTenants]
+type = "string"
+
+[schema.definitions.largeCustomerFacilityAttribute.properties.uro-reference]
+type = "string"
+
+[schema.definitions.largeCustomerFacilityAttribute.properties.uro-note]
+type = "string"
+
+[schema.definitions.largeCustomerFacilityAttribute.properties.uro-capacity]
+type = "integer"
+
+[schema.definitions.largeCustomerFacilityAttribute.properties.uro-totalFloorArea]
+"$ref" = "#/definitions/measure"
+
+[schema.definitions.largeCustomerFacilityAttribute.properties.uro-totalStoreFloorArea]
+"$ref" = "#/definitions/measure"
+
+[schema.definitions.largeCustomerFacilityAttribute.properties.uro-surveyYear]
+type = "integer"
+
+[schema.definitions.largeCustomerFacilityAttribute.properties.uro-yearOpened]
+type = "integer"
+
+[schema.definitions.largeCustomerFacilityAttribute.properties.uro-yearClosed]
+type = "integer"
+
+[schema.definitions.largeCustomerFacilityAttribute.properties.uro-inauguralDate]
+type = "string"
+
+[schema.definitions.bldgDisasterRiskAttribute]
+type = "object"
+additionalProperties = false
+
+[schema.definitions.bldgDisasterRiskAttribute.properties.RiverFloodingRiskAttribute]
+"$ref" = "#/definitions/RiverFloodingRiskAttribute"
+
+[schema.definitions.bldgDisasterRiskAttribute.properties.TsunamiRiskAttribute]
+"$ref" = "#/definitions/TsunamiRiskAttribute"
+
+[schema.definitions.bldgDisasterRiskAttribute.properties.LandSlideRiskAttribute]
+"$ref" = "#/definitions/LandSlideRiskAttribute"
+
+[schema.definitions.bldgDisasterRiskAttribute.properties.HighTideRiskAttribute]
+"$ref" = "#/definitions/HighTideRiskAttribute"
+
+[schema.definitions.bldgDisasterRiskAttribute.properties.InlandFloodingRiskAttribute]
+"$ref" = "#/definitions/InlandFloodingRiskAttribute"
+
+[schema.definitions.bldgDisasterRiskAttribute.properties.ReservoirFloodingRiskAttribute]
+"$ref" = "#/definitions/ReservoirFloodingRiskAttribute"
+
+[schema.definitions.bldgKeyValuePairAttribute]
+type = "array"
+
+[schema.definitions.bldgKeyValuePairAttribute.items]
+"$ref" = "#/definitions/keyValuePair"
+
+[schema.definitions.bldgDataQualityAttribute]
+type = "object"
+required = [
+    "geometrySrcDescLod1",
+]
+additionalProperties = false
+
+[schema.definitions.bldgDataQualityAttribute.properties.geometrySrcDescLod0]
+type = "array"
+
+[schema.definitions.bldgDataQualityAttribute.properties.geometrySrcDescLod0.items]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.bldgDataQualityAttribute.properties.geometrySrcDescLod1]
+type = "array"
+minItems = 1
+
+[schema.definitions.bldgDataQualityAttribute.properties.geometrySrcDescLod1.items]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.bldgDataQualityAttribute.properties.geometrySrcDescLod2]
+type = "array"
+
+[schema.definitions.bldgDataQualityAttribute.properties.geometrySrcDescLod2.items]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.bldgDataQualityAttribute.properties.geometrySrcDescLod3]
+type = "array"
+
+[schema.definitions.bldgDataQualityAttribute.properties.geometrySrcDescLod3.items]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.bldgDataQualityAttribute.properties.appearanceSrcDescLod0]
+type = "array"
+
+[schema.definitions.bldgDataQualityAttribute.properties.appearanceSrcDescLod0.items]
+"$ref" = "#/definitions/cl_DataQualityAttribute_appearanceSrcDesc"
+
+[schema.definitions.bldgDataQualityAttribute.properties.appearanceSrcDescLod1]
+type = "array"
+
+[schema.definitions.bldgDataQualityAttribute.properties.appearanceSrcDescLod1.items]
+"$ref" = "#/definitions/cl_DataQualityAttribute_appearanceSrcDesc"
+
+[schema.definitions.bldgDataQualityAttribute.properties.appearanceSrcDescLod2]
+type = "array"
+
+[schema.definitions.bldgDataQualityAttribute.properties.appearanceSrcDescLod2.items]
+"$ref" = "#/definitions/cl_DataQualityAttribute_appearanceSrcDesc"
+
+[schema.definitions.bldgDataQualityAttribute.properties.appearanceSrcDescLod3]
+type = "array"
+
+[schema.definitions.bldgDataQualityAttribute.properties.appearanceSrcDescLod3.items]
+"$ref" = "#/definitions/cl_DataQualityAttribute_appearanceSrcDesc"
+
+[schema.definitions.bldgDataQualityAttribute.properties.thematicSrcDesc]
+type = "array"
+
+[schema.definitions.bldgDataQualityAttribute.properties.thematicSrcDesc.items]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.bldgDataQualityAttribute.properties.lodType]
+type = "array"
+
+[schema.definitions.bldgDataQualityAttribute.properties.lodType.items]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.bldgDataQualityAttribute.properties.lod1HeightType]
+"$ref" = "#/definitions/code"
+
+[schema.definitions.bldgDataQualityAttribute.properties.publicSurveyDataQualityAttribute]
+"$ref" = "#/definitions/publicSurveyDataQuality"
+
+[schema.extraRootProperties]
+
+[schema.extraAttributes.Building."+uro-buildingIDAttribute"]
+"$ref" = "#/definitions/buildingIDAttribute"
+
+[schema.extraAttributes.Building."+uro-buildingDetailAttribute"]
+"$ref" = "#/definitions/buildingDetailAttribute"
+
+[schema.extraAttributes.Building."+uro-largeCustomerFacilityAttribute"]
+"$ref" = "#/definitions/largeCustomerFacilityAttribute"
+
+[schema.extraAttributes.Building."+uro-bldgDisasterRiskAttribute"]
+"$ref" = "#/definitions/bldgDisasterRiskAttribute"
+
+[schema.extraAttributes.Building."+uro-bldgKeyValuePairAttribute"]
+"$ref" = "#/definitions/bldgKeyValuePairAttribute"
+
+[schema.extraAttributes.Building."+uro-bldgDataQualityAttribute"]
+"$ref" = "#/definitions/bldgDataQualityAttribute"
+
+[schema.extraAttributes.BuildingPart."+uro-buildingIDAttribute"]
+"$ref" = "#/definitions/buildingIDAttribute"
+
+[schema.extraAttributes.BuildingPart."+uro-buildingDetailAttribute"]
+"$ref" = "#/definitions/buildingDetailAttribute"
+
+[schema.extraAttributes.BuildingPart."+uro-largeCustomerFacilityAttribute"]
+"$ref" = "#/definitions/largeCustomerFacilityAttribute"
+
+[schema.extraAttributes.BuildingPart."+uro-bldgDisasterRiskAttribute"]
+"$ref" = "#/definitions/bldgDisasterRiskAttribute"
+
+[schema.extraAttributes.BuildingPart."+uro-bldgKeyValuePairAttribute"]
+"$ref" = "#/definitions/bldgKeyValuePairAttribute"
+
+[schema.extraAttributes.BuildingPart."+uro-bldgDataQualityAttribute"]
+"$ref" = "#/definitions/bldgDataQualityAttribute"
+
+[schema.extraSemanticSurfaces]
+
+[schema.extraCityObjects]
