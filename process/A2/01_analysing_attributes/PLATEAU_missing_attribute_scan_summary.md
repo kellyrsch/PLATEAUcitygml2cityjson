@@ -133,4 +133,5 @@ Objective: choose at most 4 additional cities to maximise distinct attributes, t
 | 4/33 | 太地町 (Taiji), 東温市 (Toon) | 0.10 GB |
 | 3/33 | 太地町 (Taiji), 三条市 (Sanjo) | 0.03 GB |
 | 2/33 | 太地町 (Taiji) | 0.02 GB |
+
 Note: the two reference entries and the note entry are tagged with their parent class so they aren't confused, since those leaf names exist under multiple ADE classes.
