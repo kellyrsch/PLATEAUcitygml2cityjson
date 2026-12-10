@@ -87,3 +87,50 @@ Notes:
 - Smaller subsets still cover most attributes; the 5 mandatory cities alone cover 20/43.
 
 - Detection is schema/element presence, matching the `bldgWithAttrCount` logic of `plateau_ade_analysis_v3.py` (class-scoped, so duplicate leaf names such as `totalFloorArea` under different classes are separated).
+
+## ≤4-city recommendation (whole CityGML ZIP, no LOD4)
+
+Prompt: 
+> If I only want to download at the most 4 more cities, which ones would you recommend? Take into account that I dont necessarily want attribtues about LOD4, I prefer to download as little GB as can (while still covering the most attributes), and the cities should complement each other and my current cities to include the most attributes.
+
+Objective: choose at most 4 additional cities to maximise distinct attributes, then minimise total download. These are additional to the six cities already analysed. Coverage is measured out of the 33 achievable non-LOD4 attributes. The 2 LOD4 attributes (`uro:srcScaleLod4`, `uro:publicSurveySrcDescLod4`) and the 8 attributes never populated in any latest dataset (`uro:majorUsage2`, `uro:detailedUsage2`, `uro:detailedUsage3`, `uro:standardFloorAreaRate`, `uro:eaveHeight`, `uro:availability`, `uro:note` [LargeCustomerFacility], `uro:tranDataAcquisition`) are excluded. Sizes are full per-city CityGML ZIPs; 25/33 is the maximum achievable with 4 cities.
+
+### Main options
+
+| Option | Cities | Covers | Download |
+|--------|--------|:------:|---------:|
+| Max coverage | うきは市 (Ukiha), 大阪市 (Osaka), 相馬市 (Soma), 久留米市 (Kurume) | 25/33 | 4.48 GB |
+| Compromise | うきは市 (Ukiha), 大阪市 (Osaka), 相馬市 (Soma), 三郷町 (Sango) | 23/33 | 2.92 GB |
+| Best value | 大阪市 (Osaka), 相馬市 (Soma), 古賀市 (Koga), 三郷町 (Sango) | 22/33 | 2.19 GB |
+
+**Max-coverage set covers (25):** `uro:branchID`, `uro:partID`, `uro:serialNumberOfBuildingCertification`, `uro:groundFloorUsage`, `uro:secondFloorUsage`, `uro:thirdFloorUsage`, `uro:basementFirstUsage`, `uro:basementSecondUsage`, `uro:vacancy`, `uro:buildingCoverageRate`, `uro:floorAreaRate`, `uro:note` [BuildingDetail], `uro:class`, `uro:name`, `uro:capacity`, `uro:owner`, `uro:totalFloorArea`, `uro:inauguralDate`, `uro:yearOpened`, `uro:yearClosed`, `uro:keyTenants`, `uro:reference` [LargeCustomerFacility], `uro:publicSurveyDataQualityAttribute`, `uro:srcScaleLod3`, `uro:publicSurveySrcDescLod3`
+
+**Max-coverage set misses (8 of the 33):** `uro:developmentArea`, `uro:implementingBody`, `uro:reference` [BuildingDetail], `uro:majorUsage`, `uro:basementUsage`, `uro:totalStoreFloorArea`, `uro:appearanceSrcDescLod0`, `uro:appearanceSrcDescLod1`
+
+### Full Pareto frontier (coverage vs download)
+
+| Covers | Cities | Download |
+|:------:|--------|---------:|
+| 25/33 | うきは市 (Ukiha), 大阪市 (Osaka), 相馬市 (Soma), 久留米市 (Kurume) | 4.48 GB |
+| 24/33 | 大阪市 (Osaka), 相馬市 (Soma), 久留米市 (Kurume), 古賀市 (Koga) | 3.75 GB |
+| 23/33 | うきは市 (Ukiha), 大阪市 (Osaka), 相馬市 (Soma), 三郷町 (Sango) | 2.92 GB |
+| 22/33 | 大阪市 (Osaka), 相馬市 (Soma), 古賀市 (Koga), 三郷町 (Sango) | 2.19 GB |
+| 21/33 | 大阪市 (Osaka), 宗像市 (Munakata), 南さつま市 (Minamisatsuma), 三郷町 (Sango) | 2.10 GB |
+| 20/33 | 大阪市 (Osaka), 古賀市 (Koga), 南さつま市 (Minamisatsuma), 三郷町 (Sango) | 1.91 GB |
+| 19/33 | 大阪市 (Osaka), 古賀市 (Koga), 南さつま市 (Minamisatsuma), 東温市 (Toon) | 1.88 GB |
+| 18/33 | うきは市 (Ukiha), 相馬市 (Soma), 三郷町 (Sango), 海田町 (Kaita) | 1.54 GB |
+| 17/33 | うきは市 (Ukiha), 古賀市 (Koga), 南さつま市 (Minamisatsuma), 三郷町 (Sango) | 1.17 GB |
+| 15/33 | 相馬市 (Soma), 古賀市 (Koga), 横須賀市 (Yokosuka), 三郷町 (Sango) | 0.99 GB |
+| 14/33 | 八千代市 (Yachiyo), 古賀市 (Koga), 南さつま市 (Minamisatsuma), 三郷町 (Sango) | 0.65 GB |
+| 13/33 | 古賀市 (Koga), 南さつま市 (Minamisatsuma), 三郷町 (Sango), 室蘭市 (Muroran) | 0.57 GB |
+| 12/33 | 古賀市 (Koga), 南さつま市 (Minamisatsuma), 三郷町 (Sango), 東温市 (Toon) | 0.42 GB |
+| 11/33 | 古賀市 (Koga), 南さつま市 (Minamisatsuma), 三郷町 (Sango) | 0.33 GB |
+| 10/33 | 古賀市 (Koga), 南さつま市 (Minamisatsuma), 東温市 (Toon) | 0.30 GB |
+| 9/33 | 古賀市 (Koga), 南さつま市 (Minamisatsuma) | 0.22 GB |
+| 8/33 | 古賀市 (Koga), 太地町 (Taiji), 東温市 (Toon) | 0.21 GB |
+| 7/33 | 古賀市 (Koga), 太地町 (Taiji) | 0.12 GB |
+| 6/33 | 古賀市 (Koga) | 0.10 GB |
+| 4/33 | 太地町 (Taiji), 東温市 (Toon) | 0.10 GB |
+| 3/33 | 太地町 (Taiji), 三条市 (Sanjo) | 0.03 GB |
+| 2/33 | 太地町 (Taiji) | 0.02 GB |
+Note: the two reference entries and the note entry are tagged with their parent class so they aren't confused, since those leaf names exist under multiple ADE classes.
