@@ -1,4 +1,4 @@
-# PLATEAU i-UR ADE Attribute Analysis
+# PLATEAU i-UR ADE Attribute Analysis - Osaka
 
 - Input folder: `/fastssd/students3d/kschoonderwoer/osaka_bldg/bldg`
 - bldgFileCount: 270
