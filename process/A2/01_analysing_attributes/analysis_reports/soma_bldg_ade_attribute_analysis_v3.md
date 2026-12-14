@@ -1,4 +1,4 @@
-# PLATEAU i-UR ADE Attribute Analysis
+# PLATEAU i-UR ADE Attribute Analysis - Soma
 
 - Input folder: `/fastssd/students3d/kschoonderwoer/soma_bldg/bldg`
 - bldgFileCount: 180
