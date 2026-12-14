@@ -1,4 +1,4 @@
-# PLATEAU i-UR ADE Attribute Analysis
+# PLATEAU i-UR ADE Attribute Analysis - Koga
 
 - Input folder: `/fastssd/students3d/kschoonderwoer/koga_bldg/bldg`
 - bldgFileCount: 46
