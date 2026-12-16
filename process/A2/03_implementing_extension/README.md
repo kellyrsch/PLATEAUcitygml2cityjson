@@ -1,6 +1,6 @@
 # Implementing the uro CityJSON Extension (dataset-specific)
 
-This folder contains the implementation for automatically generating a **dataset-specific CityJSON Extension + YAML configuration** from a PLATEAU CityGML dataset (unzipped folder or `.zip`), plus the LinkML schema, translation dictionaries and a Hachioji test run.
+This folder contains the implementation (by OpenCode with model DeepSeek V4.1 Flash 1017) for automatically generating a **dataset-specific CityJSON Extension + YAML configuration** from a PLATEAU CityGML dataset (unzipped folder or `.zip`), plus the LinkML schema, translation dictionaries and a Hachioji test run.
 
 ## Methodology
 
