@@ -1,0 +1,33 @@
+metadata:
+  description: Nationwide/standard uro codelists eligible for the general translation dictionary
+  source: PLATEAU_codelist_translations.md (Scope containing "National / standard")
+  rule: Only codelists listed here may be added to uro_label_translations.yaml; all others are dataset-specific and use the dataset-specific dictionary.
+codelists:
+  - Common_localPublicAuthorities.xml
+  - Common_urbanPlanType.xml
+  - Common_areaClassificationType.xml
+  - Common_districtsAndZonesType.xml
+  - Common_landUseType.xml
+  - Building_usage.xml
+  - BuildingDetailAttribute_buildingStructureType.xml
+  - BuildingDetailAttribute_fireproofStructureType.xml
+  - BuildingDetailAttribute_detailedUsage.xml
+  - BuildingDetailAttribute_vacancy.xml
+  - DataQualityAttribute_geometrySrcDesc.xml
+  - DataQualityAttribute_thematicSrcDesc.xml
+  - DataQualityAttribute_appearanceSrcDesc.xml
+  - Building_lodType.xml
+  - DataQualityAttribute_lod1HeightType.xml
+  - PublicSurveyDataQualityAttribute_publicSurveySrcDesc.xml
+  - PublicSurveyDataQualityAttribute_srcScale.xml
+  - RiverFloodingRiskAttribute_rank.xml
+  - TsunamiRiskAttribute_rank.xml
+  - TsunamiRiskAttribute_rankOrg.xml
+  - HighTideRiskAttribute_rank.xml
+  - InlandFloodingRiskAttribute_rank.xml
+  - ReservoirFloodingRiskAttribute_rank.xml
+  - LandSlideRiskAttribute_description.xml
+  - LandSlideRiskAttribute_areaType.xml
+  - RiverFloodingRiskAttribute_adminType.xml
+  - RiverFloodingRiskAttribute_scale.xml
+  - FacilityTypeAttribute_class.xml

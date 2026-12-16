@@ -1,0 +1,7037 @@
+metadata:
+  description: Curated codelist label translations
+  keying:
+  - codelist
+  - code
+  - ja
+translations:
+  BuildingDetailAttribute_buildingStructureType.xml:
+    '601':
+      ja: 木造・土蔵造
+      en: Wooden / earthen storehouse construction
+    '602':
+      ja: 鉄骨鉄筋コンクリート造
+      en: Steel-reinforced concrete (SRC)
+    '603':
+      ja: 鉄筋コンクリート造
+      en: Reinforced concrete (RC)
+    '604':
+      ja: 鉄骨造
+      en: Steel frame
+    '605':
+      ja: 軽量鉄骨造
+      en: Light-gauge steel frame
+    '606':
+      ja: レンガ造・コンクリートブロック造・石造
+      en: Brick / concrete block / stone
+    '610':
+      ja: 非木造
+      en: Non-wooden
+    '611':
+      ja: 不明
+      en: Unknown
+  BuildingDetailAttribute_detailedUsage.xml:
+    '0':
+      ja: 不明
+      en: Unknown
+    '90':
+      ja: 不整合
+      en: Inconsistent
+    '1110':
+      ja: 官公庁施設
+      en: Government office
+    '1121':
+      ja: 教育施設
+      en: Educational facility
+    '1122':
+      ja: 文化施設
+      en: Cultural facility
+    '1123':
+      ja: 宗教施設
+      en: Religious facility
+    '1131':
+      ja: 医療施設
+      en: Medical facility
+    '1132':
+      ja: 厚生施設
+      en: Welfare facility
+    '1141':
+      ja: 供給施設
+      en: Supply facility
+    '1142':
+      ja: 処理施設
+      en: Treatment facility
+    '1210':
+      ja: 事務所建築物
+      en: Office building
+    '1221':
+      ja: 商業施設
+      en: Commercial facility
+    '1222':
+      ja: 公衆浴場等
+      en: Public bath, etc.
+    '1230':
+      ja: 住商併用建物
+      en: Combined residential/commercial building
+    '1241':
+      ja: 宿泊施設
+      en: Accommodation facility
+    '1242':
+      ja: 遊興施設
+      en: Entertainment facility
+    '1251':
+      ja: スポーツ施設
+      en: Sports facility
+    '1252':
+      ja: 興行施設
+      en: Performance/entertainment venue
+    '1310':
+      ja: 独立住宅
+      en: Detached house
+    '1320':
+      ja: 集合住宅
+      en: Apartment building
+    '1410':
+      ja: 専用工場
+      en: Dedicated factory
+    '1420':
+      ja: 住居併用工場
+      en: Factory with residence
+    '1431':
+      ja: 運輸施設等
+      en: Transport facility, etc.
+    '1432':
+      ja: 倉庫施設等
+      en: Warehouse facility, etc.
+    '1500':
+      ja: 農林漁業施設
+      en: Agriculture/forestry/fishery facility
+    '2101':
+      ja: 屋外利用地・仮設建物(太陽光発電)
+      en: Outdoor-use land / temporary building (solar power)
+    '2102':
+      ja: 屋外利用地・仮設建物(屋外駐車場)
+      en: Outdoor-use land / temporary building (outdoor parking)
+    '2103':
+      ja: 屋外利用地・仮設建物(その他)
+      en: Outdoor-use land / temporary building (other)
+    '2200':
+      ja: その他
+      en: Other
+    '3001':
+      ja: 公園、運動場等(ゴルフ場)
+      en: Park, sports ground, etc. (golf course)
+    '3002':
+      ja: 公園、運動場等(その他)
+      en: Park, sports ground, etc. (other)
+    '4000':
+      ja: 未利用地等
+      en: Unused land, etc.
+    '5100':
+      ja: 道路
+      en: Road
+    '5200':
+      ja: 鉄道・港湾等
+      en: Railway, port, etc.
+    '6110':
+      ja: 田
+      en: Paddy field
+    '6120':
+      ja: 畑
+      en: Field
+    '6130':
+      ja: 樹園地
+      en: Orchard
+    '6200':
+      ja: 採草放牧地
+      en: Meadow/grazing land
+    '7000':
+      ja: 水面・河川・水路
+      en: Water surface, river, canal
+    '8000':
+      ja: 原野
+      en: Wilderness
+    '9000':
+      ja: 森林
+      en: Forest
+  BuildingDetailAttribute_fireproofStructureType.xml:
+    '1001':
+      ja: 耐火
+      en: Fireproof
+    '1002':
+      ja: 準耐火造
+      en: Semi-fireproof construction
+    '1003':
+      ja: その他
+      en: Other
+    '1011':
+      ja: 不明
+      en: Unknown
+  BuildingDetailAttribute_vacancy.xml:
+    '0':
+      ja: 空き家以外
+      en: Not vacant
+    '1':
+      ja: 空き家
+      en: Vacant house
+  Building_lodType.xml:
+    '8':
+      ja: 不明
+      en: Unknown
+    '2.0':
+      ja: LOD2.0
+      en: LOD2.0
+    '2.1':
+      ja: LOD2.1
+      en: LOD2.1
+    '2.2':
+      ja: LOD2.2
+      en: LOD2.2
+    '3.0':
+      ja: LOD3.0
+      en: LOD3.0
+    '3.1':
+      ja: LOD3.1
+      en: LOD3.1
+    '3.2':
+      ja: LOD3.2
+      en: LOD3.2
+    '3.3':
+      ja: LOD3.3
+      en: LOD3.3
+    '4.0':
+      ja: LOD4.0
+      en: LOD4.0
+    '4.1':
+      ja: LOD4.1
+      en: LOD4.1
+    '4.2':
+      ja: LOD4.2
+      en: LOD4.2
+  Building_usage.xml:
+    '401':
+      ja: 業務施設
+      en: Business facility
+    '402':
+      ja: 商業施設
+      en: Commercial facility
+    '403':
+      ja: 宿泊施設
+      en: Accommodation facility
+    '404':
+      ja: 商業系複合施設
+      en: Commercial complex
+    '411':
+      ja: 住宅
+      en: House
+    '412':
+      ja: 共同住宅
+      en: Apartment building
+    '413':
+      ja: 店舗等併用住宅
+      en: Shop-residence
+    '414':
+      ja: 店舗等併用共同住宅
+      en: Shop-apartment
+    '415':
+      ja: 作業所併用住宅
+      en: Workshop-residence
+    '421':
+      ja: 官公庁施設
+      en: Government office
+    '422':
+      ja: 文教厚生施設
+      en: Education and welfare facility
+    '431':
+      ja: 運輸倉庫施設
+      en: Transport and warehouse facility
+    '441':
+      ja: 工場
+      en: Factory
+    '451':
+      ja: 農林漁業用施設
+      en: Agriculture/forestry/fishery facility
+    '452':
+      ja: 供給処理施設
+      en: Utility/supply and treatment facility
+    '453':
+      ja: 防衛施設
+      en: Defense facility
+    '454':
+      ja: その他
+      en: Other
+    '461':
+      ja: 不明
+      en: Unknown
+  Common_areaClassificationType.xml:
+    '22':
+      ja: 市街化区域
+      en: Urbanization promotion area
+    '23':
+      ja: 市街化調整区域
+      en: Urbanization control area
+    '99':
+      ja: 不明
+      en: Unknown
+  Common_districtsAndZonesType.xml:
+    '0':
+      ja: 用途地域の指定をしない区域
+      en: Area where no use district is designated
+    '1':
+      ja: 第1種低層住居専用地域
+      en: Category 1 low-rise exclusive residential district
+    '2':
+      ja: 第2種低層住居専用地域
+      en: Category 2 low-rise exclusive residential district
+    '3':
+      ja: 第1種中高層住居専用地域
+      en: Category 1 medium-high-rise exclusive residential district
+    '4':
+      ja: 第2種中高層住居専用地域
+      en: Category 2 medium-high-rise exclusive residential district
+    '5':
+      ja: 第1種住居地域
+      en: Category 1 residential district
+    '6':
+      ja: 第2種住居地域
+      en: Category 2 residential district
+    '7':
+      ja: 準住居地域
+      en: Quasi-residential district
+    '8':
+      ja: 田園住居地域
+      en: Rural residential district
+    '9':
+      ja: 近隣商業地域
+      en: Neighborhood commercial district
+    '10':
+      ja: 商業地域
+      en: Commercial district
+    '11':
+      ja: 準工業地域
+      en: Quasi-industrial district
+    '12':
+      ja: 工業地域
+      en: Industrial district
+    '13':
+      ja: 工業専用地域
+      en: Exclusive industrial district
+    '14':
+      ja: 特別用途地区
+      en: Special use district
+    '15':
+      ja: 特定用途制限地域
+      en: Specified use restriction area
+    '16':
+      ja: 特例容積率適用地区
+      en: Special floor-area-ratio application district
+    '17':
+      ja: 高層住居誘導地区
+      en: High-rise residential promotion district
+    '18':
+      ja: 高度地区
+      en: Height district
+    '19':
+      ja: 高度利用地区
+      en: High-level use district
+    '20':
+      ja: 特定街区
+      en: Specified block
+    '21':
+      ja: 都市再生特別地区
+      en: Special urban renaissance district
+    '22':
+      ja: 居住調整地域
+      en: Residential adjustment area
+    '23':
+      ja: 特定用途誘導地区
+      en: Specified use promotion district
+    '24':
+      ja: 防火地域
+      en: Fire prevention district
+    '25':
+      ja: 準防火地域
+      en: Quasi-fire prevention district
+    '26':
+      ja: 特定防災街区整備地区
+      en: Specified disaster prevention block improvement district
+    '27':
+      ja: 景観地区
+      en: Landscape district
+    '28':
+      ja: 風致地区
+      en: Scenic district
+    '29':
+      ja: 駐車場整備地区
+      en: Parking lot development district
+    '30':
+      ja: 臨港地区
+      en: Port district
+    '31':
+      ja: 歴史的風土特別保存地区
+      en: Special preservation district for historic landscape
+    '32':
+      ja: 第1種歴史的風土保存地区
+      en: Category 1 historic landscape preservation district
+    '33':
+      ja: 第2種歴史的風土保存地区
+      en: Category 2 historic landscape preservation district
+    '34':
+      ja: 緑地保全地域
+      en: Green space conservation area
+    '35':
+      ja: 特別緑地保全地区
+      en: Special green space conservation district
+    '36':
+      ja: 緑化地域
+      en: Greening area
+    '37':
+      ja: 流通業務地区
+      en: Distribution business district
+    '38':
+      ja: 生産緑地地区
+      en: Productive green district
+    '39':
+      ja: 伝統的建造物群保存地区
+      en: Preservation district for groups of traditional buildings
+    '40':
+      ja: 航空機騒音障害防止地区
+      en: Aircraft noise prevention district
+    '41':
+      ja: 航空機騒音障害防止特別地区
+      en: Special aircraft noise prevention district
+    '42':
+      ja: 居住環境向上用途誘導地区
+      en: Residential environment improvement use promotion district
+  Common_landUseType.xml:
+    '201':
+      ja: 田（水田）
+      en: Paddy field (rice paddy)
+    '202':
+      ja: 畑（畑、樹園地、採草地、養鶏（牛・豚）場）
+      en: Field (dry field, orchard, meadow, livestock farm)
+    '203':
+      ja: 山林（樹林地）
+      en: Mountain forest (woodland)
+    '204':
+      ja: 水面（河川水面、湖沼、ため池、用水路、濠、運河水面）
+      en: Water surface (river, lake, reservoir, irrigation canal, moat, canal)
+    '205':
+      ja: その他自然地（原野・牧野、荒れ地（耕作放棄地等自然的状況のもの）、低湿地、河川敷・河原、海浜、湖岸）
+      en: Other natural land (wilderness/pasture, abandoned land, low wetland, riverbed/floodplain, beach, lakeshore)
+    '211':
+      ja: 住宅用地（住宅、共同住宅、店舗等併用住宅、店舗等併用共同住宅、作業所併用住宅）
+      en: Residential land (house, apartment, shop-residence, shop-apartment, workshop-residence)
+    '212':
+      ja: 商業用地（業務施設、商業施設、宿泊施設、商業系複合施設）
+      en: Commercial land (business, commercial, accommodation, commercial complex)
+    '213':
+      ja: 工業用地（工場）
+      en: Industrial land (factory)
+    '214':
+      ja: 公益施設用地（官公庁施設、文教厚生施設、供給処理施設）
+      en: Public facility land (government office, education/welfare, utility)
+    '215':
+      ja: 道路用地（道路、駅前広場、私有地内に存在する沿道用途の「私道」または、私有地の一部分であるものの公共の通行に供されている土地の部分）
+      en: Road land (road, station square, private road, etc.)
+    '216':
+      ja: 交通施設用地（運輸倉庫施設）
+      en: Transportation facility land (transport/warehouse facility)
+    '217':
+      ja: 公共空地（公園・緑地、広場、運動場、墓園）
+      en: Public open space (park/green space, plaza, sports ground, cemetery)
+    '218':
+      ja: その他公的施設用地（防衛施設用地）
+      en: Other public facility land (defense facility land)
+    '219':
+      ja: 農林漁業施設用地（農林漁業用施設）
+      en: Agriculture/forestry/fishery facility land
+    '220':
+      ja: その他①（ゴルフ場）
+      en: Other 1 (golf course)
+    '221':
+      ja: その他②（太陽光発電のシステムを直接整備している土地）
+      en: Other 2 (land with directly installed solar power system)
+    '222':
+      ja: その他③（平面駐車場）
+      en: Other 3 (surface parking lot)
+    '223':
+      ja: その他④（その他①～③以外の用途に供されている都市的土地利用（建物跡地、資材置場、改変工事中の土地）、法面（道路、造成地等の主利用に含まれない法面））
+      en: Other 4 (building site after demolition, material storage, land under modification, slopes, etc.)
+    '224':
+      ja: 低未利用土地（用途に供されていない空地、空家・空き店舗・空施設の存する土地等）
+      en: Low/unused land (vacant land, land with vacant houses/shops/facilities, etc.)
+    '231':
+      ja: 不明
+      en: Unknown
+    '251':
+      ja: 可住地
+      en: Habitable land
+    '252':
+      ja: 非可住地
+      en: Non-habitable land
+    '260':
+      ja: 農地（田、畑の区分がない）
+      en: Agricultural land (no paddy/field distinction)
+    '261':
+      ja: 宅地（住宅用地、商業用地等の区分が無い）
+      en: Residential land (no residential/commercial distinction)
+    '262':
+      ja: 道路・鉄軌道敷（道路と交通施設用地が混在）
+      en: Road/railway land (mixed road and transportation land)
+    '263':
+      ja: 空地（その他①～④の区分が無い）
+      en: Open land (no Other 1-4 distinction)
+  Common_localPublicAuthorities.xml:
+    '01':
+      ja: 北海道
+      en: Hokkaido
+    '02':
+      ja: 青森県
+      en: Aomori
+    '03':
+      ja: 岩手県
+      en: Iwate
+    '04':
+      ja: 宮城県
+      en: Miyagi
+    '05':
+      ja: 秋田県
+      en: Akita
+    '06':
+      ja: 山形県
+      en: Yamagata
+    '07':
+      ja: 福島県
+      en: Fukushima
+    08:
+      ja: 茨城県
+      en: Ibaraki
+    09:
+      ja: 栃木県
+      en: Tochigi
+    '10':
+      ja: 群馬県
+      en: Gumma
+    '11':
+      ja: 埼玉県
+      en: Saitama
+    '12':
+      ja: 千葉県
+      en: Chiba
+    '13':
+      ja: 東京都
+      en: Tokyo Metropolis
+    '14':
+      ja: 神奈川県
+      en: Kanagawa
+    '15':
+      ja: 新潟県
+      en: Niigata
+    '16':
+      ja: 富山県
+      en: Toyama
+    '17':
+      ja: 石川県
+      en: Ishikawa
+    '18':
+      ja: 福井県
+      en: Fukui
+    '19':
+      ja: 山梨県
+      en: Yamanashi
+    '20':
+      ja: 長野県
+      en: Nagano
+    '21':
+      ja: 岐阜県
+      en: Gifu
+    '22':
+      ja: 静岡県
+      en: Shizuoka
+    '23':
+      ja: 愛知県
+      en: Aichi
+    '24':
+      ja: 三重県
+      en: Mie
+    '25':
+      ja: 滋賀県
+      en: Shiga
+    '26':
+      ja: 京都府
+      en: Kyoto
+    '27':
+      ja: 大阪府
+      en: Osaka
+    '28':
+      ja: 兵庫県
+      en: Hyogo
+    '29':
+      ja: 奈良県
+      en: Nara
+    '30':
+      ja: 和歌山県
+      en: Wakayama
+    '31':
+      ja: 鳥取県
+      en: Tottori
+    '32':
+      ja: 島根県
+      en: Shimane
+    '33':
+      ja: 岡山県
+      en: Okayama
+    '34':
+      ja: 広島県
+      en: Hiroshima
+    '35':
+      ja: 山口県
+      en: Yamaguchi
+    '36':
+      ja: 徳島県
+      en: Tokushima
+    '37':
+      ja: 香川県
+      en: Kagawa
+    '38':
+      ja: 愛媛県
+      en: Ehime
+    '39':
+      ja: 高知県
+      en: Kochi
+    '40':
+      ja: 福岡県
+      en: Fukuoka
+    '41':
+      ja: 佐賀県
+      en: Saga
+    '42':
+      ja: 長崎県
+      en: Nagasaki
+    '43':
+      ja: 熊本県
+      en: Kumamoto
+    '44':
+      ja: 大分県
+      en: Oita
+    '45':
+      ja: 宮崎県
+      en: Miyazaki
+    '46':
+      ja: 鹿児島県
+      en: Kagoshima
+    '47':
+      ja: 沖縄県
+      en: Okinawa
+    '01100':
+      ja: 北海道札幌市
+      en: Sapporo, Hokkaido
+    '01101':
+      ja: 北海道札幌市中央区
+      en: Chuo Ward, Sapporo
+    '01102':
+      ja: 北海道札幌市北区
+      en: Kita Ward, Sapporo
+    '01103':
+      ja: 北海道札幌市東区
+      en: Higashi Ward, Sapporo
+    '01104':
+      ja: 北海道札幌市白石区
+      en: Shiroishi Ward, Sapporo
+    '01105':
+      ja: 北海道札幌市豊平区
+      en: Toyohira Ward, Sapporo
+    '01106':
+      ja: 北海道札幌市南区
+      en: Minami Ward, Sapporo
+    '01107':
+      ja: 北海道札幌市西区
+      en: Nishi Ward, Sapporo
+    01108:
+      ja: 北海道札幌市厚別区
+      en: Atsubetsu Ward, Sapporo
+    01109:
+      ja: 北海道札幌市手稲区
+      en: Teine Ward, Sapporo
+    '01110':
+      ja: 北海道札幌市清田区
+      en: Kiyota Ward, Sapporo
+    '01202':
+      ja: 北海道函館市
+      en: Hakodate, Hokkaido
+    '01203':
+      ja: 北海道小樽市
+      en: Otaru, Hokkaido
+    '01204':
+      ja: 北海道旭川市
+      en: Asahikawa, Hokkaido
+    '01205':
+      ja: 北海道室蘭市
+      en: Muroran, Hokkaido
+    '01206':
+      ja: 北海道釧路市
+      en: Kushiro, Hokkaido
+    '01207':
+      ja: 北海道帯広市
+      en: Obihiro, Hokkaido
+    01208:
+      ja: 北海道北見市
+      en: Kitami, Hokkaido
+    01209:
+      ja: 北海道夕張市
+      en: Yubari, Hokkaido
+    '01210':
+      ja: 北海道岩見沢市
+      en: Iwamizawa, Hokkaido
+    '01211':
+      ja: 北海道網走市
+      en: Abashiri, Hokkaido
+    '01212':
+      ja: 北海道留萌市
+      en: Rumoi, Hokkaido
+    '01213':
+      ja: 北海道苫小牧市
+      en: Tomakomai, Hokkaido
+    '01214':
+      ja: 北海道稚内市
+      en: Wakkanai, Hokkaido
+    '01215':
+      ja: 北海道美唄市
+      en: Bibai, Hokkaido
+    '01216':
+      ja: 北海道芦別市
+      en: Ashibetsu, Hokkaido
+    '01217':
+      ja: 北海道江別市
+      en: Ebetsu, Hokkaido
+    01218:
+      ja: 北海道赤平市
+      en: Akabira, Hokkaido
+    01219:
+      ja: 北海道紋別市
+      en: Mombetsu, Hokkaido
+    '01220':
+      ja: 北海道士別市
+      en: Shibetsu, Hokkaido
+    '01221':
+      ja: 北海道名寄市
+      en: Nayoro, Hokkaido
+    '01222':
+      ja: 北海道三笠市
+      en: Mikasa, Hokkaido
+    '01223':
+      ja: 北海道根室市
+      en: Nemuro, Hokkaido
+    '01224':
+      ja: 北海道千歳市
+      en: Chitose, Hokkaido
+    '01225':
+      ja: 北海道滝川市
+      en: Takikawa, Hokkaido
+    '01226':
+      ja: 北海道砂川市
+      en: Sunagawa, Hokkaido
+    '01227':
+      ja: 北海道歌志内市
+      en: Utashinai, Hokkaido
+    01228:
+      ja: 北海道深川市
+      en: Fukagawa, Hokkaido
+    01229:
+      ja: 北海道富良野市
+      en: Furano, Hokkaido
+    '01230':
+      ja: 北海道登別市
+      en: Noboribetsu, Hokkaido
+    '01231':
+      ja: 北海道恵庭市
+      en: Eniwa, Hokkaido
+    '01233':
+      ja: 北海道伊達市
+      en: Date, Hokkaido
+    '01234':
+      ja: 北海道北広島市
+      en: Kitahiroshima, Hokkaido
+    '01235':
+      ja: 北海道石狩市
+      en: Ishikari, Hokkaido
+    '01236':
+      ja: 北海道北斗市
+      en: Hokuto, Hokkaido
+    '01303':
+      ja: 北海道当別町
+      en: Tobetsu, Hokkaido
+    '01304':
+      ja: 北海道新篠津村
+      en: Shinshinotsu, Hokkaido
+    '01331':
+      ja: 北海道松前町
+      en: Matsumae, Hokkaido
+    '01332':
+      ja: 北海道福島町
+      en: Fukushima, Hokkaido
+    '01333':
+      ja: 北海道知内町
+      en: Shiriuchi, Hokkaido
+    '01334':
+      ja: 北海道木古内町
+      en: Kikonai, Hokkaido
+    '01337':
+      ja: 北海道七飯町
+      en: Nanae, Hokkaido
+    '01343':
+      ja: 北海道鹿部町
+      en: Shikabe, Hokkaido
+    '01345':
+      ja: 北海道森町
+      en: Mori, Hokkaido
+    '01346':
+      ja: 北海道八雲町
+      en: Yakumo, Hokkaido
+    '01347':
+      ja: 北海道長万部町
+      en: Oshamambe, Hokkaido
+    '01361':
+      ja: 北海道江差町
+      en: Esashi, Hokkaido
+    '01362':
+      ja: 北海道上ノ国町
+      en: Kaminokuni, Hokkaido
+    '01363':
+      ja: 北海道厚沢部町
+      en: Assabu, Hokkaido
+    '01364':
+      ja: 北海道乙部町
+      en: Otobe, Hokkaido
+    '01367':
+      ja: 北海道奥尻町
+      en: Okushiri, Hokkaido
+    '01370':
+      ja: 北海道今金町
+      en: Imakane, Hokkaido
+    '01371':
+      ja: 北海道せたな町
+      en: Setana, Hokkaido
+    01391:
+      ja: 北海道島牧村
+      en: Shimamaki, Hokkaido
+    01392:
+      ja: 北海道寿都町
+      en: Suttsu, Hokkaido
+    01393:
+      ja: 北海道黒松内町
+      en: Kuromatsunai, Hokkaido
+    01394:
+      ja: 北海道蘭越町
+      en: Rankoshi, Hokkaido
+    01395:
+      ja: 北海道ニセコ町
+      en: Niseko, Hokkaido
+    01396:
+      ja: 北海道真狩村
+      en: Makkari, Hokkaido
+    01397:
+      ja: 北海道留寿都村
+      en: Rusutsu, Hokkaido
+    01398:
+      ja: 北海道喜茂別町
+      en: Kimobetsu, Hokkaido
+    01399:
+      ja: 北海道京極町
+      en: Kyogoku, Hokkaido
+    '01400':
+      ja: 北海道倶知安町
+      en: Kutchan, Hokkaido
+    '01401':
+      ja: 北海道共和町
+      en: Kyowa, Hokkaido
+    '01402':
+      ja: 北海道岩内町
+      en: Iwanai, Hokkaido
+    '01403':
+      ja: 北海道泊村
+      en: Tomari, Hokkaido
+    '01404':
+      ja: 北海道神恵内村
+      en: Kamoenai, Hokkaido
+    '01405':
+      ja: 北海道積丹町
+      en: Shakotan, Hokkaido
+    '01406':
+      ja: 北海道古平町
+      en: Furubira, Hokkaido
+    '01407':
+      ja: 北海道仁木町
+      en: Niki, Hokkaido
+    01408:
+      ja: 北海道余市町
+      en: Yoichi, Hokkaido
+    01409:
+      ja: 北海道赤井川村
+      en: Akaigawa, Hokkaido
+    '01423':
+      ja: 北海道南幌町
+      en: Namporo, Hokkaido
+    '01424':
+      ja: 北海道奈井江町
+      en: Naie, Hokkaido
+    '01425':
+      ja: 北海道上砂川町
+      en: Kamisunagawa, Hokkaido
+    '01427':
+      ja: 北海道由仁町
+      en: Yuni, Hokkaido
+    01428:
+      ja: 北海道長沼町
+      en: Naganuma, Hokkaido
+    01429:
+      ja: 北海道栗山町
+      en: Kuriyama, Hokkaido
+    '01430':
+      ja: 北海道月形町
+      en: Tsukigata, Hokkaido
+    '01431':
+      ja: 北海道浦臼町
+      en: Urausu, Hokkaido
+    '01432':
+      ja: 北海道新十津川町
+      en: Shintotsukawa, Hokkaido
+    '01433':
+      ja: 北海道妹背牛町
+      en: Moseushi, Hokkaido
+    '01434':
+      ja: 北海道秩父別町
+      en: Chippubetsu, Hokkaido
+    '01436':
+      ja: 北海道雨竜町
+      en: Uryu, Hokkaido
+    '01437':
+      ja: 北海道北竜町
+      en: Hokuryu, Hokkaido
+    01438:
+      ja: 北海道沼田町
+      en: Numata, Hokkaido
+    '01452':
+      ja: 北海道鷹栖町
+      en: Takasu, Hokkaido
+    '01453':
+      ja: 北海道東神楽町
+      en: Higashikagura, Hokkaido
+    '01454':
+      ja: 北海道当麻町
+      en: Toma, Hokkaido
+    '01455':
+      ja: 北海道比布町
+      en: Pippu, Hokkaido
+    '01456':
+      ja: 北海道愛別町
+      en: Aibetsu, Hokkaido
+    '01457':
+      ja: 北海道上川町
+      en: Kamikawa, Hokkaido
+    01458:
+      ja: 北海道東川町
+      en: Higashikawa, Hokkaido
+    01459:
+      ja: 北海道美瑛町
+      en: Biei, Hokkaido
+    '01460':
+      ja: 北海道上富良野町
+      en: Kamifurano, Hokkaido
+    '01461':
+      ja: 北海道中富良野町
+      en: Nakafurano, Hokkaido
+    '01462':
+      ja: 北海道南富良野町
+      en: Minamifurano, Hokkaido
+    '01463':
+      ja: 北海道占冠村
+      en: Shimukappu, Hokkaido
+    '01464':
+      ja: 北海道和寒町
+      en: Wassamu, Hokkaido
+    '01465':
+      ja: 北海道剣淵町
+      en: Kembuchi, Hokkaido
+    01468:
+      ja: 北海道下川町
+      en: Shimokawa, Hokkaido
+    01469:
+      ja: 北海道美深町
+      en: Bifuka, Hokkaido
+    '01470':
+      ja: 北海道音威子府村
+      en: Otoineppu, Hokkaido
+    '01471':
+      ja: 北海道中川町
+      en: Nakagawa, Hokkaido
+    '01472':
+      ja: 北海道幌加内町
+      en: Horokanai, Hokkaido
+    01481:
+      ja: 北海道増毛町
+      en: Mashike, Hokkaido
+    01482:
+      ja: 北海道小平町
+      en: Obira, Hokkaido
+    01483:
+      ja: 北海道苫前町
+      en: Tomamae, Hokkaido
+    01484:
+      ja: 北海道羽幌町
+      en: Haboro, Hokkaido
+    01485:
+      ja: 北海道初山別村
+      en: Shosambetsu, Hokkaido
+    01486:
+      ja: 北海道遠別町
+      en: Embetsu, Hokkaido
+    01487:
+      ja: 北海道天塩町
+      en: Teshio, Hokkaido
+    '01511':
+      ja: 北海道猿払村
+      en: Sarufutsu, Hokkaido
+    '01512':
+      ja: 北海道浜頓別町
+      en: Hamatombetsu, Hokkaido
+    '01513':
+      ja: 北海道中頓別町
+      en: Nakatombetsu, Hokkaido
+    '01514':
+      ja: 北海道枝幸町
+      en: Esashi, Hokkaido
+    '01516':
+      ja: 北海道豊富町
+      en: Toyotomi, Hokkaido
+    '01517':
+      ja: 北海道礼文町
+      en: Rebun, Hokkaido
+    01518:
+      ja: 北海道利尻町
+      en: Rishiri, Hokkaido
+    01519:
+      ja: 北海道利尻富士町
+      en: Rishirifuji, Hokkaido
+    '01520':
+      ja: 北海道幌延町
+      en: Horonobe, Hokkaido
+    '01543':
+      ja: 北海道美幌町
+      en: Bihoro, Hokkaido
+    '01544':
+      ja: 北海道津別町
+      en: Tsubetsu, Hokkaido
+    '01545':
+      ja: 北海道斜里町
+      en: Shari, Hokkaido
+    '01546':
+      ja: 北海道清里町
+      en: Kiyosato, Hokkaido
+    '01547':
+      ja: 北海道小清水町
+      en: Koshimizu, Hokkaido
+    01549:
+      ja: 北海道訓子府町
+      en: Kunneppu, Hokkaido
+    '01550':
+      ja: 北海道置戸町
+      en: Oketo, Hokkaido
+    '01552':
+      ja: 北海道佐呂間町
+      en: Saroma, Hokkaido
+    '01555':
+      ja: 北海道遠軽町
+      en: Engaru, Hokkaido
+    01559:
+      ja: 北海道湧別町
+      en: Yubetsu, Hokkaido
+    '01560':
+      ja: 北海道滝上町
+      en: Takinoe, Hokkaido
+    '01561':
+      ja: 北海道興部町
+      en: Okoppe, Hokkaido
+    '01562':
+      ja: 北海道西興部村
+      en: Nishiokoppe, Hokkaido
+    '01563':
+      ja: 北海道雄武町
+      en: Omu, Hokkaido
+    '01564':
+      ja: 北海道大空町
+      en: Ozora, Hokkaido
+    '01571':
+      ja: 北海道豊浦町
+      en: Toyora, Hokkaido
+    '01575':
+      ja: 北海道壮瞥町
+      en: Sobetsu, Hokkaido
+    01578:
+      ja: 北海道白老町
+      en: Shiraoi, Hokkaido
+    01581:
+      ja: 北海道厚真町
+      en: Atsuma, Hokkaido
+    01584:
+      ja: 北海道洞爺湖町
+      en: Toyako, Hokkaido
+    01585:
+      ja: 北海道安平町
+      en: Abira, Hokkaido
+    01586:
+      ja: 北海道むかわ町
+      en: Mukawa, Hokkaido
+    '01601':
+      ja: 北海道日高町
+      en: Hidaka, Hokkaido
+    '01602':
+      ja: 北海道平取町
+      en: Biratori, Hokkaido
+    '01604':
+      ja: 北海道新冠町
+      en: Niikappu, Hokkaido
+    '01607':
+      ja: 北海道浦河町
+      en: Urakawa, Hokkaido
+    01608:
+      ja: 北海道様似町
+      en: Samani, Hokkaido
+    01609:
+      ja: 北海道えりも町
+      en: Erimo, Hokkaido
+    '01610':
+      ja: 北海道新ひだか町
+      en: Shinhidaka, Hokkaido
+    '01631':
+      ja: 北海道音更町
+      en: Otofuke, Hokkaido
+    '01632':
+      ja: 北海道士幌町
+      en: Shihoro, Hokkaido
+    '01633':
+      ja: 北海道上士幌町
+      en: Kamishihoro, Hokkaido
+    '01634':
+      ja: 北海道鹿追町
+      en: Shikaoi, Hokkaido
+    '01635':
+      ja: 北海道新得町
+      en: Shintoku, Hokkaido
+    '01636':
+      ja: 北海道清水町
+      en: Shimizu, Hokkaido
+    '01637':
+      ja: 北海道芽室町
+      en: Memuro, Hokkaido
+    01638:
+      ja: 北海道中札内村
+      en: Nakasatsunai, Hokkaido
+    01639:
+      ja: 北海道更別村
+      en: Sarabetsu, Hokkaido
+    '01641':
+      ja: 北海道大樹町
+      en: Taiki, Hokkaido
+    '01642':
+      ja: 北海道広尾町
+      en: Hiro, Hokkaido
+    '01643':
+      ja: 北海道幕別町
+      en: Makubetsu, Hokkaido
+    '01644':
+      ja: 北海道池田町
+      en: Ikeda, Hokkaido
+    '01645':
+      ja: 北海道豊頃町
+      en: Toyokoro, Hokkaido
+    '01646':
+      ja: 北海道本別町
+      en: Hombetsu, Hokkaido
+    '01647':
+      ja: 北海道足寄町
+      en: Ashoro, Hokkaido
+    01648:
+      ja: 北海道陸別町
+      en: Rikubetsu, Hokkaido
+    01649:
+      ja: 北海道浦幌町
+      en: Urahoro, Hokkaido
+    '01661':
+      ja: 北海道釧路町
+      en: Kushiro, Hokkaido
+    '01662':
+      ja: 北海道厚岸町
+      en: Akkeshi, Hokkaido
+    '01663':
+      ja: 北海道浜中町
+      en: Hamanaka, Hokkaido
+    '01664':
+      ja: 北海道標茶町
+      en: Shibecha, Hokkaido
+    '01665':
+      ja: 北海道弟子屈町
+      en: Teshikaga, Hokkaido
+    '01667':
+      ja: 北海道鶴居村
+      en: Tsurui, Hokkaido
+    01668:
+      ja: 北海道白糠町
+      en: Shiranuka, Hokkaido
+    01691:
+      ja: 北海道別海町
+      en: Betsukai, Hokkaido
+    01692:
+      ja: 北海道中標津町
+      en: Nakashibetsu, Hokkaido
+    01693:
+      ja: 北海道標津町
+      en: Shibetsu, Hokkaido
+    01694:
+      ja: 北海道羅臼町
+      en: Rausu, Hokkaido
+    01999:
+      ja: 北海道帰属未定地
+      en: Unassigned territory, Hokkaido
+    '02201':
+      ja: 青森県青森市
+      en: Aomori, Aomori
+    '02202':
+      ja: 青森県弘前市
+      en: Hirosaki, Aomori
+    '02203':
+      ja: 青森県八戸市
+      en: Hachinohe, Aomori
+    '02204':
+      ja: 青森県黒石市
+      en: Kuroishi, Aomori
+    '02205':
+      ja: 青森県五所川原市
+      en: Goshogawara, Aomori
+    '02206':
+      ja: 青森県十和田市
+      en: Towada, Aomori
+    '02207':
+      ja: 青森県三沢市
+      en: Misawa, Aomori
+    02208:
+      ja: 青森県むつ市
+      en: Mutsu, Aomori
+    02209:
+      ja: 青森県つがる市
+      en: Tsugaru, Aomori
+    '02210':
+      ja: 青森県平川市
+      en: Hirakawa, Aomori
+    '02301':
+      ja: 青森県平内町
+      en: Hiranai, Aomori
+    '02303':
+      ja: 青森県今別町
+      en: Imabetsu, Aomori
+    '02304':
+      ja: 青森県蓬田村
+      en: Yomogita, Aomori
+    '02307':
+      ja: 青森県外ヶ浜町
+      en: Sotogahama, Aomori
+    '02321':
+      ja: 青森県鰺ヶ沢町
+      en: Ajigasawa, Aomori
+    '02323':
+      ja: 青森県深浦町
+      en: Fukaura, Aomori
+    '02343':
+      ja: 青森県西目屋村
+      en: Nishimeya, Aomori
+    '02361':
+      ja: 青森県藤崎町
+      en: Fujisaki, Aomori
+    '02362':
+      ja: 青森県大鰐町
+      en: Owani, Aomori
+    '02367':
+      ja: 青森県田舎館村
+      en: Inakadate, Aomori
+    02381:
+      ja: 青森県板柳町
+      en: Itayanagi, Aomori
+    02384:
+      ja: 青森県鶴田町
+      en: Tsuruta, Aomori
+    02387:
+      ja: 青森県中泊町
+      en: Nakadomari, Aomori
+    '02401':
+      ja: 青森県野辺地町
+      en: Noheji, Aomori
+    '02402':
+      ja: 青森県七戸町
+      en: Shichinohe, Aomori
+    '02405':
+      ja: 青森県六戸町
+      en: Rokunohe, Aomori
+    '02406':
+      ja: 青森県横浜町
+      en: Yokohama, Aomori
+    02408:
+      ja: 青森県東北町
+      en: Tohoku, Aomori
+    '02411':
+      ja: 青森県六ヶ所村
+      en: Rokkasho, Aomori
+    '02412':
+      ja: 青森県おいらせ町
+      en: Oirase, Aomori
+    '02423':
+      ja: 青森県大間町
+      en: Oma, Aomori
+    '02424':
+      ja: 青森県東通村
+      en: Higashidori, Aomori
+    '02425':
+      ja: 青森県風間浦村
+      en: Kazamaura, Aomori
+    '02426':
+      ja: 青森県佐井村
+      en: Sai, Aomori
+    '02441':
+      ja: 青森県三戸町
+      en: Sannohe, Aomori
+    '02442':
+      ja: 青森県五戸町
+      en: Gonohe, Aomori
+    '02443':
+      ja: 青森県田子町
+      en: Takko, Aomori
+    '02445':
+      ja: 青森県南部町
+      en: Nambu, Aomori
+    '02446':
+      ja: 青森県階上町
+      en: Hashikami, Aomori
+    '02450':
+      ja: 青森県新郷村
+      en: Shingo, Aomori
+    02999:
+      ja: 青森県帰属未定地
+      en: Unassigned territory, Aomori
+    '03201':
+      ja: 岩手県盛岡市
+      en: Morioka, Iwate
+    '03202':
+      ja: 岩手県宮古市
+      en: Miyako, Iwate
+    '03203':
+      ja: 岩手県大船渡市
+      en: Ofunato, Iwate
+    '03205':
+      ja: 岩手県花巻市
+      en: Hanamaki, Iwate
+    '03206':
+      ja: 岩手県北上市
+      en: Kitakami, Iwate
+    '03207':
+      ja: 岩手県久慈市
+      en: Kuji, Iwate
+    03208:
+      ja: 岩手県遠野市
+      en: Tono, Iwate
+    03209:
+      ja: 岩手県一関市
+      en: Ichinoseki, Iwate
+    '03210':
+      ja: 岩手県陸前高田市
+      en: Rikuzentakata, Iwate
+    '03211':
+      ja: 岩手県釜石市
+      en: Kamaishi, Iwate
+    '03213':
+      ja: 岩手県二戸市
+      en: Ninohe, Iwate
+    '03214':
+      ja: 岩手県八幡平市
+      en: Hachimantai, Iwate
+    '03215':
+      ja: 岩手県奥州市
+      en: Oshu, Iwate
+    '03216':
+      ja: 岩手県滝沢市
+      en: Takizawa, Iwate
+    '03301':
+      ja: 岩手県雫石町
+      en: Shizukuishi, Iwate
+    '03302':
+      ja: 岩手県葛巻町
+      en: Kuzumaki, Iwate
+    '03303':
+      ja: 岩手県岩手町
+      en: Iwate, Iwate
+    '03321':
+      ja: 岩手県紫波町
+      en: Shiwa, Iwate
+    '03322':
+      ja: 岩手県矢巾町
+      en: Yahaba, Iwate
+    '03366':
+      ja: 岩手県西和賀町
+      en: Nishiwaga, Iwate
+    03381:
+      ja: 岩手県金ケ崎町
+      en: Kanegasaki, Iwate
+    '03402':
+      ja: 岩手県平泉町
+      en: Hiraizumi, Iwate
+    '03441':
+      ja: 岩手県住田町
+      en: Sumita, Iwate
+    '03461':
+      ja: 岩手県大槌町
+      en: Otsuchi, Iwate
+    03482:
+      ja: 岩手県山田町
+      en: Yamada, Iwate
+    03483:
+      ja: 岩手県岩泉町
+      en: Iwaizumi, Iwate
+    03484:
+      ja: 岩手県田野畑村
+      en: Tanohata, Iwate
+    03485:
+      ja: 岩手県普代村
+      en: Fudai, Iwate
+    '03501':
+      ja: 岩手県軽米町
+      en: Karumai, Iwate
+    '03503':
+      ja: 岩手県野田村
+      en: Noda, Iwate
+    '03506':
+      ja: 岩手県九戸村
+      en: Kunohe, Iwate
+    '03507':
+      ja: 岩手県洋野町
+      en: Hirono, Iwate
+    '03524':
+      ja: 岩手県一戸町
+      en: Ichinohe, Iwate
+    03999:
+      ja: 岩手県帰属未定地
+      en: Unassigned territory, Iwate
+    '04100':
+      ja: 宮城県仙台市
+      en: Sendai, Miyagi
+    '04101':
+      ja: 宮城県仙台市青葉区
+      en: Aoba Ward, Sendai
+    '04102':
+      ja: 宮城県仙台市宮城野区
+      en: Miyagino Ward, Sendai
+    '04103':
+      ja: 宮城県仙台市若林区
+      en: Wakabayashi Ward, Sendai
+    '04104':
+      ja: 宮城県仙台市太白区
+      en: Taihaku Ward, Sendai
+    '04105':
+      ja: 宮城県仙台市泉区
+      en: Izumi Ward, Sendai
+    '04202':
+      ja: 宮城県石巻市
+      en: Ishinomaki, Miyagi
+    '04203':
+      ja: 宮城県塩竈市
+      en: Shiogama, Miyagi
+    '04205':
+      ja: 宮城県気仙沼市
+      en: Kesennuma, Miyagi
+    '04206':
+      ja: 宮城県白石市
+      en: Shiroishi, Miyagi
+    '04207':
+      ja: 宮城県名取市
+      en: Natori, Miyagi
+    04208:
+      ja: 宮城県角田市
+      en: Kakuda, Miyagi
+    04209:
+      ja: 宮城県多賀城市
+      en: Tagajo, Miyagi
+    '04211':
+      ja: 宮城県岩沼市
+      en: Iwanuma, Miyagi
+    '04212':
+      ja: 宮城県登米市
+      en: Tome, Miyagi
+    '04213':
+      ja: 宮城県栗原市
+      en: Kurihara, Miyagi
+    '04214':
+      ja: 宮城県東松島市
+      en: Higashimatsushima, Miyagi
+    '04215':
+      ja: 宮城県大崎市
+      en: Osaki, Miyagi
+    '04216':
+      ja: 宮城県富谷市
+      en: Tomiya, Miyagi
+    '04301':
+      ja: 宮城県蔵王町
+      en: Zao, Miyagi
+    '04302':
+      ja: 宮城県七ヶ宿町
+      en: Shichikashuku, Miyagi
+    '04321':
+      ja: 宮城県大河原町
+      en: Ogawara, Miyagi
+    '04322':
+      ja: 宮城県村田町
+      en: Murata, Miyagi
+    '04323':
+      ja: 宮城県柴田町
+      en: Shibata, Miyagi
+    '04324':
+      ja: 宮城県川崎町
+      en: Kawasaki, Miyagi
+    '04341':
+      ja: 宮城県丸森町
+      en: Marumori, Miyagi
+    '04361':
+      ja: 宮城県亘理町
+      en: Watari, Miyagi
+    '04362':
+      ja: 宮城県山元町
+      en: Yamamoto, Miyagi
+    '04401':
+      ja: 宮城県松島町
+      en: Matsushima, Miyagi
+    '04404':
+      ja: 宮城県七ヶ浜町
+      en: Shichigahama, Miyagi
+    '04406':
+      ja: 宮城県利府町
+      en: Rifu, Miyagi
+    '04421':
+      ja: 宮城県大和町
+      en: Taiwa, Miyagi
+    '04422':
+      ja: 宮城県大郷町
+      en: Osato, Miyagi
+    '04424':
+      ja: 宮城県大衡村
+      en: Ohira, Miyagi
+    '04444':
+      ja: 宮城県色麻町
+      en: Shikama, Miyagi
+    '04445':
+      ja: 宮城県加美町
+      en: Kami, Miyagi
+    '04501':
+      ja: 宮城県涌谷町
+      en: Wakuya, Miyagi
+    '04505':
+      ja: 宮城県美里町
+      en: Misato, Miyagi
+    04581:
+      ja: 宮城県女川町
+      en: Onagawa, Miyagi
+    '04606':
+      ja: 宮城県南三陸町
+      en: Minamisanriku, Miyagi
+    04999:
+      ja: 宮城県帰属未定地
+      en: Unassigned territory, Miyagi
+    '05201':
+      ja: 秋田県秋田市
+      en: Akita, Akita
+    '05202':
+      ja: 秋田県能代市
+      en: Noshiro, Akita
+    '05203':
+      ja: 秋田県横手市
+      en: Yokote, Akita
+    '05204':
+      ja: 秋田県大館市
+      en: Odate, Akita
+    '05206':
+      ja: 秋田県男鹿市
+      en: Oga, Akita
+    '05207':
+      ja: 秋田県湯沢市
+      en: Yuzawa, Akita
+    05209:
+      ja: 秋田県鹿角市
+      en: Kazuno, Akita
+    '05210':
+      ja: 秋田県由利本荘市
+      en: Yurihonjo, Akita
+    '05211':
+      ja: 秋田県潟上市
+      en: Katagami, Akita
+    '05212':
+      ja: 秋田県大仙市
+      en: Daisen, Akita
+    '05213':
+      ja: 秋田県北秋田市
+      en: Kitaakita, Akita
+    '05214':
+      ja: 秋田県にかほ市
+      en: Nikaho, Akita
+    '05215':
+      ja: 秋田県仙北市
+      en: Semboku, Akita
+    '05303':
+      ja: 秋田県小坂町
+      en: Kosaka, Akita
+    '05327':
+      ja: 秋田県上小阿仁村
+      en: Kamikoani, Akita
+    '05346':
+      ja: 秋田県藤里町
+      en: Fujisato, Akita
+    05348:
+      ja: 秋田県三種町
+      en: Mitane, Akita
+    05349:
+      ja: 秋田県八峰町
+      en: Happo, Akita
+    '05361':
+      ja: 秋田県五城目町
+      en: Gojome, Akita
+    '05363':
+      ja: 秋田県八郎潟町
+      en: Hachirogata, Akita
+    '05366':
+      ja: 秋田県井川町
+      en: Ikawa, Akita
+    05368:
+      ja: 秋田県大潟村
+      en: Ogata, Akita
+    '05434':
+      ja: 秋田県美郷町
+      en: Misato, Akita
+    '05463':
+      ja: 秋田県羽後町
+      en: Ugo, Akita
+    '05464':
+      ja: 秋田県東成瀬村
+      en: Higashinaruse, Akita
+    05999:
+      ja: 秋田県帰属未定地
+      en: Unassigned territory, Akita
+    '06201':
+      ja: 山形県山形市
+      en: Yamagata, Yamagata
+    '06202':
+      ja: 山形県米沢市
+      en: Yonezawa, Yamagata
+    '06203':
+      ja: 山形県鶴岡市
+      en: Tsuruoka, Yamagata
+    '06204':
+      ja: 山形県酒田市
+      en: Sakata, Yamagata
+    '06205':
+      ja: 山形県新庄市
+      en: Shinjo, Yamagata
+    '06206':
+      ja: 山形県寒河江市
+      en: Sagae, Yamagata
+    '06207':
+      ja: 山形県上山市
+      en: Kaminoyama, Yamagata
+    06208:
+      ja: 山形県村山市
+      en: Murayama, Yamagata
+    06209:
+      ja: 山形県長井市
+      en: Nagai, Yamagata
+    '06210':
+      ja: 山形県天童市
+      en: Tendo, Yamagata
+    '06211':
+      ja: 山形県東根市
+      en: Higashine, Yamagata
+    '06212':
+      ja: 山形県尾花沢市
+      en: Obanazawa, Yamagata
+    '06213':
+      ja: 山形県南陽市
+      en: Nanyo, Yamagata
+    '06301':
+      ja: 山形県山辺町
+      en: Yamanobe, Yamagata
+    '06302':
+      ja: 山形県中山町
+      en: Nakayama, Yamagata
+    '06321':
+      ja: 山形県河北町
+      en: Kahoku, Yamagata
+    '06322':
+      ja: 山形県西川町
+      en: Nishikawa, Yamagata
+    '06323':
+      ja: 山形県朝日町
+      en: Asahi, Yamagata
+    '06324':
+      ja: 山形県大江町
+      en: Oe, Yamagata
+    '06341':
+      ja: 山形県大石田町
+      en: Oishida, Yamagata
+    '06361':
+      ja: 山形県金山町
+      en: Kaneyama, Yamagata
+    '06362':
+      ja: 山形県最上町
+      en: Mogami, Yamagata
+    '06363':
+      ja: 山形県舟形町
+      en: Funagata, Yamagata
+    '06364':
+      ja: 山形県真室川町
+      en: Mamurogawa, Yamagata
+    '06365':
+      ja: 山形県大蔵村
+      en: Okura, Yamagata
+    '06366':
+      ja: 山形県鮭川村
+      en: Sakegawa, Yamagata
+    '06367':
+      ja: 山形県戸沢村
+      en: Tozawa, Yamagata
+    06381:
+      ja: 山形県高畠町
+      en: Takahata, Yamagata
+    06382:
+      ja: 山形県川西町
+      en: Kawanishi, Yamagata
+    '06401':
+      ja: 山形県小国町
+      en: Oguni, Yamagata
+    '06402':
+      ja: 山形県白鷹町
+      en: Shirataka, Yamagata
+    '06403':
+      ja: 山形県飯豊町
+      en: Iide, Yamagata
+    '06426':
+      ja: 山形県三川町
+      en: Mikawa, Yamagata
+    06428:
+      ja: 山形県庄内町
+      en: Shonai, Yamagata
+    '06461':
+      ja: 山形県遊佐町
+      en: Yuza, Yamagata
+    06999:
+      ja: 山形県帰属未定地
+      en: Unassigned territory, Yamagata
+    '07201':
+      ja: 福島県福島市
+      en: Fukushima, Fukushima
+    '07202':
+      ja: 福島県会津若松市
+      en: Aizuwakamatsu, Fukushima
+    '07203':
+      ja: 福島県郡山市
+      en: Koriyama, Fukushima
+    '07204':
+      ja: 福島県いわき市
+      en: Iwaki, Fukushima
+    '07205':
+      ja: 福島県白河市
+      en: Shirakawa, Fukushima
+    '07207':
+      ja: 福島県須賀川市
+      en: Sukagawa, Fukushima
+    07208:
+      ja: 福島県喜多方市
+      en: Kitakata, Fukushima
+    07209:
+      ja: 福島県相馬市
+      en: Soma, Fukushima
+    '07210':
+      ja: 福島県二本松市
+      en: Nihommatsu, Fukushima
+    '07211':
+      ja: 福島県田村市
+      en: Tamura, Fukushima
+    '07212':
+      ja: 福島県南相馬市
+      en: Minamisoma, Fukushima
+    '07213':
+      ja: 福島県伊達市
+      en: Date, Fukushima
+    '07214':
+      ja: 福島県本宮市
+      en: Motomiya, Fukushima
+    '07301':
+      ja: 福島県桑折町
+      en: Kori, Fukushima
+    '07303':
+      ja: 福島県国見町
+      en: Kunimi, Fukushima
+    07308:
+      ja: 福島県川俣町
+      en: Kawamata, Fukushima
+    '07322':
+      ja: 福島県大玉村
+      en: Otama, Fukushima
+    '07342':
+      ja: 福島県鏡石町
+      en: Kagamiishi, Fukushima
+    '07344':
+      ja: 福島県天栄村
+      en: Tenei, Fukushima
+    '07362':
+      ja: 福島県下郷町
+      en: Shimogo, Fukushima
+    '07364':
+      ja: 福島県檜枝岐村
+      en: Hinoemata, Fukushima
+    '07367':
+      ja: 福島県只見町
+      en: Tadami, Fukushima
+    07368:
+      ja: 福島県南会津町
+      en: Minamiaizu, Fukushima
+    '07402':
+      ja: 福島県北塩原村
+      en: Kitashiobara, Fukushima
+    '07405':
+      ja: 福島県西会津町
+      en: Nishiaizu, Fukushima
+    '07407':
+      ja: 福島県磐梯町
+      en: Bandai, Fukushima
+    07408:
+      ja: 福島県猪苗代町
+      en: Inawashiro, Fukushima
+    '07421':
+      ja: 福島県会津坂下町
+      en: Aizubange, Fukushima
+    '07422':
+      ja: 福島県湯川村
+      en: Yugawa, Fukushima
+    '07423':
+      ja: 福島県柳津町
+      en: Yanaizu, Fukushima
+    '07444':
+      ja: 福島県三島町
+      en: Mishima, Fukushima
+    '07445':
+      ja: 福島県金山町
+      en: Kaneyama, Fukushima
+    '07446':
+      ja: 福島県昭和村
+      en: Showa, Fukushima
+    '07447':
+      ja: 福島県会津美里町
+      en: Aizumisato, Fukushima
+    '07461':
+      ja: 福島県西郷村
+      en: Nishigo, Fukushima
+    '07464':
+      ja: 福島県泉崎村
+      en: Izumizaki, Fukushima
+    '07465':
+      ja: 福島県中島村
+      en: Nakajima, Fukushima
+    '07466':
+      ja: 福島県矢吹町
+      en: Yabuki, Fukushima
+    07481:
+      ja: 福島県棚倉町
+      en: Tanagura, Fukushima
+    07482:
+      ja: 福島県矢祭町
+      en: Yamatsuri, Fukushima
+    07483:
+      ja: 福島県塙町
+      en: Hanawa, Fukushima
+    07484:
+      ja: 福島県鮫川村
+      en: Samegawa, Fukushima
+    '07501':
+      ja: 福島県石川町
+      en: Ishikawa, Fukushima
+    '07502':
+      ja: 福島県玉川村
+      en: Tamakawa, Fukushima
+    '07503':
+      ja: 福島県平田村
+      en: Hirata, Fukushima
+    '07504':
+      ja: 福島県浅川町
+      en: Asakawa, Fukushima
+    '07505':
+      ja: 福島県古殿町
+      en: Furudono, Fukushima
+    '07521':
+      ja: 福島県三春町
+      en: Miharu, Fukushima
+    '07522':
+      ja: 福島県小野町
+      en: Ono, Fukushima
+    '07541':
+      ja: 福島県広野町
+      en: Hirono, Fukushima
+    '07542':
+      ja: 福島県楢葉町
+      en: Naraha, Fukushima
+    '07543':
+      ja: 福島県富岡町
+      en: Tomioka, Fukushima
+    '07544':
+      ja: 福島県川内村
+      en: Kawauchi, Fukushima
+    '07545':
+      ja: 福島県大熊町
+      en: Okuma, Fukushima
+    '07546':
+      ja: 福島県双葉町
+      en: Futaba, Fukushima
+    '07547':
+      ja: 福島県浪江町
+      en: Namie, Fukushima
+    07548:
+      ja: 福島県葛尾村
+      en: Katsurao, Fukushima
+    '07561':
+      ja: 福島県新地町
+      en: Shinchi, Fukushima
+    '07564':
+      ja: 福島県飯舘村
+      en: Iitate, Fukushima
+    07999:
+      ja: 福島県帰属未定地
+      en: Unassigned territory, Fukushima
+    08201:
+      ja: 茨城県水戸市
+      en: Mito, Ibaraki
+    08202:
+      ja: 茨城県日立市
+      en: Hitachi, Ibaraki
+    08203:
+      ja: 茨城県土浦市
+      en: Tsuchiura, Ibaraki
+    08204:
+      ja: 茨城県古河市
+      en: Koga, Ibaraki
+    08205:
+      ja: 茨城県石岡市
+      en: Ishioka, Ibaraki
+    08207:
+      ja: 茨城県結城市
+      en: Yuki, Ibaraki
+    08208:
+      ja: 茨城県龍ケ崎市
+      en: Ryugasaki, Ibaraki
+    08210:
+      ja: 茨城県下妻市
+      en: Shimotsuma, Ibaraki
+    08211:
+      ja: 茨城県常総市
+      en: Joso, Ibaraki
+    08212:
+      ja: 茨城県常陸太田市
+      en: Hitachiota, Ibaraki
+    08214:
+      ja: 茨城県高萩市
+      en: Takahagi, Ibaraki
+    08215:
+      ja: 茨城県北茨城市
+      en: Kitaibaraki, Ibaraki
+    08216:
+      ja: 茨城県笠間市
+      en: Kasama, Ibaraki
+    08217:
+      ja: 茨城県取手市
+      en: Toride, Ibaraki
+    08219:
+      ja: 茨城県牛久市
+      en: Ushiku, Ibaraki
+    08220:
+      ja: 茨城県つくば市
+      en: Tsukuba, Ibaraki
+    08221:
+      ja: 茨城県ひたちなか市
+      en: Hitachinaka, Ibaraki
+    08222:
+      ja: 茨城県鹿嶋市
+      en: Kashima, Ibaraki
+    08223:
+      ja: 茨城県潮来市
+      en: Itako, Ibaraki
+    08224:
+      ja: 茨城県守谷市
+      en: Moriya, Ibaraki
+    08225:
+      ja: 茨城県常陸大宮市
+      en: Hitachiomiya, Ibaraki
+    08226:
+      ja: 茨城県那珂市
+      en: Naka, Ibaraki
+    08227:
+      ja: 茨城県筑西市
+      en: Chikusei, Ibaraki
+    08228:
+      ja: 茨城県坂東市
+      en: Bando, Ibaraki
+    08229:
+      ja: 茨城県稲敷市
+      en: Inashiki, Ibaraki
+    08230:
+      ja: 茨城県かすみがうら市
+      en: Kasumigaura, Ibaraki
+    08231:
+      ja: 茨城県桜川市
+      en: Sakuragawa, Ibaraki
+    08232:
+      ja: 茨城県神栖市
+      en: Kamisu, Ibaraki
+    08233:
+      ja: 茨城県行方市
+      en: Namegata, Ibaraki
+    08234:
+      ja: 茨城県鉾田市
+      en: Hokota, Ibaraki
+    08235:
+      ja: 茨城県つくばみらい市
+      en: Tsukubamirai, Ibaraki
+    08236:
+      ja: 茨城県小美玉市
+      en: Omitama, Ibaraki
+    08302:
+      ja: 茨城県茨城町
+      en: Ibaraki, Ibaraki
+    08309:
+      ja: 茨城県大洗町
+      en: Oarai, Ibaraki
+    08310:
+      ja: 茨城県城里町
+      en: Shirosato, Ibaraki
+    08341:
+      ja: 茨城県東海村
+      en: Tokai, Ibaraki
+    08364:
+      ja: 茨城県大子町
+      en: Daigo, Ibaraki
+    08442:
+      ja: 茨城県美浦村
+      en: Miho, Ibaraki
+    08443:
+      ja: 茨城県阿見町
+      en: Ami, Ibaraki
+    08447:
+      ja: 茨城県河内町
+      en: Kawachi, Ibaraki
+    08521:
+      ja: 茨城県八千代町
+      en: Yachiyo, Ibaraki
+    08542:
+      ja: 茨城県五霞町
+      en: Goka, Ibaraki
+    08546:
+      ja: 茨城県境町
+      en: Sakai, Ibaraki
+    08564:
+      ja: 茨城県利根町
+      en: Tone, Ibaraki
+    08999:
+      ja: 茨城県帰属未定地
+      en: Unassigned territory, Ibaraki
+    09201:
+      ja: 栃木県宇都宮市
+      en: Utsunomiya, Tochigi
+    09202:
+      ja: 栃木県足利市
+      en: Ashikaga, Tochigi
+    09203:
+      ja: 栃木県栃木市
+      en: Tochigi, Tochigi
+    09204:
+      ja: 栃木県佐野市
+      en: Sano, Tochigi
+    09205:
+      ja: 栃木県鹿沼市
+      en: Kanuma, Tochigi
+    09206:
+      ja: 栃木県日光市
+      en: Nikko, Tochigi
+    09208:
+      ja: 栃木県小山市
+      en: Oyama, Tochigi
+    09209:
+      ja: 栃木県真岡市
+      en: Moka, Tochigi
+    09210:
+      ja: 栃木県大田原市
+      en: Otawara, Tochigi
+    09211:
+      ja: 栃木県矢板市
+      en: Yaita, Tochigi
+    09213:
+      ja: 栃木県那須塩原市
+      en: Nasushiobara, Tochigi
+    09214:
+      ja: 栃木県さくら市
+      en: Sakura, Tochigi
+    09215:
+      ja: 栃木県那須烏山市
+      en: Nasukarasuyama, Tochigi
+    09216:
+      ja: 栃木県下野市
+      en: Shimotsuke, Tochigi
+    09301:
+      ja: 栃木県上三川町
+      en: Kaminokawa, Tochigi
+    09342:
+      ja: 栃木県益子町
+      en: Mashiko, Tochigi
+    09343:
+      ja: 栃木県茂木町
+      en: Motegi, Tochigi
+    09344:
+      ja: 栃木県市貝町
+      en: Ichikai, Tochigi
+    09345:
+      ja: 栃木県芳賀町
+      en: Haga, Tochigi
+    09361:
+      ja: 栃木県壬生町
+      en: Mibu, Tochigi
+    09364:
+      ja: 栃木県野木町
+      en: Nogi, Tochigi
+    09384:
+      ja: 栃木県塩谷町
+      en: Shioya, Tochigi
+    09386:
+      ja: 栃木県高根沢町
+      en: Takanezawa, Tochigi
+    09407:
+      ja: 栃木県那須町
+      en: Nasu, Tochigi
+    09411:
+      ja: 栃木県那珂川町
+      en: Nakagawa, Tochigi
+    09999:
+      ja: 栃木県帰属未定地
+      en: Unassigned territory, Tochigi
+    '10201':
+      ja: 群馬県前橋市
+      en: Maebashi, Gumma
+    '10202':
+      ja: 群馬県高崎市
+      en: Takasaki, Gumma
+    '10203':
+      ja: 群馬県桐生市
+      en: Kiryu, Gumma
+    '10204':
+      ja: 群馬県伊勢崎市
+      en: Isesaki, Gumma
+    '10205':
+      ja: 群馬県太田市
+      en: Ota, Gumma
+    '10206':
+      ja: 群馬県沼田市
+      en: Numata, Gumma
+    '10207':
+      ja: 群馬県館林市
+      en: Tatebayashi, Gumma
+    '10208':
+      ja: 群馬県渋川市
+      en: Shibukawa, Gumma
+    '10209':
+      ja: 群馬県藤岡市
+      en: Fujioka, Gumma
+    '10210':
+      ja: 群馬県富岡市
+      en: Tomioka, Gumma
+    '10211':
+      ja: 群馬県安中市
+      en: Annaka, Gumma
+    '10212':
+      ja: 群馬県みどり市
+      en: Midori, Gumma
+    '10344':
+      ja: 群馬県榛東村
+      en: Shinto, Gumma
+    '10345':
+      ja: 群馬県吉岡町
+      en: Yoshioka, Gumma
+    '10366':
+      ja: 群馬県上野村
+      en: Ueno, Gumma
+    '10367':
+      ja: 群馬県神流町
+      en: Kanna, Gumma
+    '10382':
+      ja: 群馬県下仁田町
+      en: Shimonita, Gumma
+    '10383':
+      ja: 群馬県南牧村
+      en: Nammoku, Gumma
+    '10384':
+      ja: 群馬県甘楽町
+      en: Kanra, Gumma
+    '10421':
+      ja: 群馬県中之条町
+      en: Nakanojo, Gumma
+    '10424':
+      ja: 群馬県長野原町
+      en: Naganohara, Gumma
+    '10425':
+      ja: 群馬県嬬恋村
+      en: Tsumagoi, Gumma
+    '10426':
+      ja: 群馬県草津町
+      en: Kusatsu, Gumma
+    '10428':
+      ja: 群馬県高山村
+      en: Takayama, Gumma
+    '10429':
+      ja: 群馬県東吾妻町
+      en: Higashiagatsuma, Gumma
+    '10443':
+      ja: 群馬県片品村
+      en: Katashina, Gumma
+    '10444':
+      ja: 群馬県川場村
+      en: Kawaba, Gumma
+    '10448':
+      ja: 群馬県昭和村
+      en: Showa, Gumma
+    '10449':
+      ja: 群馬県みなかみ町
+      en: Minakami, Gumma
+    '10464':
+      ja: 群馬県玉村町
+      en: Tamamura, Gumma
+    '10521':
+      ja: 群馬県板倉町
+      en: Itakura, Gumma
+    '10522':
+      ja: 群馬県明和町
+      en: Meiwa, Gumma
+    '10523':
+      ja: 群馬県千代田町
+      en: Chiyoda, Gumma
+    '10524':
+      ja: 群馬県大泉町
+      en: Oizumi, Gumma
+    '10525':
+      ja: 群馬県邑楽町
+      en: Ora, Gumma
+    '10999':
+      ja: 群馬県帰属未定地
+      en: Unassigned territory, Gumma
+    '11100':
+      ja: 埼玉県さいたま市
+      en: Saitama, Saitama
+    '11101':
+      ja: 埼玉県さいたま市西区
+      en: Nishi Ward, Saitama
+    '11102':
+      ja: 埼玉県さいたま市北区
+      en: Kita Ward, Saitama
+    '11103':
+      ja: 埼玉県さいたま市大宮区
+      en: Omiya Ward, Saitama
+    '11104':
+      ja: 埼玉県さいたま市見沼区
+      en: Minuma Ward, Saitama
+    '11105':
+      ja: 埼玉県さいたま市中央区
+      en: Chuo Ward, Saitama
+    '11106':
+      ja: 埼玉県さいたま市桜区
+      en: Sakura Ward, Saitama
+    '11107':
+      ja: 埼玉県さいたま市浦和区
+      en: Urawa Ward, Saitama
+    '11108':
+      ja: 埼玉県さいたま市南区
+      en: Minami Ward, Saitama
+    '11109':
+      ja: 埼玉県さいたま市緑区
+      en: Midori Ward, Saitama
+    '11110':
+      ja: 埼玉県さいたま市岩槻区
+      en: Iwatsuki Ward, Saitama
+    '11201':
+      ja: 埼玉県川越市
+      en: Kawagoe, Saitama
+    '11202':
+      ja: 埼玉県熊谷市
+      en: Kumagaya, Saitama
+    '11203':
+      ja: 埼玉県川口市
+      en: Kawaguchi, Saitama
+    '11206':
+      ja: 埼玉県行田市
+      en: Gyoda, Saitama
+    '11207':
+      ja: 埼玉県秩父市
+      en: Chichibu, Saitama
+    '11208':
+      ja: 埼玉県所沢市
+      en: Tokorozawa, Saitama
+    '11209':
+      ja: 埼玉県飯能市
+      en: Hanno, Saitama
+    '11210':
+      ja: 埼玉県加須市
+      en: Kazo, Saitama
+    '11211':
+      ja: 埼玉県本庄市
+      en: Honjo, Saitama
+    '11212':
+      ja: 埼玉県東松山市
+      en: Higashimatsuyama, Saitama
+    '11214':
+      ja: 埼玉県春日部市
+      en: Kasukabe, Saitama
+    '11215':
+      ja: 埼玉県狭山市
+      en: Sayama, Saitama
+    '11216':
+      ja: 埼玉県羽生市
+      en: Hanyu, Saitama
+    '11217':
+      ja: 埼玉県鴻巣市
+      en: Konosu, Saitama
+    '11218':
+      ja: 埼玉県深谷市
+      en: Fukaya, Saitama
+    '11219':
+      ja: 埼玉県上尾市
+      en: Ageo, Saitama
+    '11221':
+      ja: 埼玉県草加市
+      en: Soka, Saitama
+    '11222':
+      ja: 埼玉県越谷市
+      en: Koshigaya, Saitama
+    '11223':
+      ja: 埼玉県蕨市
+      en: Warabi, Saitama
+    '11224':
+      ja: 埼玉県戸田市
+      en: Toda, Saitama
+    '11225':
+      ja: 埼玉県入間市
+      en: Iruma, Saitama
+    '11227':
+      ja: 埼玉県朝霞市
+      en: Asaka, Saitama
+    '11228':
+      ja: 埼玉県志木市
+      en: Shiki, Saitama
+    '11229':
+      ja: 埼玉県和光市
+      en: Wako, Saitama
+    '11230':
+      ja: 埼玉県新座市
+      en: Niiza, Saitama
+    '11231':
+      ja: 埼玉県桶川市
+      en: Okegawa, Saitama
+    '11232':
+      ja: 埼玉県久喜市
+      en: Kuki, Saitama
+    '11233':
+      ja: 埼玉県北本市
+      en: Kitamoto, Saitama
+    '11234':
+      ja: 埼玉県八潮市
+      en: Yashio, Saitama
+    '11235':
+      ja: 埼玉県富士見市
+      en: Fujimi, Saitama
+    '11237':
+      ja: 埼玉県三郷市
+      en: Misato, Saitama
+    '11238':
+      ja: 埼玉県蓮田市
+      en: Hasuda, Saitama
+    '11239':
+      ja: 埼玉県坂戸市
+      en: Sakado, Saitama
+    '11240':
+      ja: 埼玉県幸手市
+      en: Satte, Saitama
+    '11241':
+      ja: 埼玉県鶴ヶ島市
+      en: Tsurugashima, Saitama
+    '11242':
+      ja: 埼玉県日高市
+      en: Hidaka, Saitama
+    '11243':
+      ja: 埼玉県吉川市
+      en: Yoshikawa, Saitama
+    '11245':
+      ja: 埼玉県ふじみ野市
+      en: Fujimino, Saitama
+    '11246':
+      ja: 埼玉県白岡市
+      en: Shiraoka, Saitama
+    '11301':
+      ja: 埼玉県伊奈町
+      en: Ina, Saitama
+    '11324':
+      ja: 埼玉県三芳町
+      en: Miyoshi, Saitama
+    '11326':
+      ja: 埼玉県毛呂山町
+      en: Moroyama, Saitama
+    '11327':
+      ja: 埼玉県越生町
+      en: Ogose, Saitama
+    '11341':
+      ja: 埼玉県滑川町
+      en: Namegawa, Saitama
+    '11342':
+      ja: 埼玉県嵐山町
+      en: Ranzan, Saitama
+    '11343':
+      ja: 埼玉県小川町
+      en: Ogawa, Saitama
+    '11346':
+      ja: 埼玉県川島町
+      en: Kawajima, Saitama
+    '11347':
+      ja: 埼玉県吉見町
+      en: Yoshimi, Saitama
+    '11348':
+      ja: 埼玉県鳩山町
+      en: Hatoyama, Saitama
+    '11349':
+      ja: 埼玉県ときがわ町
+      en: Tokigawa, Saitama
+    '11361':
+      ja: 埼玉県横瀬町
+      en: Yokoze, Saitama
+    '11362':
+      ja: 埼玉県皆野町
+      en: Minano, Saitama
+    '11363':
+      ja: 埼玉県長瀞町
+      en: Nagatoro, Saitama
+    '11365':
+      ja: 埼玉県小鹿野町
+      en: Ogano, Saitama
+    '11369':
+      ja: 埼玉県東秩父村
+      en: Higashichichibu, Saitama
+    '11381':
+      ja: 埼玉県美里町
+      en: Misato, Saitama
+    '11383':
+      ja: 埼玉県神川町
+      en: Kamikawa, Saitama
+    '11385':
+      ja: 埼玉県上里町
+      en: Kamisato, Saitama
+    '11408':
+      ja: 埼玉県寄居町
+      en: Yorii, Saitama
+    '11442':
+      ja: 埼玉県宮代町
+      en: Miyashiro, Saitama
+    '11464':
+      ja: 埼玉県杉戸町
+      en: Sugito, Saitama
+    '11465':
+      ja: 埼玉県松伏町
+      en: Matsubushi, Saitama
+    '11999':
+      ja: 埼玉県帰属未定地
+      en: Unassigned territory, Saitama
+    '12100':
+      ja: 千葉県千葉市
+      en: Chiba, Chiba
+    '12101':
+      ja: 千葉県千葉市中央区
+      en: Chuo Ward, Chiba
+    '12102':
+      ja: 千葉県千葉市花見川区
+      en: Hanamigawa Ward, Chiba
+    '12103':
+      ja: 千葉県千葉市稲毛区
+      en: Inage Ward, Chiba
+    '12104':
+      ja: 千葉県千葉市若葉区
+      en: Wakaba Ward, Chiba
+    '12105':
+      ja: 千葉県千葉市緑区
+      en: Midori Ward, Chiba
+    '12106':
+      ja: 千葉県千葉市美浜区
+      en: Mihama Ward, Chiba
+    '12202':
+      ja: 千葉県銚子市
+      en: Choshi, Chiba
+    '12203':
+      ja: 千葉県市川市
+      en: Ichikawa, Chiba
+    '12204':
+      ja: 千葉県船橋市
+      en: Funabashi, Chiba
+    '12205':
+      ja: 千葉県館山市
+      en: Tateyama, Chiba
+    '12206':
+      ja: 千葉県木更津市
+      en: Kisarazu, Chiba
+    '12207':
+      ja: 千葉県松戸市
+      en: Matsudo, Chiba
+    '12208':
+      ja: 千葉県野田市
+      en: Noda, Chiba
+    '12210':
+      ja: 千葉県茂原市
+      en: Mobara, Chiba
+    '12211':
+      ja: 千葉県成田市
+      en: Narita, Chiba
+    '12212':
+      ja: 千葉県佐倉市
+      en: Sakura, Chiba
+    '12213':
+      ja: 千葉県東金市
+      en: Togane, Chiba
+    '12215':
+      ja: 千葉県旭市
+      en: Asahi, Chiba
+    '12216':
+      ja: 千葉県習志野市
+      en: Narashino, Chiba
+    '12217':
+      ja: 千葉県柏市
+      en: Kashiwa, Chiba
+    '12218':
+      ja: 千葉県勝浦市
+      en: Katsura, Chiba
+    '12219':
+      ja: 千葉県市原市
+      en: Ichihara, Chiba
+    '12220':
+      ja: 千葉県流山市
+      en: Nagareyama, Chiba
+    '12221':
+      ja: 千葉県八千代市
+      en: Yachiyo, Chiba
+    '12222':
+      ja: 千葉県我孫子市
+      en: Abiko, Chiba
+    '12223':
+      ja: 千葉県鴨川市
+      en: Kamogawa, Chiba
+    '12224':
+      ja: 千葉県鎌ケ谷市
+      en: Kamagaya, Chiba
+    '12225':
+      ja: 千葉県君津市
+      en: Kimitsu, Chiba
+    '12226':
+      ja: 千葉県富津市
+      en: Futtsu, Chiba
+    '12227':
+      ja: 千葉県浦安市
+      en: Urayasu, Chiba
+    '12228':
+      ja: 千葉県四街道市
+      en: Yotsukaido, Chiba
+    '12229':
+      ja: 千葉県袖ケ浦市
+      en: Sodegaura, Chiba
+    '12230':
+      ja: 千葉県八街市
+      en: Yachimata, Chiba
+    '12231':
+      ja: 千葉県印西市
+      en: Inzai, Chiba
+    '12232':
+      ja: 千葉県白井市
+      en: Shiroi, Chiba
+    '12233':
+      ja: 千葉県富里市
+      en: Tomisato, Chiba
+    '12234':
+      ja: 千葉県南房総市
+      en: Minamiboso, Chiba
+    '12235':
+      ja: 千葉県匝瑳市
+      en: Sosa, Chiba
+    '12236':
+      ja: 千葉県香取市
+      en: Katori, Chiba
+    '12237':
+      ja: 千葉県山武市
+      en: Sammu, Chiba
+    '12238':
+      ja: 千葉県いすみ市
+      en: Isumi, Chiba
+    '12239':
+      ja: 千葉県大網白里市
+      en: Oamishirasato, Chiba
+    '12322':
+      ja: 千葉県酒々井町
+      en: Shisui, Chiba
+    '12329':
+      ja: 千葉県栄町
+      en: Sakae, Chiba
+    '12342':
+      ja: 千葉県神崎町
+      en: Kozaki, Chiba
+    '12347':
+      ja: 千葉県多古町
+      en: Tako, Chiba
+    '12349':
+      ja: 千葉県東庄町
+      en: Tonosho, Chiba
+    '12403':
+      ja: 千葉県九十九里町
+      en: Kujukuri, Chiba
+    '12409':
+      ja: 千葉県芝山町
+      en: Shibayama, Chiba
+    '12410':
+      ja: 千葉県横芝光町
+      en: Yokoshibahikari, Chiba
+    '12421':
+      ja: 千葉県一宮町
+      en: Ichinomiya, Chiba
+    '12422':
+      ja: 千葉県睦沢町
+      en: Mutsuzawa, Chiba
+    '12423':
+      ja: 千葉県長生村
+      en: Chosei, Chiba
+    '12424':
+      ja: 千葉県白子町
+      en: Shirako, Chiba
+    '12426':
+      ja: 千葉県長柄町
+      en: Nagara, Chiba
+    '12427':
+      ja: 千葉県長南町
+      en: Chonan, Chiba
+    '12441':
+      ja: 千葉県大多喜町
+      en: Otaki, Chiba
+    '12443':
+      ja: 千葉県御宿町
+      en: Onjuku, Chiba
+    '12463':
+      ja: 千葉県鋸南町
+      en: Kyonan, Chiba
+    '12999':
+      ja: 千葉県帰属未定地
+      en: Unassigned territory, Chiba
+    '13100':
+      ja: 東京都特別区
+      en: Special Wards, Tokyo
+    '13101':
+      ja: 東京都千代田区
+      en: Chiyoda Ward, Tokyo
+    '13102':
+      ja: 東京都中央区
+      en: Chuo Ward, Tokyo
+    '13103':
+      ja: 東京都港区
+      en: Minato Ward, Tokyo
+    '13104':
+      ja: 東京都新宿区
+      en: Shinjuku Ward, Tokyo
+    '13105':
+      ja: 東京都文京区
+      en: Bunkyo Ward, Tokyo
+    '13106':
+      ja: 東京都台東区
+      en: Taito Ward, Tokyo
+    '13107':
+      ja: 東京都墨田区
+      en: Sumida Ward, Tokyo
+    '13108':
+      ja: 東京都江東区
+      en: Koto Ward, Tokyo
+    '13109':
+      ja: 東京都品川区
+      en: Shinagawa Ward, Tokyo
+    '13110':
+      ja: 東京都目黒区
+      en: Meguro Ward, Tokyo
+    '13111':
+      ja: 東京都大田区
+      en: Ota Ward, Tokyo
+    '13112':
+      ja: 東京都世田谷区
+      en: Setagaya Ward, Tokyo
+    '13113':
+      ja: 東京都渋谷区
+      en: Shibuya Ward, Tokyo
+    '13114':
+      ja: 東京都中野区
+      en: Nakano Ward, Tokyo
+    '13115':
+      ja: 東京都杉並区
+      en: Suginami Ward, Tokyo
+    '13116':
+      ja: 東京都豊島区
+      en: Toshima Ward, Tokyo
+    '13117':
+      ja: 東京都北区
+      en: Kita Ward, Tokyo
+    '13118':
+      ja: 東京都荒川区
+      en: Arakawa Ward, Tokyo
+    '13119':
+      ja: 東京都板橋区
+      en: Itabashi Ward, Tokyo
+    '13120':
+      ja: 東京都練馬区
+      en: Nerima Ward, Tokyo
+    '13121':
+      ja: 東京都足立区
+      en: Adachi Ward, Tokyo
+    '13122':
+      ja: 東京都葛飾区
+      en: Katsushika Ward, Tokyo
+    '13123':
+      ja: 東京都江戸川区
+      en: Edogawa Ward, Tokyo
+    '13201':
+      ja: 東京都八王子市
+      en: Hachioji, Tokyo
+    '13202':
+      ja: 東京都立川市
+      en: Tachikawa, Tokyo
+    '13203':
+      ja: 東京都武蔵野市
+      en: Musashino, Tokyo
+    '13204':
+      ja: 東京都三鷹市
+      en: Mitaka, Tokyo
+    '13205':
+      ja: 東京都青梅市
+      en: Ome, Tokyo
+    '13206':
+      ja: 東京都府中市
+      en: Fuchu, Tokyo
+    '13207':
+      ja: 東京都昭島市
+      en: Akishima, Tokyo
+    '13208':
+      ja: 東京都調布市
+      en: Chofu, Tokyo
+    '13209':
+      ja: 東京都町田市
+      en: Machida, Tokyo
+    '13210':
+      ja: 東京都小金井市
+      en: Koganei, Tokyo
+    '13211':
+      ja: 東京都小平市
+      en: Kodaira, Tokyo
+    '13212':
+      ja: 東京都日野市
+      en: Hino, Tokyo
+    '13213':
+      ja: 東京都東村山市
+      en: Higashimurayama, Tokyo
+    '13214':
+      ja: 東京都国分寺市
+      en: Kokubunji, Tokyo
+    '13215':
+      ja: 東京都国立市
+      en: Kunitachi, Tokyo
+    '13218':
+      ja: 東京都福生市
+      en: Fussa, Tokyo
+    '13219':
+      ja: 東京都狛江市
+      en: Komae, Tokyo
+    '13220':
+      ja: 東京都東大和市
+      en: Higashiyamato, Tokyo
+    '13221':
+      ja: 東京都清瀬市
+      en: Kiyose, Tokyo
+    '13222':
+      ja: 東京都東久留米市
+      en: Higashikurume, Tokyo
+    '13223':
+      ja: 東京都武蔵村山市
+      en: Musashimurayama, Tokyo
+    '13224':
+      ja: 東京都多摩市
+      en: Tama, Tokyo
+    '13225':
+      ja: 東京都稲城市
+      en: Inagi, Tokyo
+    '13227':
+      ja: 東京都羽村市
+      en: Hamura, Tokyo
+    '13228':
+      ja: 東京都あきる野市
+      en: Akiruno, Tokyo
+    '13229':
+      ja: 東京都西東京市
+      en: Nishitokyo, Tokyo
+    '13303':
+      ja: 東京都瑞穂町
+      en: Mizuho, Tokyo
+    '13305':
+      ja: 東京都日の出町
+      en: Hinode, Tokyo
+    '13307':
+      ja: 東京都檜原村
+      en: Hinohara, Tokyo
+    '13308':
+      ja: 東京都奥多摩町
+      en: Okutama, Tokyo
+    '13361':
+      ja: 東京都大島町
+      en: Oshima, Tokyo
+    '13362':
+      ja: 東京都利島村
+      en: Toshima, Tokyo
+    '13363':
+      ja: 東京都新島村
+      en: Niijima, Tokyo
+    '13364':
+      ja: 東京都神津島村
+      en: Kozushima, Tokyo
+    '13381':
+      ja: 東京都三宅村
+      en: Miyakejima Miyake, Tokyo
+    '13382':
+      ja: 東京都御蔵島村
+      en: Mikurajima, Tokyo
+    '13401':
+      ja: 東京都八丈町
+      en: Hachijojima Hachijo, Tokyo
+    '13402':
+      ja: 東京都青ヶ島村
+      en: Aogashima, Tokyo
+    '13421':
+      ja: 東京都小笠原村
+      en: Ogasawara, Tokyo
+    '13999':
+      ja: 東京都帰属未定地
+      en: Unassigned territory, Tokyo
+    '14100':
+      ja: 神奈川県横浜市
+      en: Yokohama, Kanagawa
+    '14101':
+      ja: 神奈川県横浜市鶴見区
+      en: Tsurumi Ward, Yokohama
+    '14102':
+      ja: 神奈川県横浜市神奈川区
+      en: Kanagawa Ward, Yokohama
+    '14103':
+      ja: 神奈川県横浜市西区
+      en: Nishi Ward, Yokohama
+    '14104':
+      ja: 神奈川県横浜市中区
+      en: Naka Ward, Yokohama
+    '14105':
+      ja: 神奈川県横浜市南区
+      en: Minami Ward, Yokohama
+    '14106':
+      ja: 神奈川県横浜市保土ケ谷区
+      en: Hodogaya Ward, Yokohama
+    '14107':
+      ja: 神奈川県横浜市磯子区
+      en: Isogo Ward, Yokohama
+    '14108':
+      ja: 神奈川県横浜市金沢区
+      en: Kanazawa Ward, Yokohama
+    '14109':
+      ja: 神奈川県横浜市港北区
+      en: Kohoku Ward, Yokohama
+    '14110':
+      ja: 神奈川県横浜市戸塚区
+      en: Totsuka Ward, Yokohama
+    '14111':
+      ja: 神奈川県横浜市港南区
+      en: Konan Ward, Yokohama
+    '14112':
+      ja: 神奈川県横浜市旭区
+      en: Asahi Ward, Yokohama
+    '14113':
+      ja: 神奈川県横浜市緑区
+      en: Midori Ward, Yokohama
+    '14114':
+      ja: 神奈川県横浜市瀬谷区
+      en: Seya Ward, Yokohama
+    '14115':
+      ja: 神奈川県横浜市栄区
+      en: Sakae Ward, Yokohama
+    '14116':
+      ja: 神奈川県横浜市泉区
+      en: Izumi Ward, Yokohama
+    '14117':
+      ja: 神奈川県横浜市青葉区
+      en: Aoba Ward, Yokohama
+    '14118':
+      ja: 神奈川県横浜市都筑区
+      en: Tsuzuki Ward, Yokohama
+    '14130':
+      ja: 神奈川県川崎市
+      en: Kawasaki, Kanagawa
+    '14131':
+      ja: 神奈川県川崎市川崎区
+      en: Kawasaki Ward, Kawasaki
+    '14132':
+      ja: 神奈川県川崎市幸区
+      en: Saiwai Ward, Kawasaki
+    '14133':
+      ja: 神奈川県川崎市中原区
+      en: Nakahara Ward, Kawasaki
+    '14134':
+      ja: 神奈川県川崎市高津区
+      en: Takatsu Ward, Kawasaki
+    '14135':
+      ja: 神奈川県川崎市多摩区
+      en: Tama Ward, Kawasaki
+    '14136':
+      ja: 神奈川県川崎市宮前区
+      en: Miyamae Ward, Kawasaki
+    '14137':
+      ja: 神奈川県川崎市麻生区
+      en: Asao Ward, Kawasaki
+    '14150':
+      ja: 神奈川県相模原市
+      en: Sagamihara, Kanagawa
+    '14151':
+      ja: 神奈川県相模原市緑区
+      en: Midori Ward, Sagamihara
+    '14152':
+      ja: 神奈川県相模原市中央区
+      en: Chuo Ward, Sagamihara
+    '14153':
+      ja: 神奈川県相模原市南区
+      en: Minami Ward, Sagamihara
+    '14201':
+      ja: 神奈川県横須賀市
+      en: Yokosuka, Kanagawa
+    '14203':
+      ja: 神奈川県平塚市
+      en: Hiratsuka, Kanagawa
+    '14204':
+      ja: 神奈川県鎌倉市
+      en: Kamakura, Kanagawa
+    '14205':
+      ja: 神奈川県藤沢市
+      en: Fujisawa, Kanagawa
+    '14206':
+      ja: 神奈川県小田原市
+      en: Odawara, Kanagawa
+    '14207':
+      ja: 神奈川県茅ヶ崎市
+      en: Chigasaki, Kanagawa
+    '14208':
+      ja: 神奈川県逗子市
+      en: Zushi, Kanagawa
+    '14210':
+      ja: 神奈川県三浦市
+      en: Miura, Kanagawa
+    '14211':
+      ja: 神奈川県秦野市
+      en: Hadano, Kanagawa
+    '14212':
+      ja: 神奈川県厚木市
+      en: Atsugi, Kanagawa
+    '14213':
+      ja: 神奈川県大和市
+      en: Yamato, Kanagawa
+    '14214':
+      ja: 神奈川県伊勢原市
+      en: Isehara, Kanagawa
+    '14215':
+      ja: 神奈川県海老名市
+      en: Ebina, Kanagawa
+    '14216':
+      ja: 神奈川県座間市
+      en: Zama, Kanagawa
+    '14217':
+      ja: 神奈川県南足柄市
+      en: Minamiashigara, Kanagawa
+    '14218':
+      ja: 神奈川県綾瀬市
+      en: Ayase, Kanagawa
+    '14301':
+      ja: 神奈川県葉山町
+      en: Hayama, Kanagawa
+    '14321':
+      ja: 神奈川県寒川町
+      en: Samukawa, Kanagawa
+    '14341':
+      ja: 神奈川県大磯町
+      en: Oiso, Kanagawa
+    '14342':
+      ja: 神奈川県二宮町
+      en: Ninomiya, Kanagawa
+    '14361':
+      ja: 神奈川県中井町
+      en: Nakai, Kanagawa
+    '14362':
+      ja: 神奈川県大井町
+      en: Oi, Kanagawa
+    '14363':
+      ja: 神奈川県松田町
+      en: Matsuda, Kanagawa
+    '14364':
+      ja: 神奈川県山北町
+      en: Yamakita, Kanagawa
+    '14366':
+      ja: 神奈川県開成町
+      en: Kaisei, Kanagawa
+    '14382':
+      ja: 神奈川県箱根町
+      en: Hakone, Kanagawa
+    '14383':
+      ja: 神奈川県真鶴町
+      en: Manazuru, Kanagawa
+    '14384':
+      ja: 神奈川県湯河原町
+      en: Yugawara, Kanagawa
+    '14401':
+      ja: 神奈川県愛川町
+      en: Aikawa, Kanagawa
+    '14402':
+      ja: 神奈川県清川村
+      en: Kiyokawa, Kanagawa
+    '14999':
+      ja: 神奈川県帰属未定地
+      en: Unassigned territory, Kanagawa
+    '15100':
+      ja: 新潟県新潟市
+      en: Niigata, Niigata
+    '15101':
+      ja: 新潟県新潟市北区
+      en: Kita Ward, Niigata
+    '15102':
+      ja: 新潟県新潟市東区
+      en: Higashi Ward, Niigata
+    '15103':
+      ja: 新潟県新潟市中央区
+      en: Chuo Ward, Niigata
+    '15104':
+      ja: 新潟県新潟市江南区
+      en: Konan Ward, Niigata
+    '15105':
+      ja: 新潟県新潟市秋葉区
+      en: Akiha Ward, Niigata
+    '15106':
+      ja: 新潟県新潟市南区
+      en: Minami Ward, Niigata
+    '15107':
+      ja: 新潟県新潟市西区
+      en: Nishi Ward, Niigata
+    '15108':
+      ja: 新潟県新潟市西蒲区
+      en: Nishikan Ward, Niigata
+    '15202':
+      ja: 新潟県長岡市
+      en: Nagaoka, Niigata
+    '15204':
+      ja: 新潟県三条市
+      en: Sanjo, Niigata
+    '15205':
+      ja: 新潟県柏崎市
+      en: Kashiwazaki, Niigata
+    '15206':
+      ja: 新潟県新発田市
+      en: Shibata, Niigata
+    '15208':
+      ja: 新潟県小千谷市
+      en: Ojiya, Niigata
+    '15209':
+      ja: 新潟県加茂市
+      en: Kamo, Niigata
+    '15210':
+      ja: 新潟県十日町市
+      en: Tokamachi, Niigata
+    '15211':
+      ja: 新潟県見附市
+      en: Mitsuke, Niigata
+    '15212':
+      ja: 新潟県村上市
+      en: Murakami, Niigata
+    '15213':
+      ja: 新潟県燕市
+      en: Tsubame, Niigata
+    '15216':
+      ja: 新潟県糸魚川市
+      en: Itoigawa, Niigata
+    '15217':
+      ja: 新潟県妙高市
+      en: Myoko, Niigata
+    '15218':
+      ja: 新潟県五泉市
+      en: Gosen, Niigata
+    '15222':
+      ja: 新潟県上越市
+      en: Joetsu, Niigata
+    '15223':
+      ja: 新潟県阿賀野市
+      en: Agano, Niigata
+    '15224':
+      ja: 新潟県佐渡市
+      en: Sado, Niigata
+    '15225':
+      ja: 新潟県魚沼市
+      en: Uonuma, Niigata
+    '15226':
+      ja: 新潟県南魚沼市
+      en: Minamiuonuma, Niigata
+    '15227':
+      ja: 新潟県胎内市
+      en: Tainai, Niigata
+    '15307':
+      ja: 新潟県聖籠町
+      en: Seiro, Niigata
+    '15342':
+      ja: 新潟県弥彦村
+      en: Yahiko, Niigata
+    '15361':
+      ja: 新潟県田上町
+      en: Tagami, Niigata
+    '15385':
+      ja: 新潟県阿賀町
+      en: Aga, Niigata
+    '15405':
+      ja: 新潟県出雲崎町
+      en: Izumozaki, Niigata
+    '15461':
+      ja: 新潟県湯沢町
+      en: Yuzawa, Niigata
+    '15482':
+      ja: 新潟県津南町
+      en: Tsunan, Niigata
+    '15504':
+      ja: 新潟県刈羽村
+      en: Kariwa, Niigata
+    '15581':
+      ja: 新潟県関川村
+      en: Sekikawa, Niigata
+    '15586':
+      ja: 新潟県粟島浦村
+      en: Awashimaura, Niigata
+    '15999':
+      ja: 新潟県帰属未定地
+      en: Unassigned territory, Niigata
+    '16201':
+      ja: 富山県富山市
+      en: Toyama, Toyama
+    '16202':
+      ja: 富山県高岡市
+      en: Takaoka, Toyama
+    '16204':
+      ja: 富山県魚津市
+      en: Uozu, Toyama
+    '16205':
+      ja: 富山県氷見市
+      en: Himi, Toyama
+    '16206':
+      ja: 富山県滑川市
+      en: Namerikawa, Toyama
+    '16207':
+      ja: 富山県黒部市
+      en: Kurobe, Toyama
+    '16208':
+      ja: 富山県砺波市
+      en: Tonami, Toyama
+    '16209':
+      ja: 富山県小矢部市
+      en: Oyabe, Toyama
+    '16210':
+      ja: 富山県南砺市
+      en: Nanto, Toyama
+    '16211':
+      ja: 富山県射水市
+      en: Imizu, Toyama
+    '16321':
+      ja: 富山県舟橋村
+      en: Funahashi, Toyama
+    '16322':
+      ja: 富山県上市町
+      en: Kamiichi, Toyama
+    '16323':
+      ja: 富山県立山町
+      en: Tateyama, Toyama
+    '16342':
+      ja: 富山県入善町
+      en: Nyuzen, Toyama
+    '16343':
+      ja: 富山県朝日町
+      en: Asahi, Toyama
+    '16999':
+      ja: 富山県帰属未定地
+      en: Unassigned territory, Toyama
+    '17201':
+      ja: 石川県金沢市
+      en: Kanazawa, Ishikawa
+    '17202':
+      ja: 石川県七尾市
+      en: Nanao, Ishikawa
+    '17203':
+      ja: 石川県小松市
+      en: Komatsu, Ishikawa
+    '17204':
+      ja: 石川県輪島市
+      en: Wajima, Ishikawa
+    '17205':
+      ja: 石川県珠洲市
+      en: Suzu, Ishikawa
+    '17206':
+      ja: 石川県加賀市
+      en: Kaga, Ishikawa
+    '17207':
+      ja: 石川県羽咋市
+      en: Hakui, Ishikawa
+    '17209':
+      ja: 石川県かほく市
+      en: Kahoku, Ishikawa
+    '17210':
+      ja: 石川県白山市
+      en: Hakusan, Ishikawa
+    '17211':
+      ja: 石川県能美市
+      en: Nomi, Ishikawa
+    '17212':
+      ja: 石川県野々市市
+      en: Nonoichi, Ishikawa
+    '17324':
+      ja: 石川県川北町
+      en: Kawakita, Ishikawa
+    '17361':
+      ja: 石川県津幡町
+      en: Tsubata, Ishikawa
+    '17365':
+      ja: 石川県内灘町
+      en: Uchinada, Ishikawa
+    '17384':
+      ja: 石川県志賀町
+      en: Shika, Ishikawa
+    '17386':
+      ja: 石川県宝達志水町
+      en: Hodatsushimizu, Ishikawa
+    '17407':
+      ja: 石川県中能登町
+      en: Nakanoto, Ishikawa
+    '17461':
+      ja: 石川県穴水町
+      en: Anamizu, Ishikawa
+    '17463':
+      ja: 石川県能登町
+      en: Noto, Ishikawa
+    '17999':
+      ja: 石川県帰属未定地
+      en: Unassigned territory, Ishikawa
+    '18201':
+      ja: 福井県福井市
+      en: Fukui, Fukui
+    '18202':
+      ja: 福井県敦賀市
+      en: Tsuruga, Fukui
+    '18204':
+      ja: 福井県小浜市
+      en: Obama, Fukui
+    '18205':
+      ja: 福井県大野市
+      en: Ono, Fukui
+    '18206':
+      ja: 福井県勝山市
+      en: Katsuyama, Fukui
+    '18207':
+      ja: 福井県鯖江市
+      en: Sabae, Fukui
+    '18208':
+      ja: 福井県あわら市
+      en: Awara, Fukui
+    '18209':
+      ja: 福井県越前市
+      en: Echizen, Fukui
+    '18210':
+      ja: 福井県坂井市
+      en: Sakai, Fukui
+    '18322':
+      ja: 福井県永平寺町
+      en: Eiheiji, Fukui
+    '18382':
+      ja: 福井県池田町
+      en: Ikeda, Fukui
+    '18404':
+      ja: 福井県南越前町
+      en: Minamiechizen, Fukui
+    '18423':
+      ja: 福井県越前町
+      en: Echizen, Fukui
+    '18442':
+      ja: 福井県美浜町
+      en: Mihama, Fukui
+    '18481':
+      ja: 福井県高浜町
+      en: Takahama, Fukui
+    '18483':
+      ja: 福井県おおい町
+      en: Oi, Fukui
+    '18501':
+      ja: 福井県若狭町
+      en: Wakasa, Fukui
+    '18999':
+      ja: 福井県帰属未定地
+      en: Unassigned territory, Fukui
+    '19201':
+      ja: 山梨県甲府市
+      en: Kofu, Yamanashi
+    '19202':
+      ja: 山梨県富士吉田市
+      en: Fujiyoshida, Yamanashi
+    '19204':
+      ja: 山梨県都留市
+      en: Tsuru, Yamanashi
+    '19205':
+      ja: 山梨県山梨市
+      en: Yamanashi, Yamanashi
+    '19206':
+      ja: 山梨県大月市
+      en: Otsuki, Yamanashi
+    '19207':
+      ja: 山梨県韮崎市
+      en: Nirasaki, Yamanashi
+    '19208':
+      ja: 山梨県南アルプス市
+      en: Minamiarupusu, Yamanashi
+    '19209':
+      ja: 山梨県北杜市
+      en: Hokuto, Yamanashi
+    '19210':
+      ja: 山梨県甲斐市
+      en: Kai, Yamanashi
+    '19211':
+      ja: 山梨県笛吹市
+      en: Fuefuki, Yamanashi
+    '19212':
+      ja: 山梨県上野原市
+      en: Uenohara, Yamanashi
+    '19213':
+      ja: 山梨県甲州市
+      en: Koshu, Yamanashi
+    '19214':
+      ja: 山梨県中央市
+      en: Chuo, Yamanashi
+    '19346':
+      ja: 山梨県市川三郷町
+      en: Ichikawamisato-, Yamanashi
+    '19364':
+      ja: 山梨県早川町
+      en: Hayakawa, Yamanashi
+    '19365':
+      ja: 山梨県身延町
+      en: Minobu, Yamanashi
+    '19366':
+      ja: 山梨県南部町
+      en: Nambu, Yamanashi
+    '19368':
+      ja: 山梨県富士川町
+      en: Fujikawa, Yamanashi
+    '19384':
+      ja: 山梨県昭和町
+      en: Showa, Yamanashi
+    '19422':
+      ja: 山梨県道志村
+      en: Doshi, Yamanashi
+    '19423':
+      ja: 山梨県西桂町
+      en: Nishikatsura, Yamanashi
+    '19424':
+      ja: 山梨県忍野村
+      en: Oshino, Yamanashi
+    '19425':
+      ja: 山梨県山中湖村
+      en: Yamanakako, Yamanashi
+    '19429':
+      ja: 山梨県鳴沢村
+      en: Narusawa, Yamanashi
+    '19430':
+      ja: 山梨県富士河口湖町
+      en: Fujikawaguchiko, Yamanashi
+    '19442':
+      ja: 山梨県小菅村
+      en: Kosuge, Yamanashi
+    '19443':
+      ja: 山梨県丹波山村
+      en: Tabayama, Yamanashi
+    '19999':
+      ja: 山梨県帰属未定地
+      en: Unassigned territory, Yamanashi
+    '20201':
+      ja: 長野県長野市
+      en: Nagano, Nagano
+    '20202':
+      ja: 長野県松本市
+      en: Matsumoto, Nagano
+    '20203':
+      ja: 長野県上田市
+      en: Ueda, Nagano
+    '20204':
+      ja: 長野県岡谷市
+      en: Okaya, Nagano
+    '20205':
+      ja: 長野県飯田市
+      en: Iida, Nagano
+    '20206':
+      ja: 長野県諏訪市
+      en: Suwa, Nagano
+    '20207':
+      ja: 長野県須坂市
+      en: Suzaka, Nagano
+    '20208':
+      ja: 長野県小諸市
+      en: Komoro, Nagano
+    '20209':
+      ja: 長野県伊那市
+      en: Ina, Nagano
+    '20210':
+      ja: 長野県駒ヶ根市
+      en: Komagane, Nagano
+    '20211':
+      ja: 長野県中野市
+      en: Nakano, Nagano
+    '20212':
+      ja: 長野県大町市
+      en: Omachi, Nagano
+    '20213':
+      ja: 長野県飯山市
+      en: Iiyama, Nagano
+    '20214':
+      ja: 長野県茅野市
+      en: Chino, Nagano
+    '20215':
+      ja: 長野県塩尻市
+      en: Shiojiri, Nagano
+    '20217':
+      ja: 長野県佐久市
+      en: Saku, Nagano
+    '20218':
+      ja: 長野県千曲市
+      en: Chikuma, Nagano
+    '20219':
+      ja: 長野県東御市
+      en: Tomi, Nagano
+    '20220':
+      ja: 長野県安曇野市
+      en: Azumino, Nagano
+    '20303':
+      ja: 長野県小海町
+      en: Komi, Nagano
+    '20304':
+      ja: 長野県川上村
+      en: Kawakami, Nagano
+    '20305':
+      ja: 長野県南牧村
+      en: Minamimaki, Nagano
+    '20306':
+      ja: 長野県南相木村
+      en: Minamiaiki, Nagano
+    '20307':
+      ja: 長野県北相木村
+      en: Kitaaiki, Nagano
+    '20309':
+      ja: 長野県佐久穂町
+      en: Sakuho, Nagano
+    '20321':
+      ja: 長野県軽井沢町
+      en: Karuizawa, Nagano
+    '20323':
+      ja: 長野県御代田町
+      en: Miyota, Nagano
+    '20324':
+      ja: 長野県立科町
+      en: Tateshina, Nagano
+    '20349':
+      ja: 長野県青木村
+      en: Aoki, Nagano
+    '20350':
+      ja: 長野県長和町
+      en: Nagawa, Nagano
+    '20361':
+      ja: 長野県下諏訪町
+      en: Shimosuwa, Nagano
+    '20362':
+      ja: 長野県富士見町
+      en: Fujimi, Nagano
+    '20363':
+      ja: 長野県原村
+      en: Hara, Nagano
+    '20382':
+      ja: 長野県辰野町
+      en: Tatsuno, Nagano
+    '20383':
+      ja: 長野県箕輪町
+      en: Minowa, Nagano
+    '20384':
+      ja: 長野県飯島町
+      en: Iijima, Nagano
+    '20385':
+      ja: 長野県南箕輪村
+      en: Minamiminowa, Nagano
+    '20386':
+      ja: 長野県中川村
+      en: Nakagawa, Nagano
+    '20388':
+      ja: 長野県宮田村
+      en: Miyada, Nagano
+    '20402':
+      ja: 長野県松川町
+      en: Matsukawa, Nagano
+    '20403':
+      ja: 長野県高森町
+      en: Takamori, Nagano
+    '20404':
+      ja: 長野県阿南町
+      en: Anan, Nagano
+    '20407':
+      ja: 長野県阿智村
+      en: Achi, Nagano
+    '20409':
+      ja: 長野県平谷村
+      en: Hiraya, Nagano
+    '20410':
+      ja: 長野県根羽村
+      en: Neba, Nagano
+    '20411':
+      ja: 長野県下條村
+      en: Shimojo, Nagano
+    '20412':
+      ja: 長野県売木村
+      en: Urugi, Nagano
+    '20413':
+      ja: 長野県天龍村
+      en: Tenryu, Nagano
+    '20414':
+      ja: 長野県泰阜村
+      en: Yasuoka, Nagano
+    '20415':
+      ja: 長野県喬木村
+      en: Takagi, Nagano
+    '20416':
+      ja: 長野県豊丘村
+      en: Toyoka, Nagano
+    '20417':
+      ja: 長野県大鹿村
+      en: Oshika, Nagano
+    '20422':
+      ja: 長野県上松町
+      en: Agematsu, Nagano
+    '20423':
+      ja: 長野県南木曽町
+      en: Nagiso, Nagano
+    '20425':
+      ja: 長野県木祖村
+      en: Kiso, Nagano
+    '20429':
+      ja: 長野県王滝村
+      en: Otaki, Nagano
+    '20430':
+      ja: 長野県大桑村
+      en: Okuwa, Nagano
+    '20432':
+      ja: 長野県木曽町
+      en: Kiso, Nagano
+    '20446':
+      ja: 長野県麻績村
+      en: Omi, Nagano
+    '20448':
+      ja: 長野県生坂村
+      en: Ikusaka, Nagano
+    '20450':
+      ja: 長野県山形村
+      en: Yamagata, Nagano
+    '20451':
+      ja: 長野県朝日村
+      en: Asahi, Nagano
+    '20452':
+      ja: 長野県筑北村
+      en: Chikuhoku, Nagano
+    '20481':
+      ja: 長野県池田町
+      en: Ikeda, Nagano
+    '20482':
+      ja: 長野県松川村
+      en: Matsukawa, Nagano
+    '20485':
+      ja: 長野県白馬村
+      en: Hakuba, Nagano
+    '20486':
+      ja: 長野県小谷村
+      en: Otari, Nagano
+    '20521':
+      ja: 長野県坂城町
+      en: Sakaki, Nagano
+    '20541':
+      ja: 長野県小布施町
+      en: Obuse, Nagano
+    '20543':
+      ja: 長野県高山村
+      en: Takayama, Nagano
+    '20561':
+      ja: 長野県山ノ内町
+      en: Yamanochi, Nagano
+    '20562':
+      ja: 長野県木島平村
+      en: Kijimadaira, Nagano
+    '20563':
+      ja: 長野県野沢温泉村
+      en: Nozawaonsen, Nagano
+    '20583':
+      ja: 長野県信濃町
+      en: Shinano, Nagano
+    '20588':
+      ja: 長野県小川村
+      en: Ogawa, Nagano
+    '20590':
+      ja: 長野県飯綱町
+      en: Iizuna, Nagano
+    '20602':
+      ja: 長野県栄村
+      en: Sakae, Nagano
+    '20999':
+      ja: 長野県帰属未定地
+      en: Unassigned territory, Nagano
+    '21201':
+      ja: 岐阜県岐阜市
+      en: Gifu, Gifu
+    '21202':
+      ja: 岐阜県大垣市
+      en: Ogaki, Gifu
+    '21203':
+      ja: 岐阜県高山市
+      en: Takayama, Gifu
+    '21204':
+      ja: 岐阜県多治見市
+      en: Tajimi, Gifu
+    '21205':
+      ja: 岐阜県関市
+      en: Seki, Gifu
+    '21206':
+      ja: 岐阜県中津川市
+      en: Nakatsugawa, Gifu
+    '21207':
+      ja: 岐阜県美濃市
+      en: Mino, Gifu
+    '21208':
+      ja: 岐阜県瑞浪市
+      en: Mizunami, Gifu
+    '21209':
+      ja: 岐阜県羽島市
+      en: Hashima, Gifu
+    '21210':
+      ja: 岐阜県恵那市
+      en: Ena, Gifu
+    '21211':
+      ja: 岐阜県美濃加茂市
+      en: Minokamo, Gifu
+    '21212':
+      ja: 岐阜県土岐市
+      en: Toki, Gifu
+    '21213':
+      ja: 岐阜県各務原市
+      en: Kakamigahara, Gifu
+    '21214':
+      ja: 岐阜県可児市
+      en: Kani, Gifu
+    '21215':
+      ja: 岐阜県山県市
+      en: Yamagata, Gifu
+    '21216':
+      ja: 岐阜県瑞穂市
+      en: Mizuho, Gifu
+    '21217':
+      ja: 岐阜県飛騨市
+      en: Hida, Gifu
+    '21218':
+      ja: 岐阜県本巣市
+      en: Motosu, Gifu
+    '21219':
+      ja: 岐阜県郡上市
+      en: Gujo, Gifu
+    '21220':
+      ja: 岐阜県下呂市
+      en: Gero, Gifu
+    '21221':
+      ja: 岐阜県海津市
+      en: Kaizu, Gifu
+    '21302':
+      ja: 岐阜県岐南町
+      en: Ginan, Gifu
+    '21303':
+      ja: 岐阜県笠松町
+      en: Kasamatsu, Gifu
+    '21341':
+      ja: 岐阜県養老町
+      en: Yoro, Gifu
+    '21361':
+      ja: 岐阜県垂井町
+      en: Tarui, Gifu
+    '21362':
+      ja: 岐阜県関ケ原町
+      en: Sekigahara, Gifu
+    '21381':
+      ja: 岐阜県神戸町
+      en: Godo, Gifu
+    '21382':
+      ja: 岐阜県輪之内町
+      en: Wanochi, Gifu
+    '21383':
+      ja: 岐阜県安八町
+      en: Ampachi, Gifu
+    '21401':
+      ja: 岐阜県揖斐川町
+      en: Ibigawa, Gifu
+    '21403':
+      ja: 岐阜県大野町
+      en: Ono, Gifu
+    '21404':
+      ja: 岐阜県池田町
+      en: Ikeda, Gifu
+    '21421':
+      ja: 岐阜県北方町
+      en: Kitagata, Gifu
+    '21501':
+      ja: 岐阜県坂祝町
+      en: Sakahogi, Gifu
+    '21502':
+      ja: 岐阜県富加町
+      en: Tomika, Gifu
+    '21503':
+      ja: 岐阜県川辺町
+      en: Kawabe, Gifu
+    '21504':
+      ja: 岐阜県七宗町
+      en: Hichiso, Gifu
+    '21505':
+      ja: 岐阜県八百津町
+      en: Yaotsu, Gifu
+    '21506':
+      ja: 岐阜県白川町
+      en: Shirakawa, Gifu
+    '21507':
+      ja: 岐阜県東白川村
+      en: Higashishirakawa, Gifu
+    '21521':
+      ja: 岐阜県御嵩町
+      en: Mitake, Gifu
+    '21604':
+      ja: 岐阜県白川村
+      en: Shirakawa, Gifu
+    '21999':
+      ja: 岐阜県帰属未定地
+      en: Unassigned territory, Gifu
+    '22100':
+      ja: 静岡県静岡市
+      en: Shizuoka, Shizuoka
+    '22101':
+      ja: 静岡県静岡市葵区
+      en: Aoi Ward, Shizuoka
+    '22102':
+      ja: 静岡県静岡市駿河区
+      en: Suruga Ward, Shizuoka
+    '22103':
+      ja: 静岡県静岡市清水区
+      en: Shimizu Ward, Shizuoka
+    '22130':
+      ja: 静岡県浜松市
+      en: Hamamatsu, Shizuoka
+    '22131':
+      ja: 静岡県浜松市中区
+      en: Naka Ward, Hamamatsu
+    '22132':
+      ja: 静岡県浜松市東区
+      en: Higashi Ward, Hamamatsu
+    '22133':
+      ja: 静岡県浜松市西区
+      en: Nishi Ward, Hamamatsu
+    '22134':
+      ja: 静岡県浜松市南区
+      en: Minami Ward, Hamamatsu
+    '22135':
+      ja: 静岡県浜松市北区
+      en: Kita Ward, Hamamatsu
+    '22136':
+      ja: 静岡県浜松市浜北区
+      en: Hamakita Ward, Hamamatsu
+    '22137':
+      ja: 静岡県浜松市天竜区
+      en: Tenryu Ward, Hamamatsu
+    '22138':
+      ja: 静岡県浜松市中央区
+      en: Chuo Ward, Hamamatsu
+    '22139':
+      ja: 静岡県浜松市浜名区
+      en: Hamana Ward, Hamamatsu
+    '22203':
+      ja: 静岡県沼津市
+      en: Numazu, Shizuoka
+    '22205':
+      ja: 静岡県熱海市
+      en: Atami, Shizuoka
+    '22206':
+      ja: 静岡県三島市
+      en: Mishima, Shizuoka
+    '22207':
+      ja: 静岡県富士宮市
+      en: Fujinomiya, Shizuoka
+    '22208':
+      ja: 静岡県伊東市
+      en: Ito, Shizuoka
+    '22209':
+      ja: 静岡県島田市
+      en: Shimada, Shizuoka
+    '22210':
+      ja: 静岡県富士市
+      en: Fuji, Shizuoka
+    '22211':
+      ja: 静岡県磐田市
+      en: Iwata, Shizuoka
+    '22212':
+      ja: 静岡県焼津市
+      en: Yaizu, Shizuoka
+    '22213':
+      ja: 静岡県掛川市
+      en: Kakegawa, Shizuoka
+    '22214':
+      ja: 静岡県藤枝市
+      en: Fujieda, Shizuoka
+    '22215':
+      ja: 静岡県御殿場市
+      en: Gotemba, Shizuoka
+    '22216':
+      ja: 静岡県袋井市
+      en: Fukuroi, Shizuoka
+    '22219':
+      ja: 静岡県下田市
+      en: Shimoda, Shizuoka
+    '22220':
+      ja: 静岡県裾野市
+      en: Susono, Shizuoka
+    '22221':
+      ja: 静岡県湖西市
+      en: Kosai, Shizuoka
+    '22222':
+      ja: 静岡県伊豆市
+      en: Izu, Shizuoka
+    '22223':
+      ja: 静岡県御前崎市
+      en: Omaezaki, Shizuoka
+    '22224':
+      ja: 静岡県菊川市
+      en: Kikugawa, Shizuoka
+    '22225':
+      ja: 静岡県伊豆の国市
+      en: Izunokuni, Shizuoka
+    '22226':
+      ja: 静岡県牧之原市
+      en: Makinohara, Shizuoka
+    '22301':
+      ja: 静岡県東伊豆町
+      en: Higashiizu, Shizuoka
+    '22302':
+      ja: 静岡県河津町
+      en: Kawazu, Shizuoka
+    '22304':
+      ja: 静岡県南伊豆町
+      en: Minamiizu, Shizuoka
+    '22305':
+      ja: 静岡県松崎町
+      en: Matsuzaki, Shizuoka
+    '22306':
+      ja: 静岡県西伊豆町
+      en: Nishiizu, Shizuoka
+    '22325':
+      ja: 静岡県函南町
+      en: Kannami, Shizuoka
+    '22341':
+      ja: 静岡県清水町
+      en: Shimizu, Shizuoka
+    '22342':
+      ja: 静岡県長泉町
+      en: Nagaizumi, Shizuoka
+    '22344':
+      ja: 静岡県小山町
+      en: Oyama, Shizuoka
+    '22424':
+      ja: 静岡県吉田町
+      en: Yoshida, Shizuoka
+    '22429':
+      ja: 静岡県川根本町
+      en: Kawanehon, Shizuoka
+    '22461':
+      ja: 静岡県森町
+      en: Mori, Shizuoka
+    '22999':
+      ja: 静岡県帰属未定地
+      en: Unassigned territory, Shizuoka
+    '23100':
+      ja: 愛知県名古屋市
+      en: Nagoya, Aichi
+    '23101':
+      ja: 愛知県名古屋市千種区
+      en: Chikusa Ward, Nagoya
+    '23102':
+      ja: 愛知県名古屋市東区
+      en: Higashi Ward, Nagoya
+    '23103':
+      ja: 愛知県名古屋市北区
+      en: Kita Ward, Nagoya
+    '23104':
+      ja: 愛知県名古屋市西区
+      en: Nishi Ward, Nagoya
+    '23105':
+      ja: 愛知県名古屋市中村区
+      en: Nakamura Ward, Nagoya
+    '23106':
+      ja: 愛知県名古屋市中区
+      en: Naka Ward, Nagoya
+    '23107':
+      ja: 愛知県名古屋市昭和区
+      en: Showa Ward, Nagoya
+    '23108':
+      ja: 愛知県名古屋市瑞穂区
+      en: Mizuho Ward, Nagoya
+    '23109':
+      ja: 愛知県名古屋市熱田区
+      en: Atsuta Ward, Nagoya
+    '23110':
+      ja: 愛知県名古屋市中川区
+      en: Nakagawa Ward, Nagoya
+    '23111':
+      ja: 愛知県名古屋市港区
+      en: Minato Ward, Nagoya
+    '23112':
+      ja: 愛知県名古屋市南区
+      en: Minami Ward, Nagoya
+    '23113':
+      ja: 愛知県名古屋市守山区
+      en: Moriyama Ward, Nagoya
+    '23114':
+      ja: 愛知県名古屋市緑区
+      en: Midori Ward, Nagoya
+    '23115':
+      ja: 愛知県名古屋市名東区
+      en: Meito Ward, Nagoya
+    '23116':
+      ja: 愛知県名古屋市天白区
+      en: Tempaku Ward, Nagoya
+    '23201':
+      ja: 愛知県豊橋市
+      en: Toyohashi, Aichi
+    '23202':
+      ja: 愛知県岡崎市
+      en: Okazaki, Aichi
+    '23203':
+      ja: 愛知県一宮市
+      en: Ichinomiya, Aichi
+    '23204':
+      ja: 愛知県瀬戸市
+      en: Seto, Aichi
+    '23205':
+      ja: 愛知県半田市
+      en: Handa, Aichi
+    '23206':
+      ja: 愛知県春日井市
+      en: Kasugai, Aichi
+    '23207':
+      ja: 愛知県豊川市
+      en: Toyokawa, Aichi
+    '23208':
+      ja: 愛知県津島市
+      en: Tsushima, Aichi
+    '23209':
+      ja: 愛知県碧南市
+      en: Hekinan, Aichi
+    '23210':
+      ja: 愛知県刈谷市
+      en: Kariya, Aichi
+    '23211':
+      ja: 愛知県豊田市
+      en: Toyota, Aichi
+    '23212':
+      ja: 愛知県安城市
+      en: Anjo, Aichi
+    '23213':
+      ja: 愛知県西尾市
+      en: Nishio, Aichi
+    '23214':
+      ja: 愛知県蒲郡市
+      en: Gamagori, Aichi
+    '23215':
+      ja: 愛知県犬山市
+      en: Inuyama, Aichi
+    '23216':
+      ja: 愛知県常滑市
+      en: Tokoname, Aichi
+    '23217':
+      ja: 愛知県江南市
+      en: Konan, Aichi
+    '23219':
+      ja: 愛知県小牧市
+      en: Komaki, Aichi
+    '23220':
+      ja: 愛知県稲沢市
+      en: Inazawa, Aichi
+    '23221':
+      ja: 愛知県新城市
+      en: Shinshiro, Aichi
+    '23222':
+      ja: 愛知県東海市
+      en: Tokai, Aichi
+    '23223':
+      ja: 愛知県大府市
+      en: Obu, Aichi
+    '23224':
+      ja: 愛知県知多市
+      en: Chita, Aichi
+    '23225':
+      ja: 愛知県知立市
+      en: Chiryu, Aichi
+    '23226':
+      ja: 愛知県尾張旭市
+      en: Owariasahi, Aichi
+    '23227':
+      ja: 愛知県高浜市
+      en: Takahama, Aichi
+    '23228':
+      ja: 愛知県岩倉市
+      en: Iwakura, Aichi
+    '23229':
+      ja: 愛知県豊明市
+      en: Toyoake, Aichi
+    '23230':
+      ja: 愛知県日進市
+      en: Nisshin, Aichi
+    '23231':
+      ja: 愛知県田原市
+      en: Tahara, Aichi
+    '23232':
+      ja: 愛知県愛西市
+      en: Aisai, Aichi
+    '23233':
+      ja: 愛知県清須市
+      en: Kiyosu, Aichi
+    '23234':
+      ja: 愛知県北名古屋市
+      en: Kitanagoya, Aichi
+    '23235':
+      ja: 愛知県弥富市
+      en: Yatomi, Aichi
+    '23236':
+      ja: 愛知県みよし市
+      en: Miyoshi, Aichi
+    '23237':
+      ja: 愛知県あま市
+      en: Ama, Aichi
+    '23238':
+      ja: 愛知県長久手市
+      en: Nagakute, Aichi
+    '23302':
+      ja: 愛知県東郷町
+      en: Togo, Aichi
+    '23342':
+      ja: 愛知県豊山町
+      en: Toyoyama, Aichi
+    '23361':
+      ja: 愛知県大口町
+      en: Oguchi, Aichi
+    '23362':
+      ja: 愛知県扶桑町
+      en: Fuso, Aichi
+    '23424':
+      ja: 愛知県大治町
+      en: Oharu, Aichi
+    '23425':
+      ja: 愛知県蟹江町
+      en: Kanie, Aichi
+    '23427':
+      ja: 愛知県飛島村
+      en: Tobishima, Aichi
+    '23441':
+      ja: 愛知県阿久比町
+      en: Agui, Aichi
+    '23442':
+      ja: 愛知県東浦町
+      en: Higashiura, Aichi
+    '23445':
+      ja: 愛知県南知多町
+      en: Minamichita, Aichi
+    '23446':
+      ja: 愛知県美浜町
+      en: Mihama, Aichi
+    '23447':
+      ja: 愛知県武豊町
+      en: Taketoyo, Aichi
+    '23501':
+      ja: 愛知県幸田町
+      en: Kota, Aichi
+    '23561':
+      ja: 愛知県設楽町
+      en: Shitara, Aichi
+    '23562':
+      ja: 愛知県東栄町
+      en: Toei, Aichi
+    '23563':
+      ja: 愛知県豊根村
+      en: Toyone, Aichi
+    '23999':
+      ja: 愛知県帰属未定地
+      en: Unassigned territory, Aichi
+    '24201':
+      ja: 三重県津市
+      en: Tsu, Mie
+    '24202':
+      ja: 三重県四日市市
+      en: Yokkaichi, Mie
+    '24203':
+      ja: 三重県伊勢市
+      en: Ise, Mie
+    '24204':
+      ja: 三重県松阪市
+      en: Matsusaka, Mie
+    '24205':
+      ja: 三重県桑名市
+      en: Kuwana, Mie
+    '24207':
+      ja: 三重県鈴鹿市
+      en: Suzuka, Mie
+    '24208':
+      ja: 三重県名張市
+      en: Nabari, Mie
+    '24209':
+      ja: 三重県尾鷲市
+      en: Owase, Mie
+    '24210':
+      ja: 三重県亀山市
+      en: Kameyama, Mie
+    '24211':
+      ja: 三重県鳥羽市
+      en: Toba, Mie
+    '24212':
+      ja: 三重県熊野市
+      en: Kumano, Mie
+    '24214':
+      ja: 三重県いなべ市
+      en: Inabe, Mie
+    '24215':
+      ja: 三重県志摩市
+      en: Shima, Mie
+    '24216':
+      ja: 三重県伊賀市
+      en: Iga, Mie
+    '24303':
+      ja: 三重県木曽岬町
+      en: Kisosaki, Mie
+    '24324':
+      ja: 三重県東員町
+      en: Toin, Mie
+    '24341':
+      ja: 三重県菰野町
+      en: Komono, Mie
+    '24343':
+      ja: 三重県朝日町
+      en: Asahi, Mie
+    '24344':
+      ja: 三重県川越町
+      en: Kawagoe, Mie
+    '24441':
+      ja: 三重県多気町
+      en: Taki, Mie
+    '24442':
+      ja: 三重県明和町
+      en: Meiwa, Mie
+    '24443':
+      ja: 三重県大台町
+      en: Odai, Mie
+    '24461':
+      ja: 三重県玉城町
+      en: Tamaki, Mie
+    '24470':
+      ja: 三重県度会町
+      en: Watarai, Mie
+    '24471':
+      ja: 三重県大紀町
+      en: Taiki, Mie
+    '24472':
+      ja: 三重県南伊勢町
+      en: Minamiise, Mie
+    '24543':
+      ja: 三重県紀北町
+      en: Kihoku, Mie
+    '24561':
+      ja: 三重県御浜町
+      en: Mihama, Mie
+    '24562':
+      ja: 三重県紀宝町
+      en: Kiho, Mie
+    '24999':
+      ja: 三重県帰属未定地
+      en: Unassigned territory, Mie
+    '25201':
+      ja: 滋賀県大津市
+      en: Otsu, Shiga
+    '25202':
+      ja: 滋賀県彦根市
+      en: Hikone, Shiga
+    '25203':
+      ja: 滋賀県長浜市
+      en: Nagahama, Shiga
+    '25204':
+      ja: 滋賀県近江八幡市
+      en: Omihachiman, Shiga
+    '25206':
+      ja: 滋賀県草津市
+      en: Kusatsu, Shiga
+    '25207':
+      ja: 滋賀県守山市
+      en: Moriyama, Shiga
+    '25208':
+      ja: 滋賀県栗東市
+      en: Ritto, Shiga
+    '25209':
+      ja: 滋賀県甲賀市
+      en: Koka, Shiga
+    '25210':
+      ja: 滋賀県野洲市
+      en: Yasu, Shiga
+    '25211':
+      ja: 滋賀県湖南市
+      en: Konan, Shiga
+    '25212':
+      ja: 滋賀県高島市
+      en: Takashima, Shiga
+    '25213':
+      ja: 滋賀県東近江市
+      en: Higashiomi, Shiga
+    '25214':
+      ja: 滋賀県米原市
+      en: Maibara, Shiga
+    '25383':
+      ja: 滋賀県日野町
+      en: Hino, Shiga
+    '25384':
+      ja: 滋賀県竜王町
+      en: Ryuo, Shiga
+    '25425':
+      ja: 滋賀県愛荘町
+      en: Aisho, Shiga
+    '25441':
+      ja: 滋賀県豊郷町
+      en: Toyosato, Shiga
+    '25442':
+      ja: 滋賀県甲良町
+      en: Kora, Shiga
+    '25443':
+      ja: 滋賀県多賀町
+      en: Taga, Shiga
+    '25999':
+      ja: 滋賀県帰属未定地
+      en: Unassigned territory, Shiga
+    '26100':
+      ja: 京都府京都市
+      en: Kyoto, Kyoto
+    '26101':
+      ja: 京都府京都市北区
+      en: Kita Ward, Kyoto
+    '26102':
+      ja: 京都府京都市上京区
+      en: Kamigyo Ward, Kyoto
+    '26103':
+      ja: 京都府京都市左京区
+      en: Sakyo Ward, Kyoto
+    '26104':
+      ja: 京都府京都市中京区
+      en: Nakagyo Ward, Kyoto
+    '26105':
+      ja: 京都府京都市東山区
+      en: Higashiyama Ward, Kyoto
+    '26106':
+      ja: 京都府京都市下京区
+      en: Shimogyo Ward, Kyoto
+    '26107':
+      ja: 京都府京都市南区
+      en: Minami Ward, Kyoto
+    '26108':
+      ja: 京都府京都市右京区
+      en: Ukyo Ward, Kyoto
+    '26109':
+      ja: 京都府京都市伏見区
+      en: Fushimi Ward, Kyoto
+    '26110':
+      ja: 京都府京都市山科区
+      en: Yamashina Ward, Kyoto
+    '26111':
+      ja: 京都府京都市西京区
+      en: Nishikyo Ward, Kyoto
+    '26201':
+      ja: 京都府福知山市
+      en: Fukuchiyama, Kyoto
+    '26202':
+      ja: 京都府舞鶴市
+      en: Maizuru, Kyoto
+    '26203':
+      ja: 京都府綾部市
+      en: Ayabe, Kyoto
+    '26204':
+      ja: 京都府宇治市
+      en: Uji, Kyoto
+    '26205':
+      ja: 京都府宮津市
+      en: Miyazu, Kyoto
+    '26206':
+      ja: 京都府亀岡市
+      en: Kameoka, Kyoto
+    '26207':
+      ja: 京都府城陽市
+      en: Joyo, Kyoto
+    '26208':
+      ja: 京都府向日市
+      en: Muko, Kyoto
+    '26209':
+      ja: 京都府長岡京市
+      en: Nagaokakyo, Kyoto
+    '26210':
+      ja: 京都府八幡市
+      en: Yawata, Kyoto
+    '26211':
+      ja: 京都府京田辺市
+      en: Kyotanabe, Kyoto
+    '26212':
+      ja: 京都府京丹後市
+      en: Kyotango, Kyoto
+    '26213':
+      ja: 京都府南丹市
+      en: Nantan, Kyoto
+    '26214':
+      ja: 京都府木津川市
+      en: Kizugawa, Kyoto
+    '26303':
+      ja: 京都府大山崎町
+      en: Oyamazaki, Kyoto
+    '26322':
+      ja: 京都府久御山町
+      en: Kumiyama, Kyoto
+    '26343':
+      ja: 京都府井手町
+      en: Ide, Kyoto
+    '26344':
+      ja: 京都府宇治田原町
+      en: Ujitawara, Kyoto
+    '26364':
+      ja: 京都府笠置町
+      en: Kasagi, Kyoto
+    '26365':
+      ja: 京都府和束町
+      en: Wazuka, Kyoto
+    '26366':
+      ja: 京都府精華町
+      en: Seika, Kyoto
+    '26367':
+      ja: 京都府南山城村
+      en: Minamiyamashiro, Kyoto
+    '26407':
+      ja: 京都府京丹波町
+      en: Kyotamba, Kyoto
+    '26463':
+      ja: 京都府伊根町
+      en: Ine, Kyoto
+    '26465':
+      ja: 京都府与謝野町
+      en: Yosano, Kyoto
+    '26999':
+      ja: 京都府帰属未定地
+      en: Unassigned territory, Kyoto
+    '27100':
+      ja: 大阪府大阪市
+      en: Osaka, Osaka
+    '27102':
+      ja: 大阪府大阪市都島区
+      en: Miyakojima Ward, Osaka
+    '27103':
+      ja: 大阪府大阪市福島区
+      en: Fukushima Ward, Osaka
+    '27104':
+      ja: 大阪府大阪市此花区
+      en: Konohana Ward, Osaka
+    '27106':
+      ja: 大阪府大阪市西区
+      en: Nishi Ward, Osaka
+    '27107':
+      ja: 大阪府大阪市港区
+      en: Minato Ward, Osaka
+    '27108':
+      ja: 大阪府大阪市大正区
+      en: Taisho Ward, Osaka
+    '27109':
+      ja: 大阪府大阪市天王寺区
+      en: Tennoji Ward, Osaka
+    '27111':
+      ja: 大阪府大阪市浪速区
+      en: Naniwa Ward, Osaka
+    '27113':
+      ja: 大阪府大阪市西淀川区
+      en: Nishiyodogawa Ward, Osaka
+    '27114':
+      ja: 大阪府大阪市東淀川区
+      en: Higashiyodogawa Ward, Osaka
+    '27115':
+      ja: 大阪府大阪市東成区
+      en: Higashinari Ward, Osaka
+    '27116':
+      ja: 大阪府大阪市生野区
+      en: Ikuno Ward, Osaka
+    '27117':
+      ja: 大阪府大阪市旭区
+      en: Asahi Ward, Osaka
+    '27118':
+      ja: 大阪府大阪市城東区
+      en: Joto Ward, Osaka
+    '27119':
+      ja: 大阪府大阪市阿倍野区
+      en: Abeno Ward, Osaka
+    '27120':
+      ja: 大阪府大阪市住吉区
+      en: Sumiyoshi Ward, Osaka
+    '27121':
+      ja: 大阪府大阪市東住吉区
+      en: Higashisumiyoshi Ward, Osaka
+    '27122':
+      ja: 大阪府大阪市西成区
+      en: Nishinari Ward, Osaka
+    '27123':
+      ja: 大阪府大阪市淀川区
+      en: Yodogawa Ward, Osaka
+    '27124':
+      ja: 大阪府大阪市鶴見区
+      en: Tsurumi Ward, Osaka
+    '27125':
+      ja: 大阪府大阪市住之江区
+      en: Suminoe Ward, Osaka
+    '27126':
+      ja: 大阪府大阪市平野区
+      en: Hirano Ward, Osaka
+    '27127':
+      ja: 大阪府大阪市北区
+      en: Kita Ward, Osaka
+    '27128':
+      ja: 大阪府大阪市中央区
+      en: Chuo Ward, Osaka
+    '27140':
+      ja: 大阪府堺市
+      en: Sakai, Osaka
+    '27141':
+      ja: 大阪府堺市堺区
+      en: Sakai Ward, Sakai
+    '27142':
+      ja: 大阪府堺市中区
+      en: Naka Ward, Sakai
+    '27143':
+      ja: 大阪府堺市東区
+      en: Higashi Ward, Sakai
+    '27144':
+      ja: 大阪府堺市西区
+      en: Nishi Ward, Sakai
+    '27145':
+      ja: 大阪府堺市南区
+      en: Minami Ward, Sakai
+    '27146':
+      ja: 大阪府堺市北区
+      en: Kita Ward, Sakai
+    '27147':
+      ja: 大阪府堺市美原区
+      en: Mihara Ward, Sakai
+    '27202':
+      ja: 大阪府岸和田市
+      en: Kishiwada, Osaka
+    '27203':
+      ja: 大阪府豊中市
+      en: Toyonaka, Osaka
+    '27204':
+      ja: 大阪府池田市
+      en: Ikeda, Osaka
+    '27205':
+      ja: 大阪府吹田市
+      en: Suita, Osaka
+    '27206':
+      ja: 大阪府泉大津市
+      en: Izumiotsu, Osaka
+    '27207':
+      ja: 大阪府高槻市
+      en: Takatsuki, Osaka
+    '27208':
+      ja: 大阪府貝塚市
+      en: Kaizuka, Osaka
+    '27209':
+      ja: 大阪府守口市
+      en: Moriguchi, Osaka
+    '27210':
+      ja: 大阪府枚方市
+      en: Hirakata, Osaka
+    '27211':
+      ja: 大阪府茨木市
+      en: Ibaraki, Osaka
+    '27212':
+      ja: 大阪府八尾市
+      en: Yao, Osaka
+    '27213':
+      ja: 大阪府泉佐野市
+      en: Izumisano, Osaka
+    '27214':
+      ja: 大阪府富田林市
+      en: Tondabayashi, Osaka
+    '27215':
+      ja: 大阪府寝屋川市
+      en: Neyagawa, Osaka
+    '27216':
+      ja: 大阪府河内長野市
+      en: Kawachinagano, Osaka
+    '27217':
+      ja: 大阪府松原市
+      en: Matsubara, Osaka
+    '27218':
+      ja: 大阪府大東市
+      en: Daito, Osaka
+    '27219':
+      ja: 大阪府和泉市
+      en: Izumi, Osaka
+    '27220':
+      ja: 大阪府箕面市
+      en: Mino, Osaka
+    '27221':
+      ja: 大阪府柏原市
+      en: Kashiwara, Osaka
+    '27222':
+      ja: 大阪府羽曳野市
+      en: Habikino, Osaka
+    '27223':
+      ja: 大阪府門真市
+      en: Kadoma, Osaka
+    '27224':
+      ja: 大阪府摂津市
+      en: Settsu, Osaka
+    '27225':
+      ja: 大阪府高石市
+      en: Takaishi, Osaka
+    '27226':
+      ja: 大阪府藤井寺市
+      en: Fujiidera, Osaka
+    '27227':
+      ja: 大阪府東大阪市
+      en: Higashiosaka, Osaka
+    '27228':
+      ja: 大阪府泉南市
+      en: Sennan, Osaka
+    '27229':
+      ja: 大阪府四條畷市
+      en: Shijonawate, Osaka
+    '27230':
+      ja: 大阪府交野市
+      en: Katano, Osaka
+    '27231':
+      ja: 大阪府大阪狭山市
+      en: Osakasayama, Osaka
+    '27232':
+      ja: 大阪府阪南市
+      en: Hannan, Osaka
+    '27301':
+      ja: 大阪府島本町
+      en: Shimamoto, Osaka
+    '27321':
+      ja: 大阪府豊能町
+      en: Toyono, Osaka
+    '27322':
+      ja: 大阪府能勢町
+      en: Nose, Osaka
+    '27341':
+      ja: 大阪府忠岡町
+      en: Tadaoka, Osaka
+    '27361':
+      ja: 大阪府熊取町
+      en: Kumatori, Osaka
+    '27362':
+      ja: 大阪府田尻町
+      en: Tajiri, Osaka
+    '27366':
+      ja: 大阪府岬町
+      en: Misaki, Osaka
+    '27381':
+      ja: 大阪府太子町
+      en: Taishi, Osaka
+    '27382':
+      ja: 大阪府河南町
+      en: Kanan, Osaka
+    '27383':
+      ja: 大阪府千早赤阪村
+      en: Chihayaakasaka, Osaka
+    '27999':
+      ja: 大阪府帰属未定地
+      en: Unassigned territory, Osaka
+    '28100':
+      ja: 兵庫県神戸市
+      en: Kobe, Hyogo
+    '28101':
+      ja: 兵庫県神戸市東灘区
+      en: Higashinada Ward, Kobe
+    '28102':
+      ja: 兵庫県神戸市灘区
+      en: Nada Ward, Kobe
+    '28105':
+      ja: 兵庫県神戸市兵庫区
+      en: Hyogo Ward, Kobe
+    '28106':
+      ja: 兵庫県神戸市長田区
+      en: Nagata Ward, Kobe
+    '28107':
+      ja: 兵庫県神戸市須磨区
+      en: Suma Ward, Kobe
+    '28108':
+      ja: 兵庫県神戸市垂水区
+      en: Tarumi Ward, Kobe
+    '28109':
+      ja: 兵庫県神戸市北区
+      en: Kita Ward, Kobe
+    '28110':
+      ja: 兵庫県神戸市中央区
+      en: Chuo Ward, Kobe
+    '28111':
+      ja: 兵庫県神戸市西区
+      en: Nishi Ward, Kobe
+    '28201':
+      ja: 兵庫県姫路市
+      en: Himeji, Hyogo
+    '28202':
+      ja: 兵庫県尼崎市
+      en: Amagasaki, Hyogo
+    '28203':
+      ja: 兵庫県明石市
+      en: Akashi, Hyogo
+    '28204':
+      ja: 兵庫県西宮市
+      en: Nishinomiya, Hyogo
+    '28205':
+      ja: 兵庫県洲本市
+      en: Sumoto, Hyogo
+    '28206':
+      ja: 兵庫県芦屋市
+      en: Ashiya, Hyogo
+    '28207':
+      ja: 兵庫県伊丹市
+      en: Itami, Hyogo
+    '28208':
+      ja: 兵庫県相生市
+      en: Aioi, Hyogo
+    '28209':
+      ja: 兵庫県豊岡市
+      en: Toyoka, Hyogo
+    '28210':
+      ja: 兵庫県加古川市
+      en: Kakogawa, Hyogo
+    '28212':
+      ja: 兵庫県赤穂市
+      en: Ako, Hyogo
+    '28213':
+      ja: 兵庫県西脇市
+      en: Nishiwaki, Hyogo
+    '28214':
+      ja: 兵庫県宝塚市
+      en: Takarazuka, Hyogo
+    '28215':
+      ja: 兵庫県三木市
+      en: Miki, Hyogo
+    '28216':
+      ja: 兵庫県高砂市
+      en: Takasago, Hyogo
+    '28217':
+      ja: 兵庫県川西市
+      en: Kawanishi, Hyogo
+    '28218':
+      ja: 兵庫県小野市
+      en: Ono, Hyogo
+    '28219':
+      ja: 兵庫県三田市
+      en: Sanda, Hyogo
+    '28220':
+      ja: 兵庫県加西市
+      en: Kasai, Hyogo
+    '28221':
+      ja: 兵庫県丹波篠山市
+      en: Tambasasayama, Hyogo
+    '28222':
+      ja: 兵庫県養父市
+      en: Yabu, Hyogo
+    '28223':
+      ja: 兵庫県丹波市
+      en: Tamba, Hyogo
+    '28224':
+      ja: 兵庫県南あわじ市
+      en: Minamiawaji, Hyogo
+    '28225':
+      ja: 兵庫県朝来市
+      en: Asago, Hyogo
+    '28226':
+      ja: 兵庫県淡路市
+      en: Awaji, Hyogo
+    '28227':
+      ja: 兵庫県宍粟市
+      en: Shiso, Hyogo
+    '28228':
+      ja: 兵庫県加東市
+      en: Kato, Hyogo
+    '28229':
+      ja: 兵庫県たつの市
+      en: Tatsuno, Hyogo
+    '28301':
+      ja: 兵庫県猪名川町
+      en: Inagawa, Hyogo
+    '28365':
+      ja: 兵庫県多可町
+      en: Taka, Hyogo
+    '28381':
+      ja: 兵庫県稲美町
+      en: Inami, Hyogo
+    '28382':
+      ja: 兵庫県播磨町
+      en: Harima, Hyogo
+    '28442':
+      ja: 兵庫県市川町
+      en: Ichikawa, Hyogo
+    '28443':
+      ja: 兵庫県福崎町
+      en: Fukusaki, Hyogo
+    '28446':
+      ja: 兵庫県神河町
+      en: Kamikawa, Hyogo
+    '28464':
+      ja: 兵庫県太子町
+      en: Taishi, Hyogo
+    '28481':
+      ja: 兵庫県上郡町
+      en: Kamigori, Hyogo
+    '28501':
+      ja: 兵庫県佐用町
+      en: Sayo, Hyogo
+    '28585':
+      ja: 兵庫県香美町
+      en: Kami, Hyogo
+    '28586':
+      ja: 兵庫県新温泉町
+      en: Shinonsen, Hyogo
+    '28999':
+      ja: 兵庫県帰属未定地
+      en: Unassigned territory, Hyogo
+    '29201':
+      ja: 奈良県奈良市
+      en: Nara, Nara
+    '29202':
+      ja: 奈良県大和高田市
+      en: Yamatotakada, Nara
+    '29203':
+      ja: 奈良県大和郡山市
+      en: Yamatokoriyama, Nara
+    '29204':
+      ja: 奈良県天理市
+      en: Tenri, Nara
+    '29205':
+      ja: 奈良県橿原市
+      en: Kashihara, Nara
+    '29206':
+      ja: 奈良県桜井市
+      en: Sakurai, Nara
+    '29207':
+      ja: 奈良県五條市
+      en: Gojo, Nara
+    '29208':
+      ja: 奈良県御所市
+      en: Gose, Nara
+    '29209':
+      ja: 奈良県生駒市
+      en: Ikoma, Nara
+    '29210':
+      ja: 奈良県香芝市
+      en: Kashiba, Nara
+    '29211':
+      ja: 奈良県葛城市
+      en: Katsuragi, Nara
+    '29212':
+      ja: 奈良県宇陀市
+      en: Uda, Nara
+    '29322':
+      ja: 奈良県山添村
+      en: Yamazoe, Nara
+    '29342':
+      ja: 奈良県平群町
+      en: Heguri, Nara
+    '29343':
+      ja: 奈良県三郷町
+      en: Sango, Nara
+    '29344':
+      ja: 奈良県斑鳩町
+      en: Ikaruga, Nara
+    '29345':
+      ja: 奈良県安堵町
+      en: Ando, Nara
+    '29361':
+      ja: 奈良県川西町
+      en: Kawanishi, Nara
+    '29362':
+      ja: 奈良県三宅町
+      en: Miyake, Nara
+    '29363':
+      ja: 奈良県田原本町
+      en: Tawaramoto, Nara
+    '29385':
+      ja: 奈良県曽爾村
+      en: Soni, Nara
+    '29386':
+      ja: 奈良県御杖村
+      en: Mitsue, Nara
+    '29401':
+      ja: 奈良県高取町
+      en: Takatori, Nara
+    '29402':
+      ja: 奈良県明日香村
+      en: Asuka, Nara
+    '29424':
+      ja: 奈良県上牧町
+      en: Kammaki, Nara
+    '29425':
+      ja: 奈良県王寺町
+      en: Oji, Nara
+    '29426':
+      ja: 奈良県広陵町
+      en: Koryo, Nara
+    '29427':
+      ja: 奈良県河合町
+      en: Kawai, Nara
+    '29441':
+      ja: 奈良県吉野町
+      en: Yoshino, Nara
+    '29442':
+      ja: 奈良県大淀町
+      en: Oyodo, Nara
+    '29443':
+      ja: 奈良県下市町
+      en: Shimoichi, Nara
+    '29444':
+      ja: 奈良県黒滝村
+      en: Kurotaki, Nara
+    '29446':
+      ja: 奈良県天川村
+      en: Tenkawa, Nara
+    '29447':
+      ja: 奈良県野迫川村
+      en: Nosegawa, Nara
+    '29449':
+      ja: 奈良県十津川村
+      en: Totsukawa, Nara
+    '29450':
+      ja: 奈良県下北山村
+      en: Shimokitayama, Nara
+    '29451':
+      ja: 奈良県上北山村
+      en: Kamikitayama, Nara
+    '29452':
+      ja: 奈良県川上村
+      en: Kawakami, Nara
+    '29453':
+      ja: 奈良県東吉野村
+      en: Higashiyoshino, Nara
+    '29999':
+      ja: 奈良県帰属未定地
+      en: Unassigned territory, Nara
+    '30201':
+      ja: 和歌山県和歌山市
+      en: Wakayama, Wakayama
+    '30202':
+      ja: 和歌山県海南市
+      en: Kainan, Wakayama
+    '30203':
+      ja: 和歌山県橋本市
+      en: Hashimoto, Wakayama
+    '30204':
+      ja: 和歌山県有田市
+      en: Arida, Wakayama
+    '30205':
+      ja: 和歌山県御坊市
+      en: Gobo, Wakayama
+    '30206':
+      ja: 和歌山県田辺市
+      en: Tanabe, Wakayama
+    '30207':
+      ja: 和歌山県新宮市
+      en: Shingu, Wakayama
+    '30208':
+      ja: 和歌山県紀の川市
+      en: Kinokawa, Wakayama
+    '30209':
+      ja: 和歌山県岩出市
+      en: Iwade, Wakayama
+    '30304':
+      ja: 和歌山県紀美野町
+      en: Kimino, Wakayama
+    '30341':
+      ja: 和歌山県かつらぎ町
+      en: Katsuragi, Wakayama
+    '30343':
+      ja: 和歌山県九度山町
+      en: Kudoyama, Wakayama
+    '30344':
+      ja: 和歌山県高野町
+      en: Koya, Wakayama
+    '30361':
+      ja: 和歌山県湯浅町
+      en: Yuasa, Wakayama
+    '30362':
+      ja: 和歌山県広川町
+      en: Hirogawa, Wakayama
+    '30366':
+      ja: 和歌山県有田川町
+      en: Aridagawa, Wakayama
+    '30381':
+      ja: 和歌山県美浜町
+      en: Mihama, Wakayama
+    '30382':
+      ja: 和歌山県日高町
+      en: Hidaka, Wakayama
+    '30383':
+      ja: 和歌山県由良町
+      en: Yura, Wakayama
+    '30390':
+      ja: 和歌山県印南町
+      en: Inami, Wakayama
+    '30391':
+      ja: 和歌山県みなべ町
+      en: Minabe, Wakayama
+    '30392':
+      ja: 和歌山県日高川町
+      en: Hidakagawa, Wakayama
+    '30401':
+      ja: 和歌山県白浜町
+      en: Shirahama, Wakayama
+    '30404':
+      ja: 和歌山県上富田町
+      en: Kamitonda, Wakayama
+    '30406':
+      ja: 和歌山県すさみ町
+      en: Susami, Wakayama
+    '30421':
+      ja: 和歌山県那智勝浦町
+      en: Nachikatsura, Wakayama
+    '30422':
+      ja: 和歌山県太地町
+      en: Taiji, Wakayama
+    '30424':
+      ja: 和歌山県古座川町
+      en: Kozagawa, Wakayama
+    '30427':
+      ja: 和歌山県北山村
+      en: Kitayama, Wakayama
+    '30428':
+      ja: 和歌山県串本町
+      en: Kushimoto, Wakayama
+    '30999':
+      ja: 和歌山県帰属未定地
+      en: Unassigned territory, Wakayama
+    '31201':
+      ja: 鳥取県鳥取市
+      en: Tottori, Tottori
+    '31202':
+      ja: 鳥取県米子市
+      en: Yonago, Tottori
+    '31203':
+      ja: 鳥取県倉吉市
+      en: Kurayoshi, Tottori
+    '31204':
+      ja: 鳥取県境港市
+      en: Sakaiminato, Tottori
+    '31302':
+      ja: 鳥取県岩美町
+      en: Iwami, Tottori
+    '31325':
+      ja: 鳥取県若桜町
+      en: Wakasa, Tottori
+    '31328':
+      ja: 鳥取県智頭町
+      en: Chizu, Tottori
+    '31329':
+      ja: 鳥取県八頭町
+      en: Yazu, Tottori
+    '31364':
+      ja: 鳥取県三朝町
+      en: Misasa, Tottori
+    '31370':
+      ja: 鳥取県湯梨浜町
+      en: Yurihama, Tottori
+    '31371':
+      ja: 鳥取県琴浦町
+      en: Kotora, Tottori
+    '31372':
+      ja: 鳥取県北栄町
+      en: Hokuei, Tottori
+    '31384':
+      ja: 鳥取県日吉津村
+      en: Hiezu, Tottori
+    '31386':
+      ja: 鳥取県大山町
+      en: Daisen, Tottori
+    '31389':
+      ja: 鳥取県南部町
+      en: Nambu, Tottori
+    '31390':
+      ja: 鳥取県伯耆町
+      en: Hoki, Tottori
+    '31401':
+      ja: 鳥取県日南町
+      en: Nichinan, Tottori
+    '31402':
+      ja: 鳥取県日野町
+      en: Hino, Tottori
+    '31403':
+      ja: 鳥取県江府町
+      en: Kofu, Tottori
+    '31999':
+      ja: 鳥取県帰属未定地
+      en: Unassigned territory, Tottori
+    '32201':
+      ja: 島根県松江市
+      en: Matsue, Shimane
+    '32202':
+      ja: 島根県浜田市
+      en: Hamada, Shimane
+    '32203':
+      ja: 島根県出雲市
+      en: Izumo, Shimane
+    '32204':
+      ja: 島根県益田市
+      en: Masuda, Shimane
+    '32205':
+      ja: 島根県大田市
+      en: Oda, Shimane
+    '32206':
+      ja: 島根県安来市
+      en: Yasugi, Shimane
+    '32207':
+      ja: 島根県江津市
+      en: Gotsu, Shimane
+    '32209':
+      ja: 島根県雲南市
+      en: Unnan, Shimane
+    '32343':
+      ja: 島根県奥出雲町
+      en: Okuizumo, Shimane
+    '32386':
+      ja: 島根県飯南町
+      en: Iinan, Shimane
+    '32441':
+      ja: 島根県川本町
+      en: Kawamoto, Shimane
+    '32448':
+      ja: 島根県美郷町
+      en: Misato, Shimane
+    '32449':
+      ja: 島根県邑南町
+      en: Onan, Shimane
+    '32501':
+      ja: 島根県津和野町
+      en: Tsuwano, Shimane
+    '32505':
+      ja: 島根県吉賀町
+      en: Yoshika, Shimane
+    '32525':
+      ja: 島根県海士町
+      en: Ama, Shimane
+    '32526':
+      ja: 島根県西ノ島町
+      en: Nishinoshima, Shimane
+    '32527':
+      ja: 島根県知夫村
+      en: Chibu, Shimane
+    '32528':
+      ja: 島根県隠岐の島町
+      en: Okinoshima, Shimane
+    '32999':
+      ja: 島根県帰属未定地
+      en: Unassigned territory, Shimane
+    '33100':
+      ja: 岡山県岡山市
+      en: Okayama, Okayama
+    '33101':
+      ja: 岡山県岡山市北区
+      en: Kita Ward, Okayama
+    '33102':
+      ja: 岡山県岡山市中区
+      en: Naka Ward, Okayama
+    '33103':
+      ja: 岡山県岡山市東区
+      en: Higashi Ward, Okayama
+    '33104':
+      ja: 岡山県岡山市南区
+      en: Minami Ward, Okayama
+    '33202':
+      ja: 岡山県倉敷市
+      en: Kurashiki, Okayama
+    '33203':
+      ja: 岡山県津山市
+      en: Tsuyama, Okayama
+    '33204':
+      ja: 岡山県玉野市
+      en: Tamano, Okayama
+    '33205':
+      ja: 岡山県笠岡市
+      en: Kasaoka, Okayama
+    '33207':
+      ja: 岡山県井原市
+      en: Ibara, Okayama
+    '33208':
+      ja: 岡山県総社市
+      en: Soja, Okayama
+    '33209':
+      ja: 岡山県高梁市
+      en: Takahashi, Okayama
+    '33210':
+      ja: 岡山県新見市
+      en: Niimi, Okayama
+    '33211':
+      ja: 岡山県備前市
+      en: Bizen, Okayama
+    '33212':
+      ja: 岡山県瀬戸内市
+      en: Setochi, Okayama
+    '33213':
+      ja: 岡山県赤磐市
+      en: Akaiwa, Okayama
+    '33214':
+      ja: 岡山県真庭市
+      en: Maniwa, Okayama
+    '33215':
+      ja: 岡山県美作市
+      en: Mimasaka, Okayama
+    '33216':
+      ja: 岡山県浅口市
+      en: Asakuchi, Okayama
+    '33346':
+      ja: 岡山県和気町
+      en: Wake, Okayama
+    '33423':
+      ja: 岡山県早島町
+      en: Hayashima, Okayama
+    '33445':
+      ja: 岡山県里庄町
+      en: Satosho, Okayama
+    '33461':
+      ja: 岡山県矢掛町
+      en: Yakage, Okayama
+    '33586':
+      ja: 岡山県新庄村
+      en: Shinjo, Okayama
+    '33606':
+      ja: 岡山県鏡野町
+      en: Kagamino, Okayama
+    '33622':
+      ja: 岡山県勝央町
+      en: Shoo, Okayama
+    '33623':
+      ja: 岡山県奈義町
+      en: Nagi, Okayama
+    '33643':
+      ja: 岡山県西粟倉村
+      en: Nishiawakura, Okayama
+    '33663':
+      ja: 岡山県久米南町
+      en: Kumenan, Okayama
+    '33666':
+      ja: 岡山県美咲町
+      en: Misaki, Okayama
+    '33681':
+      ja: 岡山県吉備中央町
+      en: Kibichuo, Okayama
+    '33999':
+      ja: 岡山県帰属未定地
+      en: Unassigned territory, Okayama
+    '34100':
+      ja: 広島県広島市
+      en: Hiroshima, Hiroshima
+    '34101':
+      ja: 広島県広島市中区
+      en: Naka Ward, Hiroshima
+    '34102':
+      ja: 広島県広島市東区
+      en: Higashi Ward, Hiroshima
+    '34103':
+      ja: 広島県広島市南区
+      en: Minami Ward, Hiroshima
+    '34104':
+      ja: 広島県広島市西区
+      en: Nishi Ward, Hiroshima
+    '34105':
+      ja: 広島県広島市安佐南区
+      en: Asaminami Ward, Hiroshima
+    '34106':
+      ja: 広島県広島市安佐北区
+      en: Asakita Ward, Hiroshima
+    '34107':
+      ja: 広島県広島市安芸区
+      en: Aki Ward, Hiroshima
+    '34108':
+      ja: 広島県広島市佐伯区
+      en: Saeki Ward, Hiroshima
+    '34202':
+      ja: 広島県呉市
+      en: Kure, Hiroshima
+    '34203':
+      ja: 広島県竹原市
+      en: Takehara, Hiroshima
+    '34204':
+      ja: 広島県三原市
+      en: Mihara, Hiroshima
+    '34205':
+      ja: 広島県尾道市
+      en: Onomichi, Hiroshima
+    '34207':
+      ja: 広島県福山市
+      en: Fukuyama, Hiroshima
+    '34208':
+      ja: 広島県府中市
+      en: Fuchu, Hiroshima
+    '34209':
+      ja: 広島県三次市
+      en: Miyoshi, Hiroshima
+    '34210':
+      ja: 広島県庄原市
+      en: Shobara, Hiroshima
+    '34211':
+      ja: 広島県大竹市
+      en: Otake, Hiroshima
+    '34212':
+      ja: 広島県東広島市
+      en: Higashihiroshima, Hiroshima
+    '34213':
+      ja: 広島県廿日市市
+      en: Hatsukaichi, Hiroshima
+    '34214':
+      ja: 広島県安芸高田市
+      en: Akitakata, Hiroshima
+    '34215':
+      ja: 広島県江田島市
+      en: Etajima, Hiroshima
+    '34302':
+      ja: 広島県府中町
+      en: Fuchu, Hiroshima
+    '34304':
+      ja: 広島県海田町
+      en: Kaita, Hiroshima
+    '34307':
+      ja: 広島県熊野町
+      en: Kumano, Hiroshima
+    '34309':
+      ja: 広島県坂町
+      en: Saka, Hiroshima
+    '34368':
+      ja: 広島県安芸太田町
+      en: Akiota, Hiroshima
+    '34369':
+      ja: 広島県北広島町
+      en: Kitahiroshima, Hiroshima
+    '34431':
+      ja: 広島県大崎上島町
+      en: Osakikamijima, Hiroshima
+    '34462':
+      ja: 広島県世羅町
+      en: Sera, Hiroshima
+    '34545':
+      ja: 広島県神石高原町
+      en: Jinsekikogen, Hiroshima
+    '34999':
+      ja: 広島県帰属未定地
+      en: Unassigned territory, Hiroshima
+    '35201':
+      ja: 山口県下関市
+      en: Shimonoseki, Yamaguchi
+    '35202':
+      ja: 山口県宇部市
+      en: Ube, Yamaguchi
+    '35203':
+      ja: 山口県山口市
+      en: Yamaguchi, Yamaguchi
+    '35204':
+      ja: 山口県萩市
+      en: Hagi, Yamaguchi
+    '35206':
+      ja: 山口県防府市
+      en: Hofu, Yamaguchi
+    '35207':
+      ja: 山口県下松市
+      en: Kudamatsu, Yamaguchi
+    '35208':
+      ja: 山口県岩国市
+      en: Iwakuni, Yamaguchi
+    '35210':
+      ja: 山口県光市
+      en: Hikari, Yamaguchi
+    '35211':
+      ja: 山口県長門市
+      en: Nagato, Yamaguchi
+    '35212':
+      ja: 山口県柳井市
+      en: Yanai, Yamaguchi
+    '35213':
+      ja: 山口県美祢市
+      en: Mine, Yamaguchi
+    '35215':
+      ja: 山口県周南市
+      en: Shunan, Yamaguchi
+    '35216':
+      ja: 山口県山陽小野田市
+      en: Sanyoonoda, Yamaguchi
+    '35305':
+      ja: 山口県周防大島町
+      en: Suooshima, Yamaguchi
+    '35321':
+      ja: 山口県和木町
+      en: Waki, Yamaguchi
+    '35341':
+      ja: 山口県上関町
+      en: Kaminoseki, Yamaguchi
+    '35343':
+      ja: 山口県田布施町
+      en: Tabuse, Yamaguchi
+    '35344':
+      ja: 山口県平生町
+      en: Hirao, Yamaguchi
+    '35502':
+      ja: 山口県阿武町
+      en: Abu, Yamaguchi
+    '35999':
+      ja: 山口県帰属未定地
+      en: Unassigned territory, Yamaguchi
+    '36201':
+      ja: 徳島県徳島市
+      en: Tokushima, Tokushima
+    '36202':
+      ja: 徳島県鳴門市
+      en: Naruto, Tokushima
+    '36203':
+      ja: 徳島県小松島市
+      en: Komatsushima, Tokushima
+    '36204':
+      ja: 徳島県阿南市
+      en: Anan, Tokushima
+    '36205':
+      ja: 徳島県吉野川市
+      en: Yoshinogawa, Tokushima
+    '36206':
+      ja: 徳島県阿波市
+      en: Awa, Tokushima
+    '36207':
+      ja: 徳島県美馬市
+      en: Mima, Tokushima
+    '36208':
+      ja: 徳島県三好市
+      en: Miyoshi, Tokushima
+    '36301':
+      ja: 徳島県勝浦町
+      en: Katsura, Tokushima
+    '36302':
+      ja: 徳島県上勝町
+      en: Kamikatsu, Tokushima
+    '36321':
+      ja: 徳島県佐那河内村
+      en: Sanagochi, Tokushima
+    '36341':
+      ja: 徳島県石井町
+      en: Ishii, Tokushima
+    '36342':
+      ja: 徳島県神山町
+      en: Kamiyama, Tokushima
+    '36368':
+      ja: 徳島県那賀町
+      en: Naka, Tokushima
+    '36383':
+      ja: 徳島県牟岐町
+      en: Mugi, Tokushima
+    '36387':
+      ja: 徳島県美波町
+      en: Minami, Tokushima
+    '36388':
+      ja: 徳島県海陽町
+      en: Kaiyo, Tokushima
+    '36401':
+      ja: 徳島県松茂町
+      en: Matsushige, Tokushima
+    '36402':
+      ja: 徳島県北島町
+      en: Kitajima, Tokushima
+    '36403':
+      ja: 徳島県藍住町
+      en: Aizumi, Tokushima
+    '36404':
+      ja: 徳島県板野町
+      en: Itano, Tokushima
+    '36405':
+      ja: 徳島県上板町
+      en: Kamiita, Tokushima
+    '36468':
+      ja: 徳島県つるぎ町
+      en: Tsurugi, Tokushima
+    '36489':
+      ja: 徳島県東みよし町
+      en: Higashimiyoshi, Tokushima
+    '36999':
+      ja: 徳島県帰属未定地
+      en: Unassigned territory, Tokushima
+    '37201':
+      ja: 香川県高松市
+      en: Takamatsu, Kagawa
+    '37202':
+      ja: 香川県丸亀市
+      en: Marugame, Kagawa
+    '37203':
+      ja: 香川県坂出市
+      en: Sakaide, Kagawa
+    '37204':
+      ja: 香川県善通寺市
+      en: Zentsuji, Kagawa
+    '37205':
+      ja: 香川県観音寺市
+      en: Kanonji, Kagawa
+    '37206':
+      ja: 香川県さぬき市
+      en: Sanuki, Kagawa
+    '37207':
+      ja: 香川県東かがわ市
+      en: Higashikagawa, Kagawa
+    '37208':
+      ja: 香川県三豊市
+      en: Mitoyo, Kagawa
+    '37322':
+      ja: 香川県土庄町
+      en: Tonosho, Kagawa
+    '37324':
+      ja: 香川県小豆島町
+      en: Shodoshima, Kagawa
+    '37341':
+      ja: 香川県三木町
+      en: Miki, Kagawa
+    '37364':
+      ja: 香川県直島町
+      en: Naoshima, Kagawa
+    '37386':
+      ja: 香川県宇多津町
+      en: Utazu, Kagawa
+    '37387':
+      ja: 香川県綾川町
+      en: Ayagawa, Kagawa
+    '37403':
+      ja: 香川県琴平町
+      en: Kotohira, Kagawa
+    '37404':
+      ja: 香川県多度津町
+      en: Tadotsu, Kagawa
+    '37406':
+      ja: 香川県まんのう町
+      en: Manno, Kagawa
+    '37999':
+      ja: 香川県帰属未定地
+      en: Unassigned territory, Kagawa
+    '38201':
+      ja: 愛媛県松山市
+      en: Matsuyama, Ehime
+    '38202':
+      ja: 愛媛県今治市
+      en: Imabari, Ehime
+    '38203':
+      ja: 愛媛県宇和島市
+      en: Uwajima, Ehime
+    '38204':
+      ja: 愛媛県八幡浜市
+      en: Yawatahama, Ehime
+    '38205':
+      ja: 愛媛県新居浜市
+      en: Niihama, Ehime
+    '38206':
+      ja: 愛媛県西条市
+      en: Saijo, Ehime
+    '38207':
+      ja: 愛媛県大洲市
+      en: Ozu, Ehime
+    '38210':
+      ja: 愛媛県伊予市
+      en: Iyo, Ehime
+    '38213':
+      ja: 愛媛県四国中央市
+      en: Shikokuchuo, Ehime
+    '38214':
+      ja: 愛媛県西予市
+      en: Seiyo, Ehime
+    '38215':
+      ja: 愛媛県東温市
+      en: Toon, Ehime
+    '38356':
+      ja: 愛媛県上島町
+      en: Kamijima, Ehime
+    '38386':
+      ja: 愛媛県久万高原町
+      en: Kumakogen, Ehime
+    '38401':
+      ja: 愛媛県松前町
+      en: Masaki, Ehime
+    '38402':
+      ja: 愛媛県砥部町
+      en: Tobe, Ehime
+    '38422':
+      ja: 愛媛県内子町
+      en: Uchiko, Ehime
+    '38442':
+      ja: 愛媛県伊方町
+      en: Ikata, Ehime
+    '38484':
+      ja: 愛媛県松野町
+      en: Matsuno, Ehime
+    '38488':
+      ja: 愛媛県鬼北町
+      en: Kihoku, Ehime
+    '38506':
+      ja: 愛媛県愛南町
+      en: Ainan, Ehime
+    '38999':
+      ja: 愛媛県帰属未定地
+      en: Unassigned territory, Ehime
+    '39201':
+      ja: 高知県高知市
+      en: Kochi, Kochi
+    '39202':
+      ja: 高知県室戸市
+      en: Muroto, Kochi
+    '39203':
+      ja: 高知県安芸市
+      en: Aki, Kochi
+    '39204':
+      ja: 高知県南国市
+      en: Nankoku, Kochi
+    '39205':
+      ja: 高知県土佐市
+      en: Tosa, Kochi
+    '39206':
+      ja: 高知県須崎市
+      en: Susaki, Kochi
+    '39208':
+      ja: 高知県宿毛市
+      en: Sukumo, Kochi
+    '39209':
+      ja: 高知県土佐清水市
+      en: Tosashimizu, Kochi
+    '39210':
+      ja: 高知県四万十市
+      en: Shimanto, Kochi
+    '39211':
+      ja: 高知県香南市
+      en: Konan, Kochi
+    '39212':
+      ja: 高知県香美市
+      en: Kami, Kochi
+    '39301':
+      ja: 高知県東洋町
+      en: Toyo, Kochi
+    '39302':
+      ja: 高知県奈半利町
+      en: Nahari, Kochi
+    '39303':
+      ja: 高知県田野町
+      en: Tano, Kochi
+    '39304':
+      ja: 高知県安田町
+      en: Yasuda, Kochi
+    '39305':
+      ja: 高知県北川村
+      en: Kitagawa, Kochi
+    '39306':
+      ja: 高知県馬路村
+      en: Umaji, Kochi
+    '39307':
+      ja: 高知県芸西村
+      en: Geisei, Kochi
+    '39341':
+      ja: 高知県本山町
+      en: Motoyama, Kochi
+    '39344':
+      ja: 高知県大豊町
+      en: Otoyo, Kochi
+    '39363':
+      ja: 高知県土佐町
+      en: Tosa, Kochi
+    '39364':
+      ja: 高知県大川村
+      en: Okawa, Kochi
+    '39386':
+      ja: 高知県いの町
+      en: Ino, Kochi
+    '39387':
+      ja: 高知県仁淀川町
+      en: Niyodogawa, Kochi
+    '39401':
+      ja: 高知県中土佐町
+      en: Nakatosa, Kochi
+    '39402':
+      ja: 高知県佐川町
+      en: Sakawa, Kochi
+    '39403':
+      ja: 高知県越知町
+      en: Ochi, Kochi
+    '39405':
+      ja: 高知県梼原町
+      en: Yusuhara, Kochi
+    '39410':
+      ja: 高知県日高村
+      en: Hidaka, Kochi
+    '39411':
+      ja: 高知県津野町
+      en: Tsuno, Kochi
+    '39412':
+      ja: 高知県四万十町
+      en: Shimanto, Kochi
+    '39424':
+      ja: 高知県大月町
+      en: Otsuki, Kochi
+    '39427':
+      ja: 高知県三原村
+      en: Mihara, Kochi
+    '39428':
+      ja: 高知県黒潮町
+      en: Kuroshio, Kochi
+    '39999':
+      ja: 高知県帰属未定地
+      en: Unassigned territory, Kochi
+    '40100':
+      ja: 福岡県北九州市
+      en: Kitakyushu, Fukuoka
+    '40101':
+      ja: 福岡県北九州市門司区
+      en: Moji Ward, Kitakyushu
+    '40103':
+      ja: 福岡県北九州市若松区
+      en: Wakamatsu Ward, Kitakyushu
+    '40105':
+      ja: 福岡県北九州市戸畑区
+      en: Tobata Ward, Kitakyushu
+    '40106':
+      ja: 福岡県北九州市小倉北区
+      en: Kokurakita Ward, Kitakyushu
+    '40107':
+      ja: 福岡県北九州市小倉南区
+      en: Kokuraminami Ward, Kitakyushu
+    '40108':
+      ja: 福岡県北九州市八幡東区
+      en: Yahatahigashi Ward, Kitakyushu
+    '40109':
+      ja: 福岡県北九州市八幡西区
+      en: Yahatanishi Ward, Kitakyushu
+    '40130':
+      ja: 福岡県福岡市
+      en: Fukuoka, Fukuoka
+    '40131':
+      ja: 福岡県福岡市東区
+      en: Higashi Ward, Fukuoka
+    '40132':
+      ja: 福岡県福岡市博多区
+      en: Hakata Ward, Fukuoka
+    '40133':
+      ja: 福岡県福岡市中央区
+      en: Chuo Ward, Fukuoka
+    '40134':
+      ja: 福岡県福岡市南区
+      en: Minami Ward, Fukuoka
+    '40135':
+      ja: 福岡県福岡市西区
+      en: Nishi Ward, Fukuoka
+    '40136':
+      ja: 福岡県福岡市城南区
+      en: Jonan Ward, Fukuoka
+    '40137':
+      ja: 福岡県福岡市早良区
+      en: Sawara Ward, Fukuoka
+    '40202':
+      ja: 福岡県大牟田市
+      en: Omuta, Fukuoka
+    '40203':
+      ja: 福岡県久留米市
+      en: Kurume, Fukuoka
+    '40204':
+      ja: 福岡県直方市
+      en: Nogata, Fukuoka
+    '40205':
+      ja: 福岡県飯塚市
+      en: Iizuka, Fukuoka
+    '40206':
+      ja: 福岡県田川市
+      en: Tagawa, Fukuoka
+    '40207':
+      ja: 福岡県柳川市
+      en: Yanagawa, Fukuoka
+    '40210':
+      ja: 福岡県八女市
+      en: Yame, Fukuoka
+    '40211':
+      ja: 福岡県筑後市
+      en: Chikugo, Fukuoka
+    '40212':
+      ja: 福岡県大川市
+      en: Okawa, Fukuoka
+    '40213':
+      ja: 福岡県行橋市
+      en: Yukuhashi, Fukuoka
+    '40214':
+      ja: 福岡県豊前市
+      en: Buzen, Fukuoka
+    '40215':
+      ja: 福岡県中間市
+      en: Nakama, Fukuoka
+    '40216':
+      ja: 福岡県小郡市
+      en: Ogori, Fukuoka
+    '40217':
+      ja: 福岡県筑紫野市
+      en: Chikushino, Fukuoka
+    '40218':
+      ja: 福岡県春日市
+      en: Kasuga, Fukuoka
+    '40219':
+      ja: 福岡県大野城市
+      en: Onojo, Fukuoka
+    '40220':
+      ja: 福岡県宗像市
+      en: Munakata, Fukuoka
+    '40221':
+      ja: 福岡県太宰府市
+      en: Dazaifu, Fukuoka
+    '40223':
+      ja: 福岡県古賀市
+      en: Koga, Fukuoka
+    '40224':
+      ja: 福岡県福津市
+      en: Fukutsu, Fukuoka
+    '40225':
+      ja: 福岡県うきは市
+      en: Ukiha, Fukuoka
+    '40226':
+      ja: 福岡県宮若市
+      en: Miyawaka, Fukuoka
+    '40227':
+      ja: 福岡県嘉麻市
+      en: Kama, Fukuoka
+    '40228':
+      ja: 福岡県朝倉市
+      en: Asakura, Fukuoka
+    '40229':
+      ja: 福岡県みやま市
+      en: Miyama, Fukuoka
+    '40230':
+      ja: 福岡県糸島市
+      en: Itoshima, Fukuoka
+    '40231':
+      ja: 福岡県那珂川市
+      en: Nakagawa, Fukuoka
+    '40341':
+      ja: 福岡県宇美町
+      en: Umi, Fukuoka
+    '40342':
+      ja: 福岡県篠栗町
+      en: Sasaguri, Fukuoka
+    '40343':
+      ja: 福岡県志免町
+      en: Shime, Fukuoka
+    '40344':
+      ja: 福岡県須恵町
+      en: Sue, Fukuoka
+    '40345':
+      ja: 福岡県新宮町
+      en: Shingu, Fukuoka
+    '40348':
+      ja: 福岡県久山町
+      en: Hisayama, Fukuoka
+    '40349':
+      ja: 福岡県粕屋町
+      en: Kasuya, Fukuoka
+    '40381':
+      ja: 福岡県芦屋町
+      en: Ashiya, Fukuoka
+    '40382':
+      ja: 福岡県水巻町
+      en: Mizumaki, Fukuoka
+    '40383':
+      ja: 福岡県岡垣町
+      en: Okagaki, Fukuoka
+    '40384':
+      ja: 福岡県遠賀町
+      en: Onga, Fukuoka
+    '40401':
+      ja: 福岡県小竹町
+      en: Kotake, Fukuoka
+    '40402':
+      ja: 福岡県鞍手町
+      en: Kurate, Fukuoka
+    '40421':
+      ja: 福岡県桂川町
+      en: Keisen, Fukuoka
+    '40447':
+      ja: 福岡県筑前町
+      en: Chikuzen, Fukuoka
+    '40448':
+      ja: 福岡県東峰村
+      en: Toho, Fukuoka
+    '40503':
+      ja: 福岡県大刀洗町
+      en: Tachiarai, Fukuoka
+    '40522':
+      ja: 福岡県大木町
+      en: Oki, Fukuoka
+    '40544':
+      ja: 福岡県広川町
+      en: Hirokawa, Fukuoka
+    '40601':
+      ja: 福岡県香春町
+      en: Kawara, Fukuoka
+    '40602':
+      ja: 福岡県添田町
+      en: Soeda, Fukuoka
+    '40604':
+      ja: 福岡県糸田町
+      en: Itoda, Fukuoka
+    '40605':
+      ja: 福岡県川崎町
+      en: Kawasaki, Fukuoka
+    '40608':
+      ja: 福岡県大任町
+      en: Oto, Fukuoka
+    '40609':
+      ja: 福岡県赤村
+      en: Aka, Fukuoka
+    '40610':
+      ja: 福岡県福智町
+      en: Fukuchi, Fukuoka
+    '40621':
+      ja: 福岡県苅田町
+      en: Kanda, Fukuoka
+    '40625':
+      ja: 福岡県みやこ町
+      en: Miyako, Fukuoka
+    '40642':
+      ja: 福岡県吉富町
+      en: Yoshitomi, Fukuoka
+    '40646':
+      ja: 福岡県上毛町
+      en: Koge, Fukuoka
+    '40647':
+      ja: 福岡県築上町
+      en: Chikujo, Fukuoka
+    '40999':
+      ja: 福岡県帰属未定地
+      en: Unassigned territory, Fukuoka
+    '41201':
+      ja: 佐賀県佐賀市
+      en: Saga, Saga
+    '41202':
+      ja: 佐賀県唐津市
+      en: Karatsu, Saga
+    '41203':
+      ja: 佐賀県鳥栖市
+      en: Tosu, Saga
+    '41204':
+      ja: 佐賀県多久市
+      en: Taku, Saga
+    '41205':
+      ja: 佐賀県伊万里市
+      en: Imari, Saga
+    '41206':
+      ja: 佐賀県武雄市
+      en: Takeo, Saga
+    '41207':
+      ja: 佐賀県鹿島市
+      en: Kashima, Saga
+    '41208':
+      ja: 佐賀県小城市
+      en: Ogi, Saga
+    '41209':
+      ja: 佐賀県嬉野市
+      en: Ureshino, Saga
+    '41210':
+      ja: 佐賀県神埼市
+      en: Kanzaki, Saga
+    '41327':
+      ja: 佐賀県吉野ヶ里町
+      en: Yoshinogari, Saga
+    '41341':
+      ja: 佐賀県基山町
+      en: Kiyama, Saga
+    '41345':
+      ja: 佐賀県上峰町
+      en: Kamimine, Saga
+    '41346':
+      ja: 佐賀県みやき町
+      en: Miyaki, Saga
+    '41387':
+      ja: 佐賀県玄海町
+      en: Genkai, Saga
+    '41401':
+      ja: 佐賀県有田町
+      en: Arita, Saga
+    '41423':
+      ja: 佐賀県大町町
+      en: Omachi, Saga
+    '41424':
+      ja: 佐賀県江北町
+      en: Kohoku, Saga
+    '41425':
+      ja: 佐賀県白石町
+      en: Shiroishi, Saga
+    '41441':
+      ja: 佐賀県太良町
+      en: Tara, Saga
+    '41999':
+      ja: 佐賀県帰属未定地
+      en: Unassigned territory, Saga
+    '42201':
+      ja: 長崎県長崎市
+      en: Nagasaki, Nagasaki
+    '42202':
+      ja: 長崎県佐世保市
+      en: Sasebo, Nagasaki
+    '42203':
+      ja: 長崎県島原市
+      en: Shimabara, Nagasaki
+    '42204':
+      ja: 長崎県諫早市
+      en: Isahaya, Nagasaki
+    '42205':
+      ja: 長崎県大村市
+      en: Omura, Nagasaki
+    '42207':
+      ja: 長崎県平戸市
+      en: Hirado, Nagasaki
+    '42208':
+      ja: 長崎県松浦市
+      en: Matsura, Nagasaki
+    '42209':
+      ja: 長崎県対馬市
+      en: Tsushima, Nagasaki
+    '42210':
+      ja: 長崎県壱岐市
+      en: Iki, Nagasaki
+    '42211':
+      ja: 長崎県五島市
+      en: Goto, Nagasaki
+    '42212':
+      ja: 長崎県西海市
+      en: Saikai, Nagasaki
+    '42213':
+      ja: 長崎県雲仙市
+      en: Unzen, Nagasaki
+    '42214':
+      ja: 長崎県南島原市
+      en: Minamishimabara, Nagasaki
+    '42307':
+      ja: 長崎県長与町
+      en: Nagayo, Nagasaki
+    '42308':
+      ja: 長崎県時津町
+      en: Togitsu, Nagasaki
+    '42321':
+      ja: 長崎県東彼杵町
+      en: Higashisonogi, Nagasaki
+    '42322':
+      ja: 長崎県川棚町
+      en: Kawatana, Nagasaki
+    '42323':
+      ja: 長崎県波佐見町
+      en: Hasami, Nagasaki
+    '42383':
+      ja: 長崎県小値賀町
+      en: Ojika, Nagasaki
+    '42391':
+      ja: 長崎県佐々町
+      en: Saza, Nagasaki
+    '42411':
+      ja: 長崎県新上五島町
+      en: Shinkamigoto, Nagasaki
+    '42999':
+      ja: 長崎県帰属未定地
+      en: Unassigned territory, Nagasaki
+    '43100':
+      ja: 熊本県熊本市
+      en: Kumamoto, Kumamoto
+    '43101':
+      ja: 熊本県熊本市中央区
+      en: Chuo Ward, Kumamoto
+    '43102':
+      ja: 熊本県熊本市東区
+      en: Higashi Ward, Kumamoto
+    '43103':
+      ja: 熊本県熊本市西区
+      en: Nishi Ward, Kumamoto
+    '43104':
+      ja: 熊本県熊本市南区
+      en: Minami Ward, Kumamoto
+    '43105':
+      ja: 熊本県熊本市北区
+      en: Kita Ward, Kumamoto
+    '43202':
+      ja: 熊本県八代市
+      en: Yatsushiro, Kumamoto
+    '43203':
+      ja: 熊本県人吉市
+      en: Hitoyoshi, Kumamoto
+    '43204':
+      ja: 熊本県荒尾市
+      en: Arao, Kumamoto
+    '43205':
+      ja: 熊本県水俣市
+      en: Minamata, Kumamoto
+    '43206':
+      ja: 熊本県玉名市
+      en: Tamana, Kumamoto
+    '43208':
+      ja: 熊本県山鹿市
+      en: Yamaga, Kumamoto
+    '43210':
+      ja: 熊本県菊池市
+      en: Kikuchi, Kumamoto
+    '43211':
+      ja: 熊本県宇土市
+      en: Uto, Kumamoto
+    '43212':
+      ja: 熊本県上天草市
+      en: Kamiamakusa, Kumamoto
+    '43213':
+      ja: 熊本県宇城市
+      en: Uki, Kumamoto
+    '43214':
+      ja: 熊本県阿蘇市
+      en: Aso, Kumamoto
+    '43215':
+      ja: 熊本県天草市
+      en: Amakusa, Kumamoto
+    '43216':
+      ja: 熊本県合志市
+      en: Koshi, Kumamoto
+    '43348':
+      ja: 熊本県美里町
+      en: Misato, Kumamoto
+    '43364':
+      ja: 熊本県玉東町
+      en: Gyokuto, Kumamoto
+    '43367':
+      ja: 熊本県南関町
+      en: Nankan, Kumamoto
+    '43368':
+      ja: 熊本県長洲町
+      en: Nagasu, Kumamoto
+    '43369':
+      ja: 熊本県和水町
+      en: Nagomi, Kumamoto
+    '43403':
+      ja: 熊本県大津町
+      en: Ozu, Kumamoto
+    '43404':
+      ja: 熊本県菊陽町
+      en: Kikuyo, Kumamoto
+    '43423':
+      ja: 熊本県南小国町
+      en: Minamioguni, Kumamoto
+    '43424':
+      ja: 熊本県小国町
+      en: Oguni, Kumamoto
+    '43425':
+      ja: 熊本県産山村
+      en: Ubuyama, Kumamoto
+    '43428':
+      ja: 熊本県高森町
+      en: Takamori, Kumamoto
+    '43432':
+      ja: 熊本県西原村
+      en: Nishihara, Kumamoto
+    '43433':
+      ja: 熊本県南阿蘇村
+      en: Minamiaso, Kumamoto
+    '43441':
+      ja: 熊本県御船町
+      en: Mifune, Kumamoto
+    '43442':
+      ja: 熊本県嘉島町
+      en: Kashima, Kumamoto
+    '43443':
+      ja: 熊本県益城町
+      en: Mashiki, Kumamoto
+    '43444':
+      ja: 熊本県甲佐町
+      en: Kosa, Kumamoto
+    '43447':
+      ja: 熊本県山都町
+      en: Yamato, Kumamoto
+    '43468':
+      ja: 熊本県氷川町
+      en: Hikawa, Kumamoto
+    '43482':
+      ja: 熊本県芦北町
+      en: Ashikita, Kumamoto
+    '43484':
+      ja: 熊本県津奈木町
+      en: Tsunagi, Kumamoto
+    '43501':
+      ja: 熊本県錦町
+      en: Nishiki, Kumamoto
+    '43505':
+      ja: 熊本県多良木町
+      en: Taragi, Kumamoto
+    '43506':
+      ja: 熊本県湯前町
+      en: Yunomae, Kumamoto
+    '43507':
+      ja: 熊本県水上村
+      en: Mizukami, Kumamoto
+    '43510':
+      ja: 熊本県相良村
+      en: Sagara, Kumamoto
+    '43511':
+      ja: 熊本県五木村
+      en: Itsuki, Kumamoto
+    '43512':
+      ja: 熊本県山江村
+      en: Yamae, Kumamoto
+    '43513':
+      ja: 熊本県球磨村
+      en: Kuma, Kumamoto
+    '43514':
+      ja: 熊本県あさぎり町
+      en: Asagiri, Kumamoto
+    '43531':
+      ja: 熊本県苓北町
+      en: Reihoku, Kumamoto
+    '43999':
+      ja: 熊本県帰属未定地
+      en: Unassigned territory, Kumamoto
+    '44201':
+      ja: 大分県大分市
+      en: Oita, Oita
+    '44202':
+      ja: 大分県別府市
+      en: Beppu, Oita
+    '44203':
+      ja: 大分県中津市
+      en: Nakatsu, Oita
+    '44204':
+      ja: 大分県日田市
+      en: Hita, Oita
+    '44205':
+      ja: 大分県佐伯市
+      en: Saiki, Oita
+    '44206':
+      ja: 大分県臼杵市
+      en: Usuki, Oita
+    '44207':
+      ja: 大分県津久見市
+      en: Tsukumi, Oita
+    '44208':
+      ja: 大分県竹田市
+      en: Taketa, Oita
+    '44209':
+      ja: 大分県豊後高田市
+      en: Bungotakada, Oita
+    '44210':
+      ja: 大分県杵築市
+      en: Kitsuki, Oita
+    '44211':
+      ja: 大分県宇佐市
+      en: Usa, Oita
+    '44212':
+      ja: 大分県豊後大野市
+      en: Bungoono, Oita
+    '44213':
+      ja: 大分県由布市
+      en: Yufu, Oita
+    '44214':
+      ja: 大分県国東市
+      en: Kunisaki, Oita
+    '44322':
+      ja: 大分県姫島村
+      en: Himeshima, Oita
+    '44341':
+      ja: 大分県日出町
+      en: Hiji, Oita
+    '44461':
+      ja: 大分県九重町
+      en: Kokonoe, Oita
+    '44462':
+      ja: 大分県玖珠町
+      en: Kusu, Oita
+    '44999':
+      ja: 大分県帰属未定地
+      en: Unassigned territory, Oita
+    '45201':
+      ja: 宮崎県宮崎市
+      en: Miyazaki, Miyazaki
+    '45202':
+      ja: 宮崎県都城市
+      en: Miyakonojo, Miyazaki
+    '45203':
+      ja: 宮崎県延岡市
+      en: Nobeoka, Miyazaki
+    '45204':
+      ja: 宮崎県日南市
+      en: Nichinan, Miyazaki
+    '45205':
+      ja: 宮崎県小林市
+      en: Kobayashi, Miyazaki
+    '45206':
+      ja: 宮崎県日向市
+      en: Hyuga, Miyazaki
+    '45207':
+      ja: 宮崎県串間市
+      en: Kushima, Miyazaki
+    '45208':
+      ja: 宮崎県西都市
+      en: Saito, Miyazaki
+    '45209':
+      ja: 宮崎県えびの市
+      en: Ebino, Miyazaki
+    '45341':
+      ja: 宮崎県三股町
+      en: Mimata, Miyazaki
+    '45361':
+      ja: 宮崎県高原町
+      en: Takaharu, Miyazaki
+    '45382':
+      ja: 宮崎県国富町
+      en: Kunitomi, Miyazaki
+    '45383':
+      ja: 宮崎県綾町
+      en: Aya, Miyazaki
+    '45401':
+      ja: 宮崎県高鍋町
+      en: Takanabe, Miyazaki
+    '45402':
+      ja: 宮崎県新富町
+      en: Shintomi, Miyazaki
+    '45403':
+      ja: 宮崎県西米良村
+      en: Nishimera, Miyazaki
+    '45404':
+      ja: 宮崎県木城町
+      en: Kijo, Miyazaki
+    '45405':
+      ja: 宮崎県川南町
+      en: Kawaminami, Miyazaki
+    '45406':
+      ja: 宮崎県都農町
+      en: Tsuno, Miyazaki
+    '45421':
+      ja: 宮崎県門川町
+      en: Kadogawa, Miyazaki
+    '45429':
+      ja: 宮崎県諸塚村
+      en: Morotsuka, Miyazaki
+    '45430':
+      ja: 宮崎県椎葉村
+      en: Shiiba, Miyazaki
+    '45431':
+      ja: 宮崎県美郷町
+      en: Misato, Miyazaki
+    '45441':
+      ja: 宮崎県高千穂町
+      en: Takachiho, Miyazaki
+    '45442':
+      ja: 宮崎県日之影町
+      en: Hinokage, Miyazaki
+    '45443':
+      ja: 宮崎県五ヶ瀬町
+      en: Gokase, Miyazaki
+    '45999':
+      ja: 宮崎県帰属未定地
+      en: Unassigned territory, Miyazaki
+    '46201':
+      ja: 鹿児島県鹿児島市
+      en: Kagoshima, Kagoshima
+    '46203':
+      ja: 鹿児島県鹿屋市
+      en: Kanoya, Kagoshima
+    '46204':
+      ja: 鹿児島県枕崎市
+      en: Makurazaki, Kagoshima
+    '46206':
+      ja: 鹿児島県阿久根市
+      en: Akune, Kagoshima
+    '46208':
+      ja: 鹿児島県出水市
+      en: Izumi, Kagoshima
+    '46210':
+      ja: 鹿児島県指宿市
+      en: Ibusuki, Kagoshima
+    '46213':
+      ja: 鹿児島県西之表市
+      en: Nishinomote, Kagoshima
+    '46214':
+      ja: 鹿児島県垂水市
+      en: Tarumizu, Kagoshima
+    '46215':
+      ja: 鹿児島県薩摩川内市
+      en: Satsumasendai, Kagoshima
+    '46216':
+      ja: 鹿児島県日置市
+      en: Hioki, Kagoshima
+    '46217':
+      ja: 鹿児島県曽於市
+      en: So, Kagoshima
+    '46218':
+      ja: 鹿児島県霧島市
+      en: Kirishima, Kagoshima
+    '46219':
+      ja: 鹿児島県いちき串木野市
+      en: Ichikikushikino, Kagoshima
+    '46220':
+      ja: 鹿児島県南さつま市
+      en: Minamisatsuma, Kagoshima
+    '46221':
+      ja: 鹿児島県志布志市
+      en: Shibushi, Kagoshima
+    '46222':
+      ja: 鹿児島県奄美市
+      en: Amami, Kagoshima
+    '46223':
+      ja: 鹿児島県南九州市
+      en: Minamikyushu, Kagoshima
+    '46224':
+      ja: 鹿児島県伊佐市
+      en: Isa, Kagoshima
+    '46225':
+      ja: 鹿児島県姶良市
+      en: Aira, Kagoshima
+    '46303':
+      ja: 鹿児島県三島村
+      en: Mishima, Kagoshima
+    '46304':
+      ja: 鹿児島県十島村
+      en: Toshima, Kagoshima
+    '46392':
+      ja: 鹿児島県さつま町
+      en: Satsuma, Kagoshima
+    '46404':
+      ja: 鹿児島県長島町
+      en: Nagashima, Kagoshima
+    '46452':
+      ja: 鹿児島県湧水町
+      en: Yusui, Kagoshima
+    '46468':
+      ja: 鹿児島県大崎町
+      en: Osaki, Kagoshima
+    '46482':
+      ja: 鹿児島県東串良町
+      en: Higashikushira, Kagoshima
+    '46490':
+      ja: 鹿児島県錦江町
+      en: Kinko, Kagoshima
+    '46491':
+      ja: 鹿児島県南大隅町
+      en: Minamiosumi, Kagoshima
+    '46492':
+      ja: 鹿児島県肝付町
+      en: Kimotsuki, Kagoshima
+    '46501':
+      ja: 鹿児島県中種子町
+      en: Nakatane, Kagoshima
+    '46502':
+      ja: 鹿児島県南種子町
+      en: Minamitane, Kagoshima
+    '46505':
+      ja: 鹿児島県屋久島町
+      en: Yakushima, Kagoshima
+    '46523':
+      ja: 鹿児島県大和村
+      en: Yamato, Kagoshima
+    '46524':
+      ja: 鹿児島県宇検村
+      en: Uken, Kagoshima
+    '46525':
+      ja: 鹿児島県瀬戸内町
+      en: Setochi, Kagoshima
+    '46527':
+      ja: 鹿児島県龍郷町
+      en: Tatsugo, Kagoshima
+    '46529':
+      ja: 鹿児島県喜界町
+      en: Kikai, Kagoshima
+    '46530':
+      ja: 鹿児島県徳之島町
+      en: Tokunoshima, Kagoshima
+    '46531':
+      ja: 鹿児島県天城町
+      en: Amagi, Kagoshima
+    '46532':
+      ja: 鹿児島県伊仙町
+      en: Isen, Kagoshima
+    '46533':
+      ja: 鹿児島県和泊町
+      en: Wadomari, Kagoshima
+    '46534':
+      ja: 鹿児島県知名町
+      en: China, Kagoshima
+    '46535':
+      ja: 鹿児島県与論町
+      en: Yoron, Kagoshima
+    '46999':
+      ja: 鹿児島県帰属未定地
+      en: Unassigned territory, Kagoshima
+    '47201':
+      ja: 沖縄県那覇市
+      en: Naha, Okinawa
+    '47205':
+      ja: 沖縄県宜野湾市
+      en: Ginowan, Okinawa
+    '47207':
+      ja: 沖縄県石垣市
+      en: Ishigaki, Okinawa
+    '47208':
+      ja: 沖縄県浦添市
+      en: Urasoe, Okinawa
+    '47209':
+      ja: 沖縄県名護市
+      en: Nago, Okinawa
+    '47210':
+      ja: 沖縄県糸満市
+      en: Itoman, Okinawa
+    '47211':
+      ja: 沖縄県沖縄市
+      en: Okinawa, Okinawa
+    '47212':
+      ja: 沖縄県豊見城市
+      en: Tomigusuku, Okinawa
+    '47213':
+      ja: 沖縄県うるま市
+      en: Uruma, Okinawa
+    '47214':
+      ja: 沖縄県宮古島市
+      en: Miyakojima, Okinawa
+    '47215':
+      ja: 沖縄県南城市
+      en: Nanjo, Okinawa
+    '47301':
+      ja: 沖縄県国頭村
+      en: Kunigami, Okinawa
+    '47302':
+      ja: 沖縄県大宜味村
+      en: Ogimi, Okinawa
+    '47303':
+      ja: 沖縄県東村
+      en: Higashi, Okinawa
+    '47306':
+      ja: 沖縄県今帰仁村
+      en: Nakijin, Okinawa
+    '47308':
+      ja: 沖縄県本部町
+      en: Motobu, Okinawa
+    '47311':
+      ja: 沖縄県恩納村
+      en: Onna, Okinawa
+    '47313':
+      ja: 沖縄県宜野座村
+      en: Ginoza, Okinawa
+    '47314':
+      ja: 沖縄県金武町
+      en: Kin, Okinawa
+    '47315':
+      ja: 沖縄県伊江村
+      en: Ie, Okinawa
+    '47324':
+      ja: 沖縄県読谷村
+      en: Yomitan, Okinawa
+    '47325':
+      ja: 沖縄県嘉手納町
+      en: Kadena, Okinawa
+    '47326':
+      ja: 沖縄県北谷町
+      en: Chatan, Okinawa
+    '47327':
+      ja: 沖縄県北中城村
+      en: Kitanakagusuku, Okinawa
+    '47328':
+      ja: 沖縄県中城村
+      en: Nakagusuku, Okinawa
+    '47329':
+      ja: 沖縄県西原町
+      en: Nishihara, Okinawa
+    '47348':
+      ja: 沖縄県与那原町
+      en: Yonabaru, Okinawa
+    '47350':
+      ja: 沖縄県南風原町
+      en: Haebaru, Okinawa
+    '47353':
+      ja: 沖縄県渡嘉敷村
+      en: Tokashiki, Okinawa
+    '47354':
+      ja: 沖縄県座間味村
+      en: Zamami, Okinawa
+    '47355':
+      ja: 沖縄県粟国村
+      en: Aguni, Okinawa
+    '47356':
+      ja: 沖縄県渡名喜村
+      en: Tonaki, Okinawa
+    '47357':
+      ja: 沖縄県南大東村
+      en: Minamidaito, Okinawa
+    '47358':
+      ja: 沖縄県北大東村
+      en: Kitadaito, Okinawa
+    '47359':
+      ja: 沖縄県伊平屋村
+      en: Iheya, Okinawa
+    '47360':
+      ja: 沖縄県伊是名村
+      en: Izena, Okinawa
+    '47361':
+      ja: 沖縄県久米島町
+      en: Kumejima, Okinawa
+    '47362':
+      ja: 沖縄県八重瀬町
+      en: Yaese, Okinawa
+    '47375':
+      ja: 沖縄県多良間村
+      en: Tarama, Okinawa
+    '47381':
+      ja: 沖縄県竹富町
+      en: Taketomi, Okinawa
+    '47382':
+      ja: 沖縄県与那国町
+      en: Yonaguni, Okinawa
+    '47999':
+      ja: 沖縄県帰属未定地
+      en: Unassigned territory, Okinawa
+    '99999':
+      ja: 不明
+      en: Unknown
+  Common_urbanPlanType.xml:
+    '21':
+      ja: 都市計画区域
+      en: Urban planning area
+    '26':
+      ja: 準都市計画区域
+      en: Quasi-urban planning area
+    '27':
+      ja: 都市計画区域外
+      en: Outside urban planning area
+  DataQualityAttribute_appearanceSrcDesc.xml:
+    '1':
+      ja: 空中写真
+      en: Aerial photograph
+    '2':
+      ja: 衛星写真
+      en: Satellite photograph
+    '3':
+      ja: 車載写真レーザ測量システムにより撮影した写真
+      en: Photograph taken by mobile mapping laser survey system
+    '4':
+      ja: 手持ちカメラにより撮影した写真
+      en: Photograph taken with handheld camera
+    '5':
+      ja: 疑似テクスチャ
+      en: Pseudo-texture
+    '88':
+      ja: 不明
+      en: Unknown
+    '99':
+      ja: 未作成
+      en: Not created
+  DataQualityAttribute_geometrySrcDesc.xml:
+    '000':
+      ja: 公共測量成果
+      en: Public survey result
+    '101':
+      ja: （公共測量ではない）現地測量の測量成果
+      en: Field survey result (not public survey)
+    '102':
+      ja: （公共測量ではない）UAV写真測量の測量成果
+      en: UAV photogrammetry result (not public survey)
+    '103':
+      ja: （公共測量ではない）空中写真測量の測量成果
+      en: Aerial photogrammetry result (not public survey)
+    '104':
+      ja: （公共測量ではない）既成図数値化の測量成果
+      en: Digitization of existing maps (not public survey)
+    '105':
+      ja: （公共測量ではない）修正測量の測量成果
+      en: Revision survey result (not public survey)
+    '106':
+      ja: （公共測量ではない）写真地図作成の測量成果
+      en: Photomap creation result (not public survey)
+    '107':
+      ja: （公共測量ではない）地図編集の測量成果
+      en: Map editing result (not public survey)
+    '108':
+      ja: （公共測量ではない）地上レーザ測量の測量成果
+      en: Terrestrial laser scanning result (not public survey)
+    '109':
+      ja: （公共測量ではない）UAV写真点群測量の測量成果
+      en: UAV photogrammetric point cloud survey result (not public survey)
+    '110':
+      ja: （公共測量ではない）UAVレーザ測量の測量成果
+      en: UAV laser scanning result (not public survey)
+    '111':
+      ja: （公共測量ではない）車載写真レーザ測量の測量成果
+      en: Mobile mapping laser survey result (not public survey)
+    '112':
+      ja: （公共測量ではない）航空レーザ測量の測量成果
+      en: Airborne laser scanning result (not public survey)
+    '113':
+      ja: （公共測量ではない）航空レーザ測深測量の測量成果
+      en: Airborne laser bathymetric survey result (not public survey)
+    '114':
+      ja: （公共測量ではない）路線測量の測量成果
+      en: Route survey result (not public survey)
+    '115':
+      ja: （公共測量ではない）河川測量の測量成果
+      en: River survey result (not public survey)
+    '116':
+      ja: （公共測量ではない）用地測量の測量成果
+      en: Land acquisition survey result (not public survey)
+    '117':
+      ja: （公共測量ではない）その他の応用測量の測量成果
+      en: Other applied survey result (not public survey)
+    '118':
+      ja: （公共測量ではない）LidarSLAM計測の測量成果
+      en: LiDAR SLAM survey result (not public survey)
+    '119':
+      ja: （公共測量ではない）高密度航空レーザ測量の測量成果
+      en: High-density airborne laser scanning result (not public survey)
+    '120':
+      ja: （公共測量ではない）写真点群測量の測量成果
+      en: Photogrammetric point cloud survey result (not public survey)
+    '121':
+      ja: （公共測量ではない）三次元数値図化の測量成果
+      en: 3D digital mapping result (not public survey)
+    '201':
+      ja: 都市計画基礎調査
+      en: Urban planning basic survey
+    '202':
+      ja: 都市計画図書
+      en: Urban planning document
+    '300':
+      ja: 台帳
+      en: Register
+    '301':
+      ja: 道路台帳
+      en: Road register
+    '400':
+      ja: その他のGISデータ
+      en: Other GIS data
+    '500':
+      ja: BIMモデル、CADデータ、設計図、完成図、一般図（平面図、配置図、断面図等）
+      en: BIM model, CAD data, design drawing, as-built drawing, general drawing
+    '700':
+      ja: その他の資料
+      en: Other materials
+    '801':
+      ja: 現地調査
+      en: Field survey
+    '803':
+      ja: GISデータ演算
+      en: GIS data operation
+    '901':
+      ja: 推定
+      en: Estimated
+    '999':
+      ja: 未作成
+      en: Not created
+  DataQualityAttribute_lod1HeightType.xml:
+    '0':
+      ja: 取得不可のため一律値（3m）
+      en: Uniform value (3 m) because height unavailable
+    '1':
+      ja: 点群から取得_最高高さ
+      en: 'From point cloud: maximum height'
+    '2':
+      ja: 点群から取得_中央値
+      en: 'From point cloud: median'
+    '3':
+      ja: 点群から取得_平均値
+      en: 'From point cloud: mean'
+    '4':
+      ja: 点群から取得_最頻値
+      en: 'From point cloud: mode'
+    '5':
+      ja: 点群から取得_最低値
+      en: 'From point cloud: minimum'
+    '6':
+      ja: 航空写真図化_最高高さ
+      en: 'Aerial photo mapping: maximum height'
+    '7':
+      ja: 建築確認申請書類等に記載された「建築物の高さ」
+      en: '"Building height" stated in building confirmation documents'
+    '8':
+      ja: 都市計画基礎調査（建物利用現況）の「高さ（m）」
+      en: '"Height (m)" in urban planning basic survey'
+    '9':
+      ja: 階高3m×都市計画基礎調査（建物利用現況）の「階数・地上（階）」による推定値
+      en: Estimated as 3 m storey height x number of above-ground storeys
+    '10':
+      ja: 図面から取得した高さ
+      en: Height obtained from drawings
+  DataQualityAttribute_thematicSrcDesc.xml:
+    '000':
+      ja: 公共測量成果又は基本測量成果
+      en: Public survey result or basic survey result
+    '022':
+      ja: 基盤地図情報
+      en: Fundamental geospatial data
+    '023':
+      ja: 数値地形図データ
+      en: Digital topographic map data
+    '100':
+      ja: 公共測量成果又は基本測量成果ではない測量成果
+      en: Survey result other than public/basic survey
+    '201':
+      ja: 都市計画基礎調査
+      en: Urban planning basic survey
+    '202':
+      ja: 都市計画図書
+      en: Urban planning document
+    '300':
+      ja: 台帳
+      en: Register
+    '301':
+      ja: 道路台帳
+      en: Road register
+    '400':
+      ja: その他のGISデータ
+      en: Other GIS data
+    '500':
+      ja: BIMモデル、CADデータ、設計図、完成図、一般図（平面図、配置図、断面図等）
+      en: BIM model, CAD data, design drawing, as-built drawing, general drawing
+    '600':
+      ja: 統計データ
+      en: Statistical data
+    '700':
+      ja: その他の資料
+      en: Other materials
+    '701':
+      ja: 建築計画概要書
+      en: Building plan summary
+    '801':
+      ja: 現地調査
+      en: Field survey
+    '802':
+      ja: 写真判読
+      en: Photo interpretation
+    '803':
+      ja: GISデータ演算
+      en: GIS data operation
+    '898':
+      ja: 不明
+      en: Unknown
+    '999':
+      ja: 未作成
+      en: Not created
+  FacilityTypeAttribute_class.xml:
+    '01':
+      ja: 河川管理施設
+      en: River management facility
+    '02':
+      ja: 砂防施設
+      en: Sabo (erosion control) facility
+    '03':
+      ja: 道路施設
+      en: Road facility
+    '04':
+      ja: 鉄道施設
+      en: Railway facility
+    '05':
+      ja: 港湾施設
+      en: Port facility
+    '06':
+      ja: 漁港施設
+      en: Fishing port facility
+    '07':
+      ja: 公園施設
+      en: Park facility
+    '90':
+      ja: 地下埋設物
+      en: Underground buried object
+    BuildingDetailAttribute_basementFirstUsage.xml:
+      ja: '`uro:basementFirstUsage`'
+      en: '`uro:BuildingDetailAttribute`'
+    BuildingDetailAttribute_basementFloorUsage.xml:
+      ja: '`uro:basementUsage`'
+      en: '`uro:BuildingDetailAttribute`'
+    BuildingDetailAttribute_basementSecondUsage.xml:
+      ja: '`uro:basementSecondUsage`'
+      en: '`uro:BuildingDetailAttribute`'
+    BuildingDetailAttribute_groundFloorUsage.xml:
+      ja: '`uro:groundFloorUsage`'
+      en: '`uro:BuildingDetailAttribute`'
+    BuildingDetailAttribute_majorUsage.xml:
+      ja: '`uro:majorUsage`'
+      en: '`uro:BuildingDetailAttribute`'
+    BuildingDetailAttribute_majorUsage2.xml:
+      ja: '`uro:majorUsage2`'
+      en: '`uro:BuildingDetailAttribute`'
+    BuildingDetailAttribute_secondFloorUsage.xml:
+      ja: '`uro:secondFloorUsage`'
+      en: '`uro:BuildingDetailAttribute`'
+    BuildingDetailAttribute_thirdFloorUsage.xml:
+      ja: '`uro:thirdFloorUsage`'
+      en: '`uro:BuildingDetailAttribute`'
+  HighTideRiskAttribute_rank.xml:
+    '1':
+      ja: 0.5m未満
+      en: Less than 0.5 m
+    '2':
+      ja: 0.5m以上3m未満
+      en: 0.5 m to less than 3 m
+    '3':
+      ja: 3m以上5m未満
+      en: 3 m to less than 5 m
+    '4':
+      ja: 5m以上10m未満
+      en: 5 m to less than 10 m
+    '5':
+      ja: 10m以上20m未満
+      en: 10 m to less than 20 m
+    '6':
+      ja: 20m以上
+      en: 20 m or more
+  InlandFloodingRiskAttribute_rank.xml:
+    '1':
+      ja: 0.5m未満
+      en: Less than 0.5 m
+    '2':
+      ja: 0.5m以上3m未満
+      en: 0.5 m to less than 3 m
+    '3':
+      ja: 3m以上5m未満
+      en: 3 m to less than 5 m
+    '4':
+      ja: 5m以上10m未満
+      en: 5 m to less than 10 m
+    '5':
+      ja: 10m以上20m未満
+      en: 10 m to less than 20 m
+    '6':
+      ja: 20m以上
+      en: 20 m or more
+  LandSlideRiskAttribute_areaType.xml:
+    '1':
+      ja: 土砂災害警戒区域（指定済）
+      en: Sediment disaster warning area (designated)
+    '2':
+      ja: 土砂災害特別警戒区域（指定済）
+      en: Sediment disaster special warning area (designated)
+    '3':
+      ja: 土砂災害警戒区域（指定前）
+      en: Sediment disaster warning area (not yet designated)
+    '4':
+      ja: 土砂災害特別警戒区域（指定前）
+      en: Sediment disaster special warning area (not yet designated)
+  LandSlideRiskAttribute_description.xml:
+    '1':
+      ja: 急傾斜地の崩落
+      en: Steep-slope collapse
+    '2':
+      ja: 土石流
+      en: Debris flow
+    '3':
+      ja: 地すべり
+      en: Landslide
+  PublicSurveyDataQualityAttribute_publicSurveySrcDesc.xml:
+    '001':
+      ja: 現地測量の測量成果
+      en: Field survey result
+    '002':
+      ja: UAV写真測量の測量成果
+      en: UAV photogrammetry result
+    '003':
+      ja: 空中写真測量の測量成果
+      en: Aerial photogrammetry result
+    '004':
+      ja: 既成図数値化の測量成果
+      en: Digitization of existing maps result
+    '005':
+      ja: 修正測量の測量成果
+      en: Revision survey result
+    '006':
+      ja: 写真地図作成の測量成果
+      en: Photomap creation result
+    '007':
+      ja: 地図編集の測量成果
+      en: Map editing result
+    008:
+      ja: 地上レーザ測量の測量成果
+      en: Terrestrial laser scanning result
+    009:
+      ja: UAV写真点群測量の測量成果
+      en: UAV photogrammetric point cloud survey result
+    '010':
+      ja: UAVレーザ測量の測量成果
+      en: UAV laser scanning result
+    '011':
+      ja: 車載写真レーザ測量の測量成果
+      en: Mobile mapping laser survey result
+    '012':
+      ja: 航空レーザ測量の測量成果
+      en: Airborne laser scanning result
+    '013':
+      ja: 航空レーザ測深測量の測量成果
+      en: Airborne laser bathymetric survey result
+    '014':
+      ja: 路線測量の測量成果
+      en: Route survey result
+    '015':
+      ja: 河川測量の測量成果
+      en: River survey result
+    '016':
+      ja: 用地測量の測量成果
+      en: Land acquisition survey result
+    '017':
+      ja: その他の応用測量の測量成果
+      en: Other applied survey result
+    018:
+      ja: LidarSLAM計測の測量成果
+      en: LiDAR SLAM survey result
+    019:
+      ja: 高密度航空レーザ測量の測量成果
+      en: High-density airborne laser scanning result
+    '020':
+      ja: 写真点群測量の測量成果
+      en: Photogrammetric point cloud survey result
+    '021':
+      ja: 三次元数値図化の測量成果
+      en: 3D digital mapping result
+    '022':
+      ja: 基盤地図情報
+      en: Fundamental geospatial data
+    '023':
+      ja: 数値地形図データ
+      en: Digital topographic map data
+  PublicSurveyDataQualityAttribute_srcScale.xml:
+    '0':
+      ja: 地図情報レベル5000
+      en: Map information level 5000 (1:5000)
+    '1':
+      ja: 地図情報レベル2500
+      en: Map information level 2500 (1:2500)
+    '2':
+      ja: 地図情報レベル1000
+      en: Map information level 1000 (1:1000)
+    '3':
+      ja: 地図情報レベル500
+      en: Map information level 500 (1:500)
+    '9':
+      ja: 定義なし
+      en: Not defined
+  ReservoirFloodingRiskAttribute_rank.xml:
+    '1':
+      ja: 0.5m未満
+      en: Less than 0.5 m
+    '2':
+      ja: 0.5m以上1m未満
+      en: 0.5 m to less than 1 m
+    '3':
+      ja: 1m以上2m未満
+      en: 1 m to less than 2 m
+    '4':
+      ja: 2m以上3m未満
+      en: 2 m to less than 3 m
+    '5':
+      ja: 3m以上5m未満
+      en: 3 m to less than 5 m
+    '6':
+      ja: 5m以上
+      en: 5 m or more
+  RiverFloodingRiskAttribute_adminType.xml:
+    '1':
+      ja: 国
+      en: National government
+    '2':
+      ja: 都道府県
+      en: Prefecture
+  RiverFloodingRiskAttribute_rank.xml:
+    '1':
+      ja: 0.5m未満
+      en: Less than 0.5 m
+    '2':
+      ja: 0.5m以上3m未満
+      en: 0.5 m to less than 3 m
+    '3':
+      ja: 3m以上5m未満
+      en: 3 m to less than 5 m
+    '4':
+      ja: 5m以上10m未満
+      en: 5 m to less than 10 m
+    '5':
+      ja: 10m以上20m未満
+      en: 10 m to less than 20 m
+    '6':
+      ja: 20m以上
+      en: 20 m or more
+  RiverFloodingRiskAttribute_scale.xml:
+    '1':
+      ja: L1（計画規模）
+      en: L1 (planned scale)
+    '2':
+      ja: L2（想定最大規模）
+      en: L2 (maximum assumed scale)
+  TsunamiRiskAttribute_rank.xml:
+    '1':
+      ja: 0.5m未満
+      en: Less than 0.5 m
+    '2':
+      ja: 0.5m以上3m未満
+      en: 0.5 m to less than 3 m
+    '3':
+      ja: 3m以上5m未満
+      en: 3 m to less than 5 m
+    '4':
+      ja: 5m以上10m未満
+      en: 5 m to less than 10 m
+    '5':
+      ja: 10m以上20m未満
+      en: 10 m to less than 20 m
+    '6':
+      ja: 20m以上
+      en: 20 m or more
+  TsunamiRiskAttribute_rankOrg.xml:
+    '1':
+      ja: 0.3ｍ未満
+      en: Less than 0.3 m
+    '2':
+      ja: 0.3ｍ以上1m未満
+      en: 0.3 m to less than 1 m
+    '3':
+      ja: 1m以上2m未満
+      en: 1 m to less than 2 m
+    '4':
+      ja: 2m以上5m未満
+      en: 2 m to less than 5 m
+    '5':
+      ja: 5m以上10m未満
+      en: 5 m to less than 10 m
+    '6':
+      ja: 10m以上20m未満
+      en: 10 m to less than 20 m
+    '7':
+      ja: 20m以上
+      en: 20 m or more

@@ -1,0 +1,942 @@
+id: https://w3id.org/plateau/uro-config
+name: uro_config
+title: PLATEAU i-UR CityJSON extension configuration schema
+description: LinkML schema defining the standard structure of dataset-specific PLATEAU i-UR (uro) extension configuration YAML files, including all attributes selected in the attribute analysis Excel.
+prefixes:
+  linkml: https://w3id.org/linkml/
+  uro: https://w3id.org/plateau/uro/
+imports:
+- linkml:types
+default_range: string
+classes:
+  UroConfig:
+    tree_root: true
+    attributes:
+      configVersion:
+        range: string
+        required: true
+      dataset:
+        range: Dataset
+        required: true
+      conventions:
+        range: Conventions
+      codelists:
+        range: Codelist
+        multivalued: true
+        inlined: true
+      untranslated:
+        range: UntranslatedEntry
+        multivalued: true
+        inlined_as_list: true
+      warnings:
+        range: Warning
+        multivalued: true
+        inlined_as_list: true
+      attributes:
+        range: AttributesConfig
+        required: true
+  Dataset:
+    attributes:
+      id:
+        range: string
+        required: true
+      name:
+        range: string
+      source:
+        range: DatasetSource
+        required: true
+      citygmlVersion:
+        range: string
+      ade:
+        range: string
+      featureTypes:
+        range: string
+        multivalued: true
+  DatasetSource:
+    attributes:
+      kind:
+        range: SourceKindEnum
+        required: true
+      path:
+        range: string
+        required: true
+  Conventions:
+    attributes:
+      attributePrefix:
+        range: string
+      labelFields:
+        range: LabelFields
+  LabelFields:
+    attributes:
+      ja:
+        range: string
+      en:
+        range: string
+  Codelist:
+    attributes:
+      name:
+        identifier: true
+        required: true
+        range: string
+      source:
+        range: string
+        required: true
+      keyDependent:
+        range: boolean
+      entries:
+        range: CodelistEntry
+        multivalued: true
+        inlined_as_list: true
+  CodelistEntry:
+    attributes:
+      code:
+        range: string
+        required: true
+      label:
+        range: Label
+        required: true
+  Label:
+    attributes:
+      ja:
+        range: string
+        required: true
+      en:
+        range: string
+  UntranslatedEntry:
+    attributes:
+      codelist:
+        range: string
+        required: true
+      code:
+        range: string
+        required: true
+      ja:
+        range: string
+  Warning:
+    attributes:
+      code:
+        range: WarningCodeEnum
+        required: true
+      attributeId:
+        range: string
+      message:
+        range: string
+  AttributeMapping:
+    attributes:
+      source:
+        range: SourceInfo
+        required: true
+      target:
+        range: TargetInfo
+        required: true
+      codelist:
+        range: string
+  SourceInfo:
+    attributes:
+      parent:
+        range: string
+        required: true
+      property:
+        range: string
+        required: true
+      xsdType:
+        range: string
+        required: true
+      multiplicity:
+        range: MultiplicityEnum
+        required: true
+      uom:
+        range: string
+      definition:
+        range: string
+  TargetInfo:
+    attributes:
+      attribute:
+        range: string
+        required: true
+      property:
+        range: string
+        required: true
+      jsonType:
+        range: JsonTypeEnum
+        required: true
+      required:
+        range: boolean
+        required: true
+      minItems:
+        range: integer
+  BuildingIDAttributeConfig:
+    attributes:
+      prefecture:
+        range: AttributeMapping
+        description: Prefecture code of the prefecture in which the building is located
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..1
+          codelist: Common_localPublicAuthorities.xml
+      city:
+        range: AttributeMapping
+        description: Municipality code of the municipality in which the building is located. Mandatory.
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 1..1
+          codelist: Common_localPublicAuthorities.xml
+      buildingID:
+        range: AttributeMapping
+        description: Number for identifying the principal building. Mandatory
+        annotations:
+          xsdType: xs:string
+          multiplicity: 1..1
+      partID:
+        range: AttributeMapping
+        description: Number for identifying a building part when the principal building is described as multiple bldg:BuildingParts. Mandatory for bldg:BuildingPart.
+        annotations:
+          xsdType: xs:integer
+          multiplicity: 0..1
+  BuildingDetailAttributeConfig:
+    attributes:
+      districtsAndZonesType:
+        range: AttributeMapping
+        description: District/zone classification of the land on which the building is located. If the building is included in multiple districts/zones, list multiple values
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..*
+          codelist: Common_districtsAndZonesType.xml
+      buildingStructureType:
+        range: AttributeMapping
+        description: Structural type
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..1
+          codelist: BuildingDetailAttribute_buildingStructureType.xml
+      buildingStructureOrgType:
+        range: AttributeMapping
+        description: Building structural type based on a municipality-specific classification
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..1
+          codelist: BuildingDetailAttribute_buildingStructureType.xml????
+      fireproofStructureType:
+        range: AttributeMapping
+        description: Fireproof structure classification
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..1
+          codelist: BuildingDetailAttribute_fireproofStructureType.xml
+      urbanPlanType:
+        range: AttributeMapping
+        description: Classification of the urban planning area to which the land on which the building is located belongs
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..1
+          codelist: Common_urbanPlanType.xml
+      areaClassificationType:
+        range: AttributeMapping
+        description: Area classification of the land on which the building is located
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..1
+          codelist: Common_areaClassificationType.xml
+      landUseType:
+        range: AttributeMapping
+        description: Land use classification of the land on which the building is located
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..1
+          codelist: Common_landUseType.xml
+      majorUsage:
+        range: AttributeMapping
+        description: Municipality-specific classification using a coarser category than urf:orgUsage
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..1
+          codelist: Building_usage.xml????
+      majorUsage2:
+        range: AttributeMapping
+        description: Municipality-specific classification that is coarser than uro:orgUsage and finer than uro:majorUsage
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..1
+          codelist: Building_usage.xml????
+      orgUsage:
+        range: AttributeMapping
+        description: Municipality-specific classification corresponding to the "use classification" of buildings shown in the Urban Planning Basic Survey Implementation Guidelines
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..1
+          codelist: BuildingDetailAttribute_orgUsage.xml
+      orgUsage2:
+        range: AttributeMapping
+        description: Municipality-specific classification corresponding to the detailed categories for commercial facilities, educational/cultural/health facilities, transportation/warehouse facilities, and factories within the "use classification" shown in the Urban Planning Basic Survey Implementation Guidelines
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..1
+          codelist: BuildingDetailAttribute_orgUsage2.xml
+      detailedUsage:
+        range: AttributeMapping
+        description: Municipality-specific classification using a finer category than uro:orgUsage2
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..1
+          codelist: BuildingDetailAttribute_detailedUsage.xml
+      detailedUsage2:
+        range: AttributeMapping
+        description: Municipality-specific classification using a finer category than uro:detailedUsage
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..1
+          codelist: BuildingDetailAttribute_detailedUsage.xml
+      detailedUsage3:
+        range: AttributeMapping
+        description: Municipality-specific classification using a finer category than uro:detailedUsage2
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..1
+          codelist: BuildingDetailAttribute_detailedUsage.xml
+      groundFloorUsage:
+        range: AttributeMapping
+        description: Use of the building's first floor based on a municipality-specific classification
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..1
+          codelist: Building_usage.xml????
+      secondFloorUsage:
+        range: AttributeMapping
+        description: Use of the building's second floor or higher based on a municipality-specific classification
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..1
+          codelist: Building_usage.xml????
+      thirdFloorUsage:
+        range: AttributeMapping
+        description: Use of the building's third floor or higher based on a municipality-specific classification
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..1
+          codelist: Building_usage.xml????
+      basementUsage:
+        range: AttributeMapping
+        description: Use of the building's basement based on a municipality-specific classification
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..1
+          codelist: Building_usage.xml????
+      basementFirstUsage:
+        range: AttributeMapping
+        description: Use of the building's first basement floor based on a municipality-specific classification
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..1
+          codelist: Building_usage.xml????
+      basementSecondUsage:
+        range: AttributeMapping
+        description: Use of the building's second basement floor based on a municipality-specific classification
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..1
+          codelist: Building_usage.xml????
+      vacancy:
+        range: AttributeMapping
+        description: Whether the building is vacant
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..1
+          codelist: BuildingDetailAttribute_vacancy.xml
+      siteArea:
+        range: AttributeMapping
+        description: Area of the site on which the building is located
+        annotations:
+          xsdType: gml:MeasureType
+          multiplicity: 0..1
+          uom: m2
+      totalFloorArea:
+        range: AttributeMapping
+        description: Total floor area of each floor of the building
+        annotations:
+          xsdType: gml:MeasureType
+          multiplicity: 0..1
+          uom: m2
+      buildingFootprintArea:
+        range: AttributeMapping
+        description: Horizontal projected area of the part enclosed by the center lines of the building's walls and columns
+        annotations:
+          xsdType: gml:MeasureType
+          multiplicity: 0..1
+          uom: m2
+      buildingRoofEdgeArea:
+        range: AttributeMapping
+        description: Horizontal projected area of the building including the roof
+        annotations:
+          xsdType: gml:MeasureType
+          multiplicity: 0..1
+          uom: m2
+      developmentArea:
+        range: AttributeMapping
+        description: Developed area
+        annotations:
+          xsdType: gml:MeasureType
+          multiplicity: 0..1
+          uom: m2
+      buildingHeight:
+        range: AttributeMapping
+        description: Height of the building from the ground surface as defined in Article 2 of the Enforcement Order of the Building Standards Act
+        annotations:
+          xsdType: gml:LengthType
+          multiplicity: 0..1
+          uom: m
+      eaveHeight:
+        range: AttributeMapping
+        description: Height from the ground surface to the eaves beam of the building as defined in Article 2 of the Enforcement Order of the Building Standards Act
+        annotations:
+          xsdType: gml:LengthType
+          multiplicity: 0..1
+          uom: m
+      surveyYear:
+        range: AttributeMapping
+        description: Year (in the Western calendar) in which the building use survey was conducted
+        annotations:
+          xsdType: xs:gYear
+          multiplicity: 1..1
+      serialNumberOfBuildingCertification:
+        range: AttributeMapping
+        description: Building confirmation application number
+        annotations:
+          xsdType: xs:string
+          multiplicity: 0..1
+      implementingBody:
+        range: AttributeMapping
+        description: Name of the entity that implemented the building construction
+        annotations:
+          xsdType: xs:string
+          multiplicity: 0..1
+      reference:
+        range: AttributeMapping
+        description: Number on the drawing indicating the building's position
+        annotations:
+          xsdType: xs:string
+          multiplicity: 0..1
+      note:
+        range: AttributeMapping
+        description: Other matters worthy of special mention regarding the building
+        annotations:
+          xsdType: xs:string
+          multiplicity: 0..1
+      buildingCoverageRate:
+        range: AttributeMapping
+        description: Building coverage ratio (ratio of building area to site area). Write as a percentage where the whole is 100
+        annotations:
+          xsdType: xs:double
+          multiplicity: 0..1
+          uom: '%'
+      floorAreaRate:
+        range: AttributeMapping
+        description: Floor area ratio (ratio of total floor area to site area). Write as a percentage where the whole is 100
+        annotations:
+          xsdType: xs:double
+          multiplicity: 0..1
+          uom: '%'
+      specifiedBuildingCoverageRate:
+        range: AttributeMapping
+        description: Designated building coverage ratio (building coverage ratio specified for each use district). Write as a percentage where the whole is 100
+        annotations:
+          xsdType: xs:double
+          multiplicity: 0..1
+          uom: '%'
+      specifiedFloorAreaRate:
+        range: AttributeMapping
+        description: Designated floor area ratio (maximum floor area ratio specified in urban planning). Write as a percentage where the whole is 100
+        annotations:
+          xsdType: xs:double
+          multiplicity: 0..1
+          uom: '%'
+      standardFloorAreaRate:
+        range: AttributeMapping
+        description: Standard floor area ratio (floor area ratio calculated based on the limit imposed by the width of the front road when the front road width is less than 12 m). Write as a percentage where the whole is 100
+        annotations:
+          xsdType: xs:double
+          multiplicity: 0..1
+          uom: '%'
+  LargeCustomerFacilityAttributeConfig:
+    attributes:
+      districtsAndZonesType:
+        range: AttributeMapping
+        description: District/zone classification of the land on which the customer-attraction facility is located
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..*
+          codelist: Common_districtsAndZonesType.xml
+      class:
+        range: AttributeMapping
+        description: Type of customer-attraction facility
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..1
+          codelist: FacilityTypeAttribute_class.xml????
+      urbanPlanType:
+        range: AttributeMapping
+        description: Classification of the urban planning area to which the land on which the customer-attraction facility is located belongs
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..1
+          codelist: Common_urbanPlanType.xml
+      areaClassificationType:
+        range: AttributeMapping
+        description: Area classification of the land on which the customer-attraction facility is located
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..1
+          codelist: Common_areaClassificationType.xml
+      landUseType:
+        range: AttributeMapping
+        description: Land use classification of the land on which the customer-attraction facility is located
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..1
+          codelist: Common_landUseType.xml
+      totalFloorArea:
+        range: AttributeMapping
+        description: Total floor area of all floors of the customer-attraction facility
+        annotations:
+          xsdType: gml:MeasureType
+          multiplicity: 0..1
+          uom: m2
+      totalStoreFloorArea:
+        range: AttributeMapping
+        description: Total store floor area of all floors of the customer-attraction facility
+        annotations:
+          xsdType: gml:MeasureType
+          multiplicity: 0..1
+          uom: m2
+      yearOpened:
+        range: AttributeMapping
+        description: Year of opening
+        annotations:
+          xsdType: xs:gYear
+          multiplicity: 0..1
+      yearClosed:
+        range: AttributeMapping
+        description: Year of closure
+        annotations:
+          xsdType: xs:gYear
+          multiplicity: 0..1
+      surveyYear:
+        range: AttributeMapping
+        description: Year (in the Western calendar) in which the customer-attraction facility location survey was conducted
+        annotations:
+          xsdType: xs:gYear
+          multiplicity: 1..1
+      inauguralDate:
+        range: AttributeMapping
+        description: Date on which the customer-attraction facility began operation
+        annotations:
+          xsdType: xs:date
+          multiplicity: 0..1
+      availability:
+        range: AttributeMapping
+        description: Whether the customer-attraction facility has the scale of a tertiary medical service area, when the facility is a medical facility
+        annotations:
+          xsdType: xs:boolean
+          multiplicity: 0..1
+      name:
+        range: AttributeMapping
+        description: Name of the customer-attraction facility
+        annotations:
+          xsdType: xs:string
+          multiplicity: 0..1
+      owner:
+        range: AttributeMapping
+        description: Name of the facility owner
+        annotations:
+          xsdType: xs:string
+          multiplicity: 0..1
+      keyTenants:
+        range: AttributeMapping
+        description: Names of the main tenants when the customer-attraction facility is a commercial facility
+        annotations:
+          xsdType: xs:string
+          multiplicity: 0..1
+      reference:
+        range: AttributeMapping
+        description: Drawing reference number. Number on the drawing indicating the location of the customer-attraction facility
+        annotations:
+          xsdType: xs:string
+          multiplicity: 0..1
+      note:
+        range: AttributeMapping
+        description: Other matters worthy of special mention regarding the customer-attraction facility
+        annotations:
+          xsdType: xs:string
+          multiplicity: 0..1
+      capacity:
+        range: AttributeMapping
+        description: Capacity of the customer-attraction facility (for hospitals, the number of beds; for universities, etc., the number of students).
+        annotations:
+          xsdType: xs:integer
+          multiplicity: 0..1
+  DataQualityAttributeConfig:
+    attributes:
+      geometrySrcDescLod0:
+        range: AttributeMapping
+        description: Type of source material used to create the LOD0 geometric object. Mandatory when LOD0 geometric objects are within the scope of the extended product specification. In this case, even if the specific urban object does not contain an LOD0 geometric object, select code "999" indicating "not created"
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..*
+          codelist: DataQualityAttribute_geometrySrcDesc.xml
+      geometrySrcDescLod2:
+        range: AttributeMapping
+        description: Type of source material used to create the LOD2 geometric object. Mandatory when LOD2 geometric objects are within the scope of the extended product specification. In this case, even if the specific urban object does not contain an LOD2 geometric object, select code "999" indicating "not created"
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..*
+          codelist: DataQualityAttribute_geometrySrcDesc.xml
+      geometrySrcDescLod3:
+        range: AttributeMapping
+        description: Type of source material used to create the LOD3 geometric object. Mandatory when LOD3 geometric objects are within the scope of the extended product specification. In this case, even if the specific urban object does not contain an LOD3 geometric object, select code "999" indicating "not created"
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..*
+          codelist: DataQualityAttribute_geometrySrcDesc.xml
+      thematicSrcDesc:
+        range: AttributeMapping
+        description: Type of source material used to create the thematic attributes. Mandatory when thematic attributes are within the scope
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..*
+          codelist: DataQualityAttribute_thematicSrcDesc.xml
+      appearanceSrcDescLod0:
+        range: AttributeMapping
+        description: Type of source material used for the appearance of the LOD0 geometric object. Mandatory when the appearance of LOD0 geometric objects is within the scope of the extended product specification. In this case, even if the specific urban object does not contain an appearance for an LOD0 geometric object, select code "99" indicating "not created"
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..*
+          codelist: DataQualityAttribute_appearanceSrcDesc.xml
+      appearanceSrcDescLod1:
+        range: AttributeMapping
+        description: Type of source material used for the appearance of the LOD1 geometric object. Mandatory when the appearance of LOD0 geometric objects is within the scope of the extended product specification. In this case, even if the specific urban object does not contain an appearance for an LOD1 geometric object, select code "99" indicating "not created"
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..*
+          codelist: DataQualityAttribute_appearanceSrcDesc.xml
+      appearanceSrcDescLod2:
+        range: AttributeMapping
+        description: Type of source material used for the appearance of the LOD2 geometric object. Mandatory when the appearance of LOD2 geometric objects is within the scope of the extended product specification. In this case, even if the specific urban object does not contain an appearance for an LOD0 geometric object, select code "99" indicating "not created"
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..*
+          codelist: DataQualityAttribute_appearanceSrcDesc.xml
+      appearanceSrcDescLod3:
+        range: AttributeMapping
+        description: Type of source material used for the appearance of the LOD3 geometric object. Mandatory when the appearance of LOD3 geometric objects is within the scope of the extended product specification. In this case, even if the specific urban object does not contain an appearance for an LOD0 geometric object, select code "99" indicating "not created"
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..*
+          codelist: DataQualityAttribute_appearanceSrcDesc.xml
+      lodType:
+        range: AttributeMapping
+        description: 'Detailed classification of the LOD applied to the geometric object. mandatory when creating LOD2 or higher geometric objects. For feature types for which LOD subdivisions are not defined: do not use this attribute'
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..*
+          codelist: Building_lodType.xml
+      geometrySrcDescLod1:
+        range: AttributeMapping
+        description: Type of source material used to create the LOD1 geometric object. Even if the specific urban object does not contain an LOD1 geometric object, select code "999" indicating "not created"
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 1..*
+          codelist: PublicSurveyDataQualityAttribute_geometrySrcDesc.xml
+      lod1HeightType:
+        range: AttributeMapping
+        description: Height calculation method used when creating the LOD1 solid geometry
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..1
+          codelist: DataQualityAttribute_lod1HeightType.xml
+      publicSurveyDataQualityAttribute:
+        range: PublicSurveyDataQualityAttributeConfig
+  PublicSurveyDataQualityAttributeConfig:
+    attributes:
+      publicSurveySrcDescLod0:
+        range: AttributeMapping
+        description: Type of source material used to create the LOD0 geometric object. Mandatory when the code value of the attribute concerning the type of source material used to create the LOD0 geometric object (uro:geometrySrcDescLod0) is only public survey results or basic survey results (code "000"). If multiple types of source material are used, describe each
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..*
+          codelist: PublicSurveyDataQualityAttribute_publicSurveySrcDesc.xml
+      publicSurveySrcDescLod1:
+        range: AttributeMapping
+        description: Type of source material used to create the LOD1 geometric object. Mandatory when the code value of the attribute concerning the type of source material used to create the LOD1 geometric object (uro:geometrySrcDescLod1) is only public survey results or basic survey results (code "000"). If multiple types of source material are used, describe each
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..*
+          codelist: PublicSurveyDataQualityAttribute_publicSurveySrcDesc.xml
+      publicSurveySrcDescLod2:
+        range: AttributeMapping
+        description: Type of source material used to create the LOD2 geometric object. Mandatory when the code value of the attribute concerning the type of source material used to create the LOD2 geometric object (uro:geometrySrcDescLod2) is only public survey results or basic survey results (code "000"). If multiple types of source material are used, describe each
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..*
+          codelist: PublicSurveyDataQualityAttribute_publicSurveySrcDesc.xml
+      publicSurveySrcDescLod3:
+        range: AttributeMapping
+        description: Type of source material used to create the LOD3 geometric object. Mandatory when the code value of the attribute concerning the type of source material used to create the LOD3 geometric object (uro:geometrySrcDescLod3) is only public survey results or basic survey results (code "000"). If multiple types of source material are used, describe each
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..*
+          codelist: PublicSurveyDataQualityAttribute_publicSurveySrcDesc.xml
+      srcScaleLod0:
+        range: AttributeMapping
+        description: Map information level of the source material used to create the LOD0 geometric object. Mandatory when the code value of the attribute concerning the type of source material used to create the LOD0 geometric object (uro:geometrySrcDescLod0) is only public survey results or basic survey results (code "000")
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..1
+          codelist: PublicSurveyDataQualityAttribute_srcScale.xml
+      srcScaleLod1:
+        range: AttributeMapping
+        description: Map information level of the source material used to create the LOD1 geometric object. Mandatory when the code value of the attribute concerning the type of source material used to create the LOD1 geometric object (uro:geometrySrcDescLod1) is only public survey results or basic survey results (code "000")
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..1
+          codelist: PublicSurveyDataQualityAttribute_srcScale.xml
+      srcScaleLod2:
+        range: AttributeMapping
+        description: Map information level of the source material used to create the LOD2 geometric object. Mandatory when the code value of the attribute concerning the type of source material used to create the LOD2 geometric object (uro:geometrySrcDescLod2) is only public survey results or basic survey results (code "000"). If multiple map information levels are mixed, record the lowest map information level
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..1
+          codelist: PublicSurveyDataQualityAttribute_srcScale.xml
+      srcScaleLod3:
+        range: AttributeMapping
+        description: Map information level of the source material used to create the LOD3 geometric object. Mandatory when the code value of the attribute concerning the type of source material used to create the LOD3 geometric object (uro:geometrySrcDescLod3) is only public survey results or basic survey results (code "000"). If multiple map information levels are mixed, record the lowest map information level
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..1
+          codelist: PublicSurveyDataQualityAttribute_srcScale.xml
+  KeyValuePairAttributeConfig:
+    attributes:
+      key:
+        range: AttributeMapping
+        description: Name of the attribute to be extended
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 1..1
+          codelist: KeyValuePairAttribute_key.xml
+      codeValue:
+        range: AttributeMapping
+        description: Value of the extended attribute
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 1..1
+          codelist: KeyValuePairAttribute_key[000].xml
+  RiverFloodingRiskAttributeConfig:
+    attributes:
+      rank:
+        range: AttributeMapping
+        description: Classification according to inundation depth (for tsunami inundation assumptions, "water level"). Either uro:rank or uro:rankOrg is provided
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..1
+          codelist: RiverFloodingRiskAttribute_rank.xml
+      description:
+        range: AttributeMapping
+        description: 'For flood inundation assumption zones: name of the designated river. For landslide hazard areas: the type of disaster expected to occur'
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 1..1
+          codelist: RiverFloodingRiskAttribute_description.xml
+      adminType:
+        range: AttributeMapping
+        description: Type of organization that designated the flood forecast river or water-level notification river
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 1..1
+          codelist: RiverFloodingRiskAttribute_adminType.xml
+      scale:
+        range: AttributeMapping
+        description: Classification of whether the data was created based on maximum expected rainfall or planned-scale rainfall
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 1..1
+          codelist: RiverFloodingRiskAttribute_scale.xml
+      duration:
+        range: AttributeMapping
+        description: Duration for which inundation continues
+        annotations:
+          xsdType: gml:MeasureType
+          multiplicity: 0..1
+          uom: hour
+      rankOrg:
+        range: AttributeMapping
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..1
+      depth:
+        range: AttributeMapping
+        annotations:
+          xsdType: gml:LengthType
+          multiplicity: 0..1
+          uom: m
+  TsunamiRiskAttributeConfig:
+    attributes:
+      rank:
+        range: AttributeMapping
+        description: Classification according to inundation depth (for tsunami inundation assumptions, "water level"). Either uro:rank or uro:rankOrg is provided
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..1
+          codelist: TsunamiRiskAttribute_rank.xml
+      rankOrg:
+        range: AttributeMapping
+        description: Classification according to inundation depth (for tsunami inundation assumptions, "water level") independently set by municipalities, etc. Either uro:rank or uro:rankOrg is provided
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..1
+          codelist: TsunamiRiskAttribute_rankOrg.xml
+      description:
+        range: AttributeMapping
+        description: 'For flood inundation assumption zones: name of the designated river. For landslide hazard areas: the type of disaster expected to occur'
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 1..1
+          codelist: TsunamiRiskAttribute_description.xml
+      depth:
+        range: AttributeMapping
+        annotations:
+          xsdType: gml:LengthType
+          multiplicity: 0..1
+          uom: m
+  HighTideRiskAttributeConfig:
+    attributes:
+      rank:
+        range: AttributeMapping
+        description: Classification according to inundation depth (for tsunami inundation assumptions, "water level"). Either uro:rank or uro:rankOrg is provided
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..1
+          codelist: HighTideRiskAttribute_rank.xml
+      description:
+        range: AttributeMapping
+        description: 'For flood inundation assumption zones: name of the designated river. For landslide hazard areas: the type of disaster expected to occur'
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 1..1
+          codelist: HighTideRiskAttribute_description.xml
+      rankOrg:
+        range: AttributeMapping
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..1
+      depth:
+        range: AttributeMapping
+        annotations:
+          xsdType: gml:LengthType
+          multiplicity: 0..1
+          uom: m
+  InlandFloodingRiskAttributeConfig:
+    attributes:
+      rank:
+        range: AttributeMapping
+        description: Classification according to inundation depth (for tsunami inundation assumptions, "water level"). Either uro:rank or uro:rankOrg is provided
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..1
+          codelist: InlandFloodingRiskAttribute_rank.xml
+      rankOrg:
+        range: AttributeMapping
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..1
+      depth:
+        range: AttributeMapping
+        annotations:
+          xsdType: gml:LengthType
+          multiplicity: 0..1
+          uom: m
+  ReservoirFloodingRiskAttributeConfig:
+    attributes:
+      rank:
+        range: AttributeMapping
+        description: Classification according to inundation depth (for tsunami inundation assumptions, "water level"). Either uro:rank or uro:rankOrg is provided
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..1
+          codelist: ReservoirFloodingRiskAttribute_rank.xml
+      rankOrg:
+        range: AttributeMapping
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 0..1
+      depth:
+        range: AttributeMapping
+        annotations:
+          xsdType: gml:LengthType
+          multiplicity: 0..1
+          uom: m
+  LandSlideRiskAttributeConfig:
+    attributes:
+      description:
+        range: AttributeMapping
+        description: 'For flood inundation assumption zones: name of the designated river. For landslide hazard areas: the type of disaster expected to occur'
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 1..1
+          codelist: LandSlideRiskAttribute_description.xml
+      areaType:
+        range: AttributeMapping
+        description: Zone classification of the landslide hazard area
+        annotations:
+          xsdType: gml:CodeType
+          multiplicity: 1..1
+          codelist: LandSlideRiskAttribute_areaType.xml
+  DisasterRiskAttributeConfig:
+    attributes:
+      RiverFloodingRiskAttribute:
+        range: RiverFloodingRiskAttributeConfig
+      TsunamiRiskAttribute:
+        range: TsunamiRiskAttributeConfig
+      HighTideRiskAttribute:
+        range: HighTideRiskAttributeConfig
+      InlandFloodingRiskAttribute:
+        range: InlandFloodingRiskAttributeConfig
+      ReservoirFloodingRiskAttribute:
+        range: ReservoirFloodingRiskAttributeConfig
+      LandSlideRiskAttribute:
+        range: LandSlideRiskAttributeConfig
+  AttributesConfig:
+    attributes:
+      buildingIDAttribute:
+        range: BuildingIDAttributeConfig
+      buildingDetailAttribute:
+        range: BuildingDetailAttributeConfig
+      largeCustomerFacilityAttribute:
+        range: LargeCustomerFacilityAttributeConfig
+      dataQualityAttribute:
+        range: DataQualityAttributeConfig
+      disasterRiskAttribute:
+        range: DisasterRiskAttributeConfig
+      keyValuePairAttribute:
+        range: KeyValuePairAttributeConfig
+enums:
+  MultiplicityEnum:
+    permissible_values:
+      0..1: null
+      1..1: null
+      0..*: null
+      1..*: null
+  JsonTypeEnum:
+    permissible_values:
+      label: null
+      measure: null
+      percentage: null
+      string: null
+      integer: null
+      boolean: null
+      object: null
+  SourceKindEnum:
+    permissible_values:
+      folder: null
+      zip: null
+  WarningCodeEnum:
+    permissible_values:
+      attribute_not_present: null
+      codelist_missing: null

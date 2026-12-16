@@ -1,0 +1,177 @@
+{
+  "type": "CityJSON",
+  "version": "2.0",
+  "extensions": {
+    "uro": {
+      "url": "https://raw.githubusercontent.com/kellyrsch/PLATEAUcitygml2cityjson/main/process/A2/02_mapping_ADE/uro_opencode.ext.json",
+      "version": "0.3.0"
+    }
+  },
+  "transform": {
+    "scale": [ 0.001, 0.001, 0.001 ],
+    "translate": [ 0.0, 0.0, 0.0 ]
+  },
+  "metadata": {
+    "title": "Example CityJSON feature using selected i-UR (uro) attributes"
+  },
+  "CityObjects": {
+    "bldg_13102-bldg-174": {
+      "type": "Building",
+      "attributes": {
+        "+uro-buildingIDAttribute": {
+          "uro-buildingID": "13102-bldg-174",
+          "uro-prefecture": {
+            "value": "13",
+            "codeSpace": "../../codelists/Common_localPublicAuthorities.xml"
+          },
+          "uro-city": {
+            "value": "13102",
+            "codeSpace": "../../codelists/Common_localPublicAuthorities.xml"
+          }
+        },
+        "+uro-buildingDetailAttribute": {
+          "uro-totalFloorArea": { "value": 1353.28, "uom": "m2" },
+          "uro-buildingRoofEdgeArea": { "value": 1353.28245, "uom": "m2" },
+          "uro-buildingHeight": { "value": 9.65, "uom": "m" },
+          "uro-urbanPlanType": {
+            "value": "21",
+            "codeSpace": "../../codelists/Common_urbanPlanType.xml"
+          },
+          "uro-districtsAndZonesType": [
+            {
+              "value": "11",
+              "codeSpace": "../../codelists/Common_districtsAndZonesType.xml"
+            }
+          ],
+          "uro-buildingStructureType": {
+            "value": "5",
+            "codeSpace": "../../codelists/BuildingDetailAttribute_buildingStructureType.xml"
+          },
+          "uro-fireproofStructureType": {
+            "value": "1002",
+            "codeSpace": "../../codelists/BuildingDetailAttribute_fireproofStructureType.xml"
+          },
+          "uro-landUseType": {
+            "value": "216",
+            "codeSpace": "../../codelists/Common_landUseType.xml"
+          },
+          "uro-detailedUsage": {
+            "value": "1432",
+            "codeSpace": "../../codelists/BuildingDetailAttribute_detailedUsage.xml"
+          },
+          "uro-vacancy": {
+            "value": "0",
+            "codeSpace": "../../codelists/BuildingDetailAttribute_vacancy.xml"
+          },
+          "uro-surveyYear": 2016
+        },
+        "+uro-largeCustomerFacilityAttribute": {
+          "uro-name": "Example Store",
+          "uro-owner": "Example Co.",
+          "uro-capacity": 500,
+          "uro-availability": true,
+          "uro-urbanPlanType": {
+            "value": "21",
+            "codeSpace": "../../codelists/Common_urbanPlanType.xml"
+          },
+          "uro-districtsAndZonesType": [
+            {
+              "value": "10",
+              "codeSpace": "../../codelists/Common_districtsAndZonesType.xml"
+            }
+          ],
+          "uro-totalFloorArea": { "value": 12000.0, "uom": "m2" },
+          "uro-yearOpened": 2015,
+          "uro-inauguralDate": "2015-04-01",
+          "uro-surveyYear": 2016
+        },
+        "+uro-bldgDisasterRiskAttribute": {
+          "RiverFloodingRiskAttribute": {
+            "description": {
+              "value": "4",
+              "codeSpace": "../../codelists/RiverFloodingRiskAttribute_description.xml"
+            },
+            "rank": {
+              "value": "1",
+              "codeSpace": "../../codelists/RiverFloodingRiskAttribute_rank.xml"
+            },
+            "depth": { "value": 0.092, "uom": "m" },
+            "adminType": {
+              "value": "2",
+              "codeSpace": "../../codelists/RiverFloodingRiskAttribute_adminType.xml"
+            },
+            "scale": {
+              "value": "2",
+              "codeSpace": "../../codelists/RiverFloodingRiskAttribute_scale.xml"
+            }
+          }
+        },
+        "+uro-bldgDataQualityAttribute": {
+          "geometrySrcDescLod1": [
+            {
+              "value": "000",
+              "codeSpace": "../../codelists/DataQualityAttribute_geometrySrcDesc.xml"
+            }
+          ],
+          "geometrySrcDescLod2": [
+            {
+              "value": "000",
+              "codeSpace": "../../codelists/DataQualityAttribute_geometrySrcDesc.xml"
+            }
+          ],
+          "appearanceSrcDescLod2": [
+            {
+              "value": "1",
+              "codeSpace": "../../codelists/DataQualityAttribute_appearanceSrcDesc.xml"
+            }
+          ],
+          "thematicSrcDesc": [
+            {
+              "value": "201",
+              "codeSpace": "../../codelists/DataQualityAttribute_thematicSrcDesc.xml"
+            },
+            {
+              "value": "000",
+              "codeSpace": "../../codelists/DataQualityAttribute_thematicSrcDesc.xml"
+            }
+          ],
+          "lodType": [
+            {
+              "value": "2.1",
+              "codeSpace": "../../codelists/Building_lodType.xml"
+            }
+          ],
+          "lod1HeightType": {
+            "value": "2",
+            "codeSpace": "../../codelists/DataQualityAttribute_lod1HeightType.xml"
+          },
+          "publicSurveyDataQualityAttribute": {
+            "publicSurveySrcDescLod2": [
+              {
+                "value": "003",
+                "codeSpace": "../../codelists/PublicSurveyDataQualityAttribute_publicSurveySrcDesc.xml"
+              }
+            ],
+            "srcScaleLod2": {
+              "value": "1",
+              "codeSpace": "../../codelists/PublicSurveyDataQualityAttribute_srcScale.xml"
+            }
+          }
+        },
+        "+uro-bldgKeyValuePairAttribute": [
+          {
+            "key": {
+              "value": "100",
+              "codeSpace": "../../codelists/KeyValuePairAttribute_key.xml"
+            },
+            "codeValue": {
+              "value": "12",
+              "codeSpace": "../../codelists/KeyValuePairAttribute_key100.xml"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "vertices": []
+}

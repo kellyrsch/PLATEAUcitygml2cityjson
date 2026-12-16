@@ -1,0 +1,209 @@
+{
+  "type": "CityJSON",
+  "version": "2.0",
+  "extensions": {
+    "uro": {
+      "url": "https://raw.githubusercontent.com/kellyrsch/PLATEAUcitygml2cityjson/main/process/A2/03_implementing_extension/datasets/hachioji/uro_hachioji.ext.json",
+      "version": "0.1.0"
+    }
+  },
+  "transform": {
+    "scale": [
+      0.001,
+      0.001,
+      0.001
+    ],
+    "translate": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "metadata": {
+    "title": "Example CityJSON feature for dataset-specific uro extension (hachioji)"
+  },
+  "CityObjects": {
+    "example-1": {
+      "type": "Building",
+      "attributes": {
+        "+uro-buildingDetailAttribute": {
+          "uro-districtsAndZonesType": [
+            {
+              "ja": "用途地域の指定をしない区域",
+              "en": "Area where no use district is designated"
+            }
+          ],
+          "uro-fireproofStructureType": {
+            "ja": "耐火",
+            "en": "Fireproof"
+          },
+          "uro-urbanPlanType": {
+            "ja": "都市計画区域",
+            "en": "Urban planning area"
+          },
+          "uro-areaClassificationType": {
+            "ja": "市街化区域",
+            "en": "Urbanization promotion area"
+          },
+          "uro-landUseType": {
+            "ja": "田（水田）",
+            "en": "Paddy field (rice paddy)"
+          },
+          "uro-detailedUsage": {
+            "ja": "官公庁施設",
+            "en": "Government office"
+          },
+          "uro-buildingRoofEdgeArea": {
+            "value": 1.0,
+            "uom": "m2"
+          },
+          "uro-surveyYear": 1,
+          "uro-specifiedBuildingCoverageRate": {
+            "value": 50.0,
+            "uom": "%"
+          },
+          "uro-specifiedFloorAreaRate": {
+            "value": 50.0,
+            "uom": "%"
+          }
+        },
+        "+uro-bldgDataQualityAttribute": {
+          "geometrySrcDescLod0": [
+            {
+              "ja": "公共測量成果",
+              "en": "Public survey result"
+            }
+          ],
+          "geometrySrcDescLod2": [
+            {
+              "ja": "公共測量成果",
+              "en": "Public survey result"
+            }
+          ],
+          "thematicSrcDesc": [
+            {
+              "ja": "公共測量成果又は基本測量成果",
+              "en": "Public survey result or basic survey result"
+            }
+          ],
+          "appearanceSrcDescLod2": [
+            {
+              "ja": "空中写真",
+              "en": "Aerial photograph"
+            }
+          ],
+          "lodType": [
+            {
+              "ja": "LOD2.0",
+              "en": "LOD2.0"
+            }
+          ],
+          "publicSurveyDataQualityAttribute": {
+            "publicSurveySrcDescLod0": [
+              {
+                "ja": "現地測量の測量成果",
+                "en": "Field survey result"
+              }
+            ],
+            "publicSurveySrcDescLod1": [
+              {
+                "ja": "現地測量の測量成果",
+                "en": "Field survey result"
+              }
+            ],
+            "publicSurveySrcDescLod2": [
+              {
+                "ja": "現地測量の測量成果",
+                "en": "Field survey result"
+              }
+            ],
+            "srcScaleLod0": {
+              "ja": "地図情報レベル5000",
+              "en": "Map information level 5000 (1:5000)"
+            },
+            "srcScaleLod1": {
+              "ja": "地図情報レベル5000",
+              "en": "Map information level 5000 (1:5000)"
+            },
+            "srcScaleLod2": {
+              "ja": "地図情報レベル5000",
+              "en": "Map information level 5000 (1:5000)"
+            }
+          },
+          "geometrySrcDescLod1": [
+            {
+              "ja": "公共測量成果",
+              "en": "Public survey result"
+            }
+          ],
+          "lod1HeightType": {
+            "ja": "点群から取得_最高高さ",
+            "en": "From point cloud: maximum height"
+          }
+        },
+        "+uro-buildingIDAttribute": {
+          "uro-prefecture": {
+            "ja": "北海道",
+            "en": "Hokkaido"
+          },
+          "uro-city": {
+            "ja": "北海道",
+            "en": "Hokkaido"
+          },
+          "uro-buildingID": "example"
+        },
+        "+uro-bldgDisasterRiskAttribute": {
+          "RiverFloodingRiskAttribute": {
+            "rank": {
+              "ja": "0.5m未満",
+              "en": "Less than 0.5 m"
+            },
+            "description": {
+              "ja": "利根川水系利根川",
+              "en": "Tone River system: Tone River"
+            },
+            "adminType": {
+              "ja": "国",
+              "en": "National government"
+            },
+            "scale": {
+              "ja": "L1（計画規模）",
+              "en": "L1 (planned scale)"
+            },
+            "duration": {
+              "value": 1.0,
+              "uom": "hour"
+            },
+            "depth": {
+              "value": 1.0,
+              "uom": "m"
+            }
+          },
+          "LandSlideRiskAttribute": {
+            "description": {
+              "ja": "急傾斜地の崩落",
+              "en": "Steep-slope collapse"
+            },
+            "areaType": {
+              "ja": "土砂災害警戒区域（指定済）",
+              "en": "Sediment disaster warning area (designated)"
+            }
+          }
+        },
+        "+uro-bldgKeyValuePairAttribute": [
+          {
+            "key": {
+              "ja": "LOD1の立ち上げに使用する建築物の高さ",
+              "en": "Building height used for LOD1 extrusion"
+            },
+            "codeValue": {
+              "ja": "LOD1の立ち上げに使用する建築物の高さ",
+              "en": "Building height used for LOD1 extrusion"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "vertices": []
+}

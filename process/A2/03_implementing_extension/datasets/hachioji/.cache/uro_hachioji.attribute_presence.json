@@ -1,0 +1,196 @@
+{
+  "fingerprint": "dc95d5f048d03e19333c29b2826c32e501414d55",
+  "generatedAt": "2026-12-16T10:51:44.667896+00:00",
+  "source": {
+    "kind": "folder",
+    "path": "/mnt/c/Users/Kelly/Documents/Geomatics/MSc_Thesis/PLATEAU_data_zips/hachioji"
+  },
+  "bldgFileCount": 202,
+  "bldgCount": 248063,
+  "members": 248063,
+  "attributeCounts": {
+    "BuildingDetailAttribute.areaClassificationType": {
+      "count": 248063,
+      "members": 248063
+    },
+    "BuildingDetailAttribute.buildingRoofEdgeArea": {
+      "count": 248063,
+      "members": 248063
+    },
+    "BuildingDetailAttribute.detailedUsage": {
+      "count": 248063,
+      "members": 248063
+    },
+    "BuildingDetailAttribute.districtsAndZonesType": {
+      "count": 248063,
+      "members": 248063
+    },
+    "BuildingDetailAttribute.fireproofStructureType": {
+      "count": 248063,
+      "members": 248063
+    },
+    "BuildingDetailAttribute.landUseType": {
+      "count": 248063,
+      "members": 248063
+    },
+    "BuildingDetailAttribute.specifiedBuildingCoverageRate": {
+      "count": 248063,
+      "members": 248063
+    },
+    "BuildingDetailAttribute.specifiedFloorAreaRate": {
+      "count": 248063,
+      "members": 248063
+    },
+    "BuildingDetailAttribute.surveyYear": {
+      "count": 248063,
+      "members": 248063
+    },
+    "BuildingDetailAttribute.urbanPlanType": {
+      "count": 248063,
+      "members": 248063
+    },
+    "BuildingIDAttribute.buildingID": {
+      "count": 248063,
+      "members": 248063
+    },
+    "BuildingIDAttribute.city": {
+      "count": 248063,
+      "members": 248063
+    },
+    "BuildingIDAttribute.prefecture": {
+      "count": 248063,
+      "members": 248063
+    },
+    "DataQualityAttribute.appearanceSrcDescLod2": {
+      "count": 248063,
+      "members": 248063
+    },
+    "DataQualityAttribute.geometrySrcDescLod0": {
+      "count": 248063,
+      "members": 248063
+    },
+    "DataQualityAttribute.geometrySrcDescLod1": {
+      "count": 248063,
+      "members": 248063
+    },
+    "DataQualityAttribute.geometrySrcDescLod2": {
+      "count": 248063,
+      "members": 248063
+    },
+    "DataQualityAttribute.lod1HeightType": {
+      "count": 248063,
+      "members": 248063
+    },
+    "DataQualityAttribute.lodType": {
+      "count": 11341,
+      "members": 11341
+    },
+    "DataQualityAttribute.thematicSrcDesc": {
+      "count": 992252,
+      "members": 248063
+    },
+    "KeyValuePairAttribute.codeValue": {
+      "count": 1984466,
+      "members": 248063
+    },
+    "KeyValuePairAttribute.key": {
+      "count": 1984466,
+      "members": 248063
+    },
+    "LandSlideRiskAttribute.areaType": {
+      "count": 21308,
+      "members": 18844
+    },
+    "LandSlideRiskAttribute.description": {
+      "count": 21308,
+      "members": 18844
+    },
+    "PublicSurveyDataQualityAttribute.publicSurveySrcDescLod0": {
+      "count": 248063,
+      "members": 248063
+    },
+    "PublicSurveyDataQualityAttribute.publicSurveySrcDescLod1": {
+      "count": 744189,
+      "members": 248063
+    },
+    "PublicSurveyDataQualityAttribute.publicSurveySrcDescLod2": {
+      "count": 22682,
+      "members": 11341
+    },
+    "PublicSurveyDataQualityAttribute.srcScaleLod0": {
+      "count": 248063,
+      "members": 248063
+    },
+    "PublicSurveyDataQualityAttribute.srcScaleLod1": {
+      "count": 248063,
+      "members": 248063
+    },
+    "PublicSurveyDataQualityAttribute.srcScaleLod2": {
+      "count": 11341,
+      "members": 11341
+    },
+    "RiverFloodingRiskAttribute.adminType": {
+      "count": 250545,
+      "members": 206962
+    },
+    "RiverFloodingRiskAttribute.depth": {
+      "count": 250545,
+      "members": 206962
+    },
+    "RiverFloodingRiskAttribute.description": {
+      "count": 250545,
+      "members": 206962
+    },
+    "RiverFloodingRiskAttribute.duration": {
+      "count": 22658,
+      "members": 19339
+    },
+    "RiverFloodingRiskAttribute.rank": {
+      "count": 250545,
+      "members": 206962
+    },
+    "RiverFloodingRiskAttribute.scale": {
+      "count": 250545,
+      "members": 206962
+    }
+  },
+  "presentKeys": [
+    "BuildingDetailAttribute.areaClassificationType",
+    "BuildingDetailAttribute.buildingRoofEdgeArea",
+    "BuildingDetailAttribute.detailedUsage",
+    "BuildingDetailAttribute.districtsAndZonesType",
+    "BuildingDetailAttribute.fireproofStructureType",
+    "BuildingDetailAttribute.landUseType",
+    "BuildingDetailAttribute.specifiedBuildingCoverageRate",
+    "BuildingDetailAttribute.specifiedFloorAreaRate",
+    "BuildingDetailAttribute.surveyYear",
+    "BuildingDetailAttribute.urbanPlanType",
+    "BuildingIDAttribute.buildingID",
+    "BuildingIDAttribute.city",
+    "BuildingIDAttribute.prefecture",
+    "DataQualityAttribute.appearanceSrcDescLod2",
+    "DataQualityAttribute.geometrySrcDescLod0",
+    "DataQualityAttribute.geometrySrcDescLod1",
+    "DataQualityAttribute.geometrySrcDescLod2",
+    "DataQualityAttribute.lod1HeightType",
+    "DataQualityAttribute.lodType",
+    "DataQualityAttribute.thematicSrcDesc",
+    "KeyValuePairAttribute.codeValue",
+    "KeyValuePairAttribute.key",
+    "LandSlideRiskAttribute.areaType",
+    "LandSlideRiskAttribute.description",
+    "PublicSurveyDataQualityAttribute.publicSurveySrcDescLod0",
+    "PublicSurveyDataQualityAttribute.publicSurveySrcDescLod1",
+    "PublicSurveyDataQualityAttribute.publicSurveySrcDescLod2",
+    "PublicSurveyDataQualityAttribute.srcScaleLod0",
+    "PublicSurveyDataQualityAttribute.srcScaleLod1",
+    "PublicSurveyDataQualityAttribute.srcScaleLod2",
+    "RiverFloodingRiskAttribute.adminType",
+    "RiverFloodingRiskAttribute.depth",
+    "RiverFloodingRiskAttribute.description",
+    "RiverFloodingRiskAttribute.duration",
+    "RiverFloodingRiskAttribute.rank",
+    "RiverFloodingRiskAttribute.scale"
+  ],
+  "errors": []
+}

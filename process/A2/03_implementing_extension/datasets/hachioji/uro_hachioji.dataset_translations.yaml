@@ -1,0 +1,288 @@
+metadata:
+  description: Dataset-specific codelist label translations (Hachioji)
+  dataset: hachioji
+  keying:
+  - codelist
+  - code
+  - ja
+translations:
+  KeyValuePairAttribute_key.xml:
+    '2':
+      ja: LOD1の立ち上げに使用する建築物の高さ
+      en: Building height used for LOD1 extrusion
+    '3':
+      ja: 建物利用現況（大分類）
+      en: Building use status (major category)
+    '4':
+      ja: 建物利用現況（大分類2）
+      en: Building use status (major category 2)
+    '5':
+      ja: 建物利用現況（中分類）
+      en: Building use status (medium category)
+    '6':
+      ja: 建物利用現況（小分類）
+      en: Building use status (minor category)
+    '7':
+      ja: 建物利用現況（詳細分類）
+      en: Building use status (detailed category)
+    '8':
+      ja: 建物利用現況（詳細分類2）
+      en: Building use status (detailed category 2)
+    '9':
+      ja: 建物利用現況（詳細分類3）
+      en: Building use status (detailed category 3)
+    '10':
+      ja: 構造
+      en: Structure
+    '100':
+      ja: 建物構造コード
+      en: Building structure code
+    '101':
+      ja: 延べ面積換算コード
+      en: Total floor area conversion code
+    '102':
+      ja: 変化フラグ
+      en: Change flag
+    '103':
+      ja: 過年度修正フラグ
+      en: Past-year correction flag
+    '104':
+      ja: 調整フラグ
+      en: Adjustment flag
+    '105':
+      ja: 高度地区
+      en: Height district
+    '106':
+      ja: 防火及び準防火地域
+      en: Fire prevention and quasi-fire prevention district
+    '107':
+      ja: 修正フラグ
+      en: Correction flag
+    '999':
+      ja: 不明
+      en: Unknown
+  KeyValuePairAttribute_key100.xml:
+    '0':
+      ja: 調査時不明
+      en: Unknown at survey time
+    '11':
+      ja: 耐火構造
+      en: Fireproof structure
+    '12':
+      ja: 準防火造
+      en: Semi-fireproof structure
+    '21':
+      ja: 防火造
+      en: Fire-resistant structure
+    '22':
+      ja: 木造
+      en: Wooden structure
+    '99':
+      ja: 不明
+      en: Unknown
+  KeyValuePairAttribute_key101.xml:
+    '0':
+      ja: 調査時不明
+      en: Unknown at survey time
+    '1':
+      ja: 全階数とも同一形状
+      en: Same shape for all floors
+    '2':
+      ja: 建物の上層部が下層部の形状の50%以上100%未満
+      en: Upper part is 50% to less than 100% of the lower part's shape
+    '3':
+      ja: 建物の上層部が下層部の形状の50％未満
+      en: Upper part is less than 50% of the lower part's shape
+    '9':
+      ja: 不明
+      en: Unknown
+  KeyValuePairAttribute_key102.xml:
+    '0':
+      ja: 変化していない
+      en: No change
+    '1':
+      ja: 変化あり（既存建物の用途変更）
+      en: Changed (change in use of existing building)
+    '2':
+      ja: 変化あり（新築等）
+      en: Changed (new construction, etc.)
+    '3':
+      ja: 細区分
+      en: Sub-classification
+    '4':
+      ja: 変化あり
+      en: Changed
+    '9':
+      ja: 不明
+      en: Unknown
+  KeyValuePairAttribute_key103.xml:
+    '0':
+      ja: 過年度修正なし
+      en: No correction in previous years
+    '1':
+      ja: 過年度修正あり
+      en: Correction made in previous years
+    '9':
+      ja: 不明
+      en: Unknown
+  KeyValuePairAttribute_key104.xml:
+    '0':
+      ja: 調整が必要でない建物
+      en: Building requiring no adjustment
+    '1':
+      ja: 従属建築物
+      en: Ancillary building
+    '2':
+      ja: 非建ぺい地内の建築物
+      en: Building on non-buildable land
+    '3':
+      ja: 従属建築物又は非建ぺい地内の建築物で１０㎡未満のもの
+      en: Ancillary building or building on non-buildable land under 10 m2
+    '9':
+      ja: 不明
+      en: Unknown
+  KeyValuePairAttribute_key105.xml:
+    '1':
+      ja: 第一種高度地区
+      en: Category 1 height control district
+    '2':
+      ja: 第二種高度地区
+      en: Category 2 height control district
+    '3':
+      ja: 第三種高度地区
+      en: Category 3 height control district
+    '4':
+      ja: 最低限高度、最高限高度指定のみ
+      en: Only minimum and maximum height limits designated
+    '9':
+      ja: 不明
+      en: Unknown
+  KeyValuePairAttribute_key106.xml:
+    '10':
+      ja: 防火地域
+      en: Fire prevention district
+    '20':
+      ja: 準防火地域
+      en: Quasi-fire prevention district
+    '99':
+      ja: 不明
+      en: Unknown
+  KeyValuePairAttribute_key107.xml:
+    '0':
+      ja: 修正なし
+      en: No correction
+    '1':
+      ja: 地形図から作成
+      en: Created from topographic map
+    '2':
+      ja: 航空写真から作成
+      en: Created from aerial photograph
+    '3':
+      ja: その他方法で作成
+      en: Created by other method
+    '9':
+      ja: 不明
+      en: Unknown
+  RiverFloodingRiskAttribute_description.xml:
+    '1':
+      ja: 利根川水系利根川
+      en: 'Tone River system: Tone River'
+    '2':
+      ja: 利根川水系江戸川
+      en: 'Tone River system: Edo River'
+    '3':
+      ja: 利根川水系中川
+      en: 'Tone River system: Naka River'
+    '4':
+      ja: 利根川水系綾瀬川
+      en: 'Tone River system: Ayase River'
+    '5':
+      ja: 荒川水系荒川
+      en: 'Ara River system: Ara River'
+    '6':
+      ja: 荒川水系入間川
+      en: 'Ara River system: Iruma River'
+    '7':
+      ja: 多摩川水系多摩川・浅川・大栗川
+      en: 'Tama River system: Tama, Asa, and Okuri rivers'
+    '8':
+      ja: 神田川流域
+      en: Kanda River basin
+    '10':
+      ja: 隅田川・新河岸川流域
+      en: Sumida and Shingashi river basins
+    '11':
+      ja: 石神井川・白子川流域
+      en: Shakujii and Shirako river basins
+    '14':
+      ja: 城南地区河川流域
+      en: Jonan area river basin
+    '16':
+      ja: 江東内部河川流域
+      en: Koto internal river basin
+    '17':
+      ja: 野川・仙川・入間川・谷沢川・丸子川流域
+      en: Nogawa, Sengawa, Iruma, Yawata, and Maruko river basins
+    '19':
+      ja: 黒目川・落合川・柳瀬川・空堀川・奈良橋川流域
+      en: Kurome, Ochiai, Yanase, Karabori, and Narahashi river basins
+    '20':
+      ja: 残堀川流域
+      en: Zabori River basin
+    '21':
+      ja: 境川流域
+      en: Sakai River basin
+    '23':
+      ja: 中川・綾瀬川圏域
+      en: Naka and Ayase river area
+    '24':
+      ja: 鶴見川流域
+      en: Tsurumi River basin
+    '26':
+      ja: 浅川圏域・大栗川・三沢川流域
+      en: Asa river area; Okuri and Misawa river basins
+    '27':
+      ja: 霞川・多摩川上流圏域
+      en: Kasumi River and upper Tama River area
+    '28':
+      ja: 秋川・平井川流域
+      en: Akigawa and Hirai river basins
+    '31':
+      ja: 荒川水系神田川流域
+      en: 'Ara River system: Kanda River basin'
+    '32':
+      ja: 荒川水系隅田川・新河岸川
+      en: 'Ara River system: Sumida and Shingashi rivers'
+    '33':
+      ja: 荒川水系石神井川・白子川
+      en: 'Ara River system: Shakujii and Shirako rivers'
+    '34':
+      ja: 古川水系渋谷川・古川・目黒川水系目黒川・呑川水系呑川・立会川水系立会川・内川水系内川
+      en: 'Furukawa system: Shibuya/Furukawa; Meguro system: Meguro; Nomi system: Nomi; Tachiai system: Tachiai; Uchikawa system: Uchikawa'
+    '35':
+      ja: 多摩川水系野川・仙川・入間川・谷沢川・丸子川
+      en: 'Tama River system: Nogawa, Sengawa, Iruma, Yawata, and Maruko rivers'
+    '36':
+      ja: 荒川水系黒目川・落合川・柳瀬川・空堀川・奈良橋川
+      en: 'Ara River system: Kurome, Ochiai, Yanase, Karabori, and Narahashi rivers'
+    '37':
+      ja: 多摩川水系残堀川
+      en: 'Tama River system: Zabori River'
+    '38':
+      ja: 境川水系境川
+      en: 'Sakai River system: Sakai River'
+    '39':
+      ja: 利根川水系中川・綾瀬川・新中川・旧江戸川・毛長川・大場川・伝右川・垳川・新川
+      en: 'Tone River system: Naka, Ayase, Shin-Naka, Old Edo, Kegawa, Oba, Den''u, Kakei, and Shinkawa rivers'
+    '40':
+      ja: 鶴見川水系鶴見川・真光寺川・恩田川
+      en: 'Tsurumi River system: Tsurumi, Shinkoji, and Onda rivers'
+    '41':
+      ja: 多摩川水系浅川・醍醐川・山入川・小津川・城山川・大沢川・御霊谷川・南浅川・案内川・川口川・山田川・湯殿川・兵衛川・谷地川・程久保川・大栗川・大田川・乞田川・三沢川
+      en: 'Tama River system: Asa, Daigo, Yamairi, Ozu, Joyama, Osawa, Goreidani, Minami-Asa, Annai, Kawaguchi, Yamada, Yudono, Hyoe, Yachigawa, Hodokubo, Okuri, Ota, Kotta, and Misawa rivers'
+    '42':
+      ja: 荒川水系霞川・成木川・黒沢川・直竹川・北小曽木川・多摩川水系多摩川（上流）・日原川・鳶巣川・大荷田川
+      en: 'Ara River system: Kasumi, Nariki, Kurosawa, Naotake, Kita-Kosogi; Tama River system: upper Tama, Hihara, Tobusu, and Onita rivers'
+    '43':
+      ja: 多摩川水系秋川・北秋川・養沢川・平井川・氷沢川・鯉川・玉の内川・北大久野川
+      en: 'Tama River system: Akigawa, Kita-Akigawa, Yozawa, Hirai, Hizawa, Koi, Tamanouchi, and Kita-Okuno rivers'
