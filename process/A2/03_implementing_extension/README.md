@@ -4,7 +4,7 @@ This folder contains the implementation for automatically generating a **dataset
 
 ## Methodology
 
-Input: a PLATEAU dataset folder/zip (needs `codelists/*.xml` and `udx/bldg/*.gml`) + the attribute selection Excel (`PLATEAU ADE Attribute Analysis.xlsx`, sheet `Mapping`, include = `Yes`).
+Input: a PLATEAU dataset folder/zip (needs `codelists/*.xml` and `udx/bldg/*.gml`) + the attribute selection Excel (`../01_analysing_attributes/PLATEAU_ADE_Attribute_Analysis.xlsx`, sheet `Mapping`, include = `Yes`).
 
 Pipeline (`build_uro.py build <dataset> --id <dataset-id>`):
 

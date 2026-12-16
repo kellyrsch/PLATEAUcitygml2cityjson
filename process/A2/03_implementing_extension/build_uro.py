@@ -18,10 +18,7 @@ import jsonschema
 from jsonschema import Draft7Validator
 
 ROOT = Path(__file__).resolve().parent
-DEFAULT_EXCEL = Path(
-    "/mnt/c/Users/Kelly/Documents/Geomatics/MSc_Thesis/A2_Midterm/01_analysing_attributes/"
-    "PLATEAU ADE Attribute Analysis.xlsx"
-)
+DEFAULT_EXCEL = ROOT.parent / "01_analysing_attributes" / "PLATEAU_ADE_Attribute_Analysis.xlsx"
 DEFAULT_TRANSLATIONS = ROOT / "translations" / "uro_label_translations.yaml"
 DEFAULT_SCHEMA = ROOT / "schema" / "uro_config.schema.yaml"
 STANDARD_CODELISTS = ROOT / "translations" / "standard_codelists.yaml"
